@@ -312,6 +312,312 @@
       "runtime": 100,
       "averageRating": 3.61,
       "fetchedAt": "2026-11-18T06:35:12.156Z"
+    },
+    "https://letterboxd.com/film/verity-2026/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/6/7/1/5/1/1167151-verity-2026-0-600-0-900-crop.jpg?v=3169444893",
+      "runtime": 117,
+      "averageRating": 2.62,
+      "fetchedAt": "2026-11-28T03:11:37.932Z"
+    },
+    "https://letterboxd.com/film/people-we-meet-on-vacation/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/3/2/8/5/6/932856-people-we-meet-on-vacation-0-600-0-900-crop.jpg?v=c98853a2fc",
+      "runtime": 116,
+      "averageRating": 3.19,
+      "fetchedAt": "2026-11-28T03:11:38.165Z"
+    },
+    "https://letterboxd.com/film/the-drama/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/0/5/4/9/4/1205494-the-drama-0-600-0-900-crop.jpg?v=2320acafd5",
+      "runtime": 105,
+      "averageRating": 3.62,
+      "fetchedAt": "2026-11-28T03:11:38.343Z"
+    },
+    "https://letterboxd.com/film/the-unthinkable-daughter/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/2/7/8/5/0/1527850-the-unthinkable-daughter-0-600-0-900-crop.jpg?v=342ae23f55",
+      "runtime": 100,
+      "averageRating": 2.52,
+      "fetchedAt": "2026-11-28T03:11:38.527Z"
+    },
+    "https://letterboxd.com/film/the-secret-agent-2025/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/0/4/3/4/8/1104348-the-secret-agent-2025-0-600-0-900-crop.jpg?v=3bcd2a3e02",
+      "runtime": 161,
+      "averageRating": 3.8,
+      "fetchedAt": "2026-11-28T03:11:38.632Z"
+    },
+    "https://letterboxd.com/film/superman-2025/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/5/7/0/5/0/957050-superman-2025-0-600-0-900-crop.jpg?v=54e41a55ff",
+      "runtime": 130,
+      "averageRating": 3.82,
+      "fetchedAt": "2026-11-28T03:11:38.733Z"
+    },
+    "https://letterboxd.com/film/weapons-2025/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/7/2/1/0/9/972109-weapons-2025-0-600-0-900-crop.jpg?v=8100270337",
+      "runtime": 128,
+      "averageRating": 3.57,
+      "fetchedAt": "2026-11-28T03:11:38.848Z"
+    },
+    "https://letterboxd.com/film/sinners-2025/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/1/6/6/0/0/1116600-sinners-2025-0-600-0-900-crop.jpg?v=5996b7d555",
+      "runtime": 138,
+      "averageRating": 4.1,
+      "fetchedAt": "2026-11-28T03:11:38.945Z"
+    },
+    "https://letterboxd.com/film/im-still-here-2024/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/1/6/7/1/901671-im-still-here-2024-0-600-0-900-crop.jpg?v=62be7ea503",
+      "runtime": 138,
+      "averageRating": 4.34,
+      "fetchedAt": "2026-11-28T03:11:39.048Z"
+    },
+    "https://letterboxd.com/film/lisa-frankenstein/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/9/5/0/0/7/895007-lisa-frankenstein-0-600-0-900-crop.jpg?v=55fbeb4cde",
+      "runtime": 102,
+      "averageRating": 3.53,
+      "fetchedAt": "2026-11-28T03:11:39.336Z"
+    },
+    "https://letterboxd.com/film/the-wild-robot/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/7/1/1/9/6/1071196-the-wild-robot-0-600-0-900-crop.jpg?v=a70bdbaea0",
+      "runtime": 102,
+      "averageRating": 4.21,
+      "fetchedAt": "2026-11-28T03:11:39.430Z"
+    },
+    "https://letterboxd.com/film/inside-out-2-2024/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/2/1/5/7/8/921578-inside-out-2-0-600-0-900-crop.jpg?v=efa25e5cca",
+      "runtime": 97,
+      "averageRating": 3.51,
+      "fetchedAt": "2026-11-28T03:11:39.629Z"
+    },
+    "https://letterboxd.com/film/barbie/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/7/7/0/6/4/277064-barbie-0-600-0-900-crop.jpg?v=1b83dc7a71",
+      "runtime": 114,
+      "averageRating": 3.66,
+      "fetchedAt": "2026-11-28T03:11:39.878Z"
+    },
+    "https://letterboxd.com/film/spider-man-across-the-spider-verse/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/7/6/3/1/497631-spider-man-across-the-spider-verse-0-600-0-900-crop.jpg?v=f2acbf1b8a",
+      "runtime": 140,
+      "averageRating": 4.4,
+      "fetchedAt": "2026-11-28T03:11:39.979Z"
+    },
+    "https://letterboxd.com/film/bottoms/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/7/3/1/2/2/2/731222-bottoms-0-600-0-900-crop.jpg?v=11b87368c8",
+      "runtime": 91,
+      "averageRating": 3.81,
+      "fetchedAt": "2026-11-28T03:11:40.167Z"
+    },
+    "https://letterboxd.com/film/red-white-royal-blue/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/3/5/4/1/7/835417-red-white-royal-blue-0-600-0-900-crop.jpg?v=79730f5057",
+      "runtime": 118,
+      "averageRating": 3.28,
+      "fetchedAt": "2026-11-28T03:11:40.402Z"
+    },
+    "https://letterboxd.com/film/guardians-of-the-galaxy-vol-3/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/7/9/7/1/1/379711-guardians-of-the-galaxy-volume-3-0-600-0-900-crop.jpg?v=bd023e472c",
+      "runtime": 150,
+      "averageRating": 4,
+      "fetchedAt": "2026-11-28T03:11:40.511Z"
+    },
+    "https://letterboxd.com/film/dc-league-of-super-pets/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/8/9/2/9/468929-dc-league-of-super-pets-0-600-0-900-crop.jpg?v=e0b519d4c6",
+      "runtime": 105,
+      "averageRating": 2.82,
+      "fetchedAt": "2026-11-28T03:11:40.737Z"
+    },
+    "https://letterboxd.com/film/bodies-bodies-bodies/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/4/9/4/4/2/449442-bodies-bodies-bodies-0-600-0-900-crop.jpg?v=1dfddd92ac",
+      "runtime": 94,
+      "averageRating": 3.25,
+      "fetchedAt": "2026-11-28T03:11:40.952Z"
+    },
+    "https://letterboxd.com/film/doctor-strange-in-the-multiverse-of-madness/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/8/5/5/1/1/385511-doctor-strange-in-the-multiverse-of-madness-0-600-0-900-crop.jpg?v=009a8981af",
+      "runtime": 126,
+      "averageRating": 2.98,
+      "fetchedAt": "2026-11-28T03:11:41.053Z"
+    },
+    "https://letterboxd.com/film/fantastic-beasts-the-secrets-of-dumbledore/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/6/8/3/6/6/268366-fantastic-beasts-the-secrets-of-dumbledore-0-600-0-900-crop.jpg?v=9f87b69904",
+      "runtime": 142,
+      "averageRating": 2.65,
+      "fetchedAt": "2026-11-28T03:11:41.160Z"
+    },
+    "https://letterboxd.com/film/luca-2021/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/3/8/7/2/2/438722-luca-0-600-0-900-crop.jpg?v=dded0b1863",
+      "runtime": 95,
+      "averageRating": 3.66,
+      "fetchedAt": "2026-11-28T03:11:41.329Z"
+    },
+    "https://letterboxd.com/film/spider-man-no-way-home/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/6/0/7/8/7/560787-spider-man-no-way-home-0-600-0-900-crop.jpg?v=a336d4f40c",
+      "runtime": 148,
+      "averageRating": 3.86,
+      "fetchedAt": "2026-11-28T03:11:41.552Z"
+    },
+    "https://letterboxd.com/film/all-too-well-the-short-film/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/0/7/7/6/2/807762-all-too-well-the-short-film-0-600-0-900-crop.jpg?v=96394fc6a9",
+      "runtime": 15,
+      "averageRating": 4.19,
+      "fetchedAt": "2026-11-28T03:11:41.758Z"
+    },
+    "https://letterboxd.com/film/the-mitchells-vs-the-machines/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/3/1/8/8/8/431888-the-mitchells-vs-the-machines-0-600-0-900-crop.jpg?v=d3be38052a",
+      "runtime": 110,
+      "averageRating": 3.81,
+      "fetchedAt": "2026-11-28T03:11:41.964Z"
+    },
+    "https://letterboxd.com/film/shang-chi-and-the-legend-of-the-ten-rings/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/4/9/6/9/494969-shang-chi-and-the-legend-of-the-ten-rings-0-600-0-900-crop.jpg?v=49ce6b6893",
+      "runtime": 132,
+      "averageRating": 3.41,
+      "fetchedAt": "2026-11-28T03:11:42.151Z"
+    },
+    "https://letterboxd.com/film/soul-2020/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/3/8/5/1/1/438511-soul-0-600-0-900-crop.jpg?v=8d0b74f9a8",
+      "runtime": 101,
+      "averageRating": 3.95,
+      "fetchedAt": "2026-11-28T03:11:42.253Z"
+    },
+    "https://letterboxd.com/film/summerland-2020/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/3/5/4/3/453543-summerland-0-600-0-900-crop.jpg?v=7704805382",
+      "runtime": 99,
+      "averageRating": 3.93,
+      "fetchedAt": "2026-11-28T03:11:42.341Z"
+    },
+    "https://letterboxd.com/film/the-invisible-man-2020/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/9/0/8/5/499085-the-invisible-man-0-600-0-900-crop.jpg?v=b9561b767f",
+      "runtime": 124,
+      "averageRating": 3.39,
+      "fetchedAt": "2026-11-28T03:11:42.583Z"
+    },
+    "https://letterboxd.com/film/tyler-2020/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/2/4/3/7/0/624370-tyler-0-600-0-900-crop.jpg?v=f1b7b1c372",
+      "runtime": 16,
+      "averageRating": 3.1,
+      "fetchedAt": "2026-11-28T03:11:42.744Z"
+    },
+    "https://letterboxd.com/film/enola-holmes/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/2/7/8/5/2/427852-enola-holmes-0-600-0-900-crop.jpg?v=319e1769a5",
+      "runtime": 124,
+      "averageRating": 3.22,
+      "fetchedAt": "2026-11-28T03:11:43.379Z"
+    },
+    "https://letterboxd.com/film/toy-story-4/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/2/8/6/2/8/228628-toy-story-4-0-600-0-900-crop.jpg?v=e5bf22ba02",
+      "runtime": 100,
+      "averageRating": 3.28,
+      "fetchedAt": "2026-11-28T03:11:43.993Z"
+    },
+    "https://letterboxd.com/film/let-it-snow-2019/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/2/2/4/7/0/222470-let-it-snow-0-600-0-900-crop.jpg?v=c47774e8b5",
+      "runtime": 93,
+      "averageRating": 2.54,
+      "fetchedAt": "2026-11-28T03:11:44.150Z"
+    },
+    "https://letterboxd.com/film/the-two-popes/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/8/0/0/9/9/480099-the-two-popes-0-600-0-900-crop.jpg?v=b9d6e67718",
+      "runtime": 125,
+      "averageRating": 3.71,
+      "fetchedAt": "2026-11-28T03:11:44.358Z"
+    },
+    "https://letterboxd.com/film/parasite-2019/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/2/6/4/0/6/426406-parasite-0-600-0-900-crop.jpg?v=8f5653f710",
+      "runtime": 133,
+      "averageRating": 4.51,
+      "fetchedAt": "2026-11-28T03:11:44.542Z"
+    },
+    "https://letterboxd.com/film/tune-in-for-love/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/8/9/1/9/498919-tune-in-for-love-0-600-0-900-crop.jpg?v=456c52c5d7",
+      "runtime": 122,
+      "averageRating": 3.77,
+      "fetchedAt": "2026-11-28T03:11:44.706Z"
+    },
+    "https://letterboxd.com/film/when-evil-lurks/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/6/6/3/9/6/666396-when-evil-lurks-0-600-0-900-crop.jpg?v=cf13e1893c",
+      "runtime": 100,
+      "averageRating": 3.51,
+      "fetchedAt": "2026-11-28T03:11:44.870Z"
+    },
+    "https://letterboxd.com/film/anyone-but-you/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/6/6/9/9/0/966990-anyone-but-you-0-600-0-900-crop.jpg?v=62514c5b09",
+      "runtime": 103,
+      "averageRating": 2.81,
+      "fetchedAt": "2026-11-28T03:11:45.038Z"
+    },
+    "https://letterboxd.com/film/my-mom-is-a-character-2/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/0/3/5/0/160350-my-mom-is-a-character-2-0-600-0-900-crop.jpg?v=3c9c983d6a",
+      "runtime": 88,
+      "averageRating": 3.63,
+      "fetchedAt": "2026-11-28T03:11:45.238Z"
+    },
+    "https://letterboxd.com/film/the-nightmare-before-christmas/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/1/1/9/47119-the-nightmare-before-christmas-0-600-0-900-crop.jpg?v=cc72c8b470",
+      "runtime": 76,
+      "averageRating": 3.97,
+      "fetchedAt": "2026-11-28T03:11:45.678Z"
+    },
+    "https://letterboxd.com/film/house-of-wax-2005/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/5/8/0/46580-house-of-wax-0-600-0-900-crop.jpg?v=504d6d1547",
+      "runtime": 113,
+      "averageRating": 3.04,
+      "fetchedAt": "2026-11-28T03:11:45.844Z"
+    },
+    "https://letterboxd.com/film/night-of-the-living-dead/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/mj/ua/dq/ml/faPfcZ181gWmCoMbal7bAXFPFh9-0-600-0-900-crop.jpg?v=29916e0458",
+      "runtime": 96,
+      "averageRating": 3.93,
+      "fetchedAt": "2026-11-28T03:11:46.020Z"
+    },
+    "https://letterboxd.com/film/evil-dead-rise/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/3/6/7/6/1/636761-evil-dead-rise-0-600-0-900-crop.jpg?v=51a7fe0b29",
+      "runtime": 96,
+      "averageRating": 3.15,
+      "fetchedAt": "2026-11-28T03:11:46.223Z"
+    },
+    "https://letterboxd.com/film/under-the-shadow/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/ig/j6/6f/k5/clTSmZuWdtTsiOCLEj8OTMnGUR7-0-600-0-900-crop.jpg?v=6096daa04f",
+      "runtime": 84,
+      "averageRating": 3.46,
+      "fetchedAt": "2026-11-28T03:11:46.310Z"
+    },
+    "https://letterboxd.com/film/3-women/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/3/3/8/3/23383-3-women-0-600-0-900-crop.jpg?v=dfecc1befb",
+      "runtime": 124,
+      "averageRating": 4.14,
+      "fetchedAt": "2026-11-28T03:11:46.486Z"
+    },
+    "https://letterboxd.com/film/one-day-2011/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/i4/v9/0k/7z/aj9ue9uPAc1iMkmro0qWHS76Isu-0-600-0-900-crop.jpg?v=7b306bf9d8",
+      "runtime": 107,
+      "averageRating": 3.51,
+      "fetchedAt": "2026-11-28T03:11:46.709Z"
+    },
+    "https://letterboxd.com/film/about-time/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/uo/th/yf/uz/zSuh8dGwqpsWR7ccvYbfxbSZ37o-0-600-0-900-crop.jpg?v=7276b6e978",
+      "runtime": 123,
+      "averageRating": 4.09,
+      "fetchedAt": "2026-11-28T03:11:46.801Z"
+    },
+    "https://letterboxd.com/film/love-rosie/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/pp/av/st/c7/fOSxpfWiNCDXgYLDdZ6hifrshrh-0-600-0-900-crop.jpg?v=0f9daba5f6",
+      "runtime": 102,
+      "averageRating": 3.66,
+      "fetchedAt": "2026-11-28T03:11:46.902Z"
+    },
+    "https://letterboxd.com/film/her/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/au/nb/i6/lq/fsoTLnUXEUTNuVCBxAJMY0HPPd-0-600-0-900-crop.jpg?v=16789732be",
+      "runtime": 126,
+      "averageRating": 3.95,
+      "fetchedAt": "2026-11-28T03:11:47.099Z"
+    },
+    "https://letterboxd.com/film/beginners/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/ex/94/6k/8s/qcPR5RbJJTBSQSF50zH94OGPvaB-0-600-0-900-crop.jpg?v=9afee88db5",
+      "runtime": 105,
+      "averageRating": 3.96,
+      "fetchedAt": "2026-11-28T03:11:47.240Z"
+    },
+    "https://letterboxd.com/film/the-handmaiden/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/pc/n6/pz/mi/wvzfK5QR6dGLwND8MCzWjsQWG4Q-0-600-0-900-crop.jpg?v=bcfcc8f8f6",
+      "runtime": 145,
+      "averageRating": 4.39,
+      "fetchedAt": "2026-11-28T03:11:47.341Z"
     }
   }
 }

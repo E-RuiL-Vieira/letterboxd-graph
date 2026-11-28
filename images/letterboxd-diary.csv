@@ -1,747 +1,364 @@
 date,title,year,rating,rewatch,liked,reviewed,url,reviewUrl,slug,filmUid,lid
-2026-11-27,Rebecca,1940,0.5,0,0,1,https://letterboxd.com/zade/film/rebecca/,https://letterboxd.com/zade/film/rebecca/,rebecca,film:51833,2aQa
-2026-11-22,C'mon C'mon,2021,0.5,0,0,1,https://letterboxd.com/zade/film/cmon-cmon/,https://letterboxd.com/zade/film/cmon-cmon/,cmon-cmon,film:558806,nrI0
-2026-11-22,Made of Honor,2008,2,0,0,1,https://letterboxd.com/zade/film/made-of-honor/,https://letterboxd.com/zade/film/made-of-honor/,made-of-honor,film:45921,1VsC
-2026-11-21,When Evil Lurks,2023,4.5,0,0,1,https://letterboxd.com/zade/film/when-evil-lurks/,https://letterboxd.com/zade/film/when-evil-lurks/,when-evil-lurks,film:666396,rXBe
-2026-11-21,My Mom Is a Character 2,2016,3.5,0,0,1,https://letterboxd.com/zade/film/my-mom-is-a-character-2/,https://letterboxd.com/zade/film/my-mom-is-a-character-2/,my-mom-is-a-character-2,film:160350,6J8U
-2026-11-21,People We Meet on Vacation,2026,3,0,0,1,https://letterboxd.com/zade/film/people-we-meet-on-vacation/,https://letterboxd.com/zade/film/people-we-meet-on-vacation/,people-we-meet-on-vacation,film:932856,D8ME
-2026-11-20,"Rio, 100 Degrees F°",1955,1,0,0,1,https://letterboxd.com/zade/film/rio-100-degrees-f/,https://letterboxd.com/zade/film/rio-100-degrees-f/,rio-100-degrees-f,film:110671,4DUa
-2026-11-20,Eyes Without a Face,1960,3,0,0,1,https://letterboxd.com/zade/film/eyes-without-a-face/,https://letterboxd.com/zade/film/eyes-without-a-face/,eyes-without-a-face,film:31194,1j9i
-2026-11-14,Holidate,2020,1,0,0,1,https://letterboxd.com/zade/film/holidate/,https://letterboxd.com/zade/film/holidate/,holidate,film:542464,mLcc
-2026-11-14,My Best Friend,2026,1,0,0,1,https://letterboxd.com/zade/film/my-best-friend-2026/,https://letterboxd.com/zade/film/my-best-friend-2026/,my-best-friend-2026,film:1141138,LSCw
-2026-11-14,The Christmas Switch,2026,1,0,0,1,https://letterboxd.com/zade/film/the-christmas-switch-2026/,https://letterboxd.com/zade/film/the-christmas-switch-2026/,the-christmas-switch-2026,film:1622379,164y2
-2026-11-13,The Unthinkable Daughter,2026,2.5,0,0,1,https://letterboxd.com/zade/film/the-unthinkable-daughter/,https://letterboxd.com/zade/film/the-unthinkable-daughter/,the-unthinkable-daughter,film:1527850,126Dq
-2026-11-13,Columbus,2017,3,0,0,1,https://letterboxd.com/zade/film/columbus-2017/,https://letterboxd.com/zade/film/columbus-2017/,columbus-2017,film:348456,eCuA
-2026-11-07,Jason X,2001,2.5,0,0,1,https://letterboxd.com/zade/film/jason-x/,https://letterboxd.com/zade/film/jason-x/,jason-x,film:45273,1TM6
-2026-11-06,Hokum,2026,2,0,0,1,https://letterboxd.com/zade/film/hokum/,https://letterboxd.com/zade/film/hokum/,hokum,film:1308587,SUeq
-2026-11-02,Resident Evil,2026,2.5,0,0,1,https://letterboxd.com/zade/film/resident-evil-2026/,https://letterboxd.com/zade/film/resident-evil-2026/,resident-evil-2026,film:1302717,SEXE
-2026-11-01,The Nightmare Before Christmas,1993,3.5,0,0,1,https://letterboxd.com/zade/film/the-nightmare-before-christmas/,https://letterboxd.com/zade/film/the-nightmare-before-christmas/,the-nightmare-before-christmas,film:47119,1YzQ
-2026-11-01,Anyone But You,2023,4,0,0,1,https://letterboxd.com/zade/film/anyone-but-you/,https://letterboxd.com/zade/film/anyone-but-you/,anyone-but-you,film:966990,EzA8
-2026-10-30,Under the Shadow,2016,3,0,0,1,https://letterboxd.com/zade/film/under-the-shadow/,https://letterboxd.com/zade/film/under-the-shadow/,under-the-shadow,film:310401,d1uG
-2026-10-18,House of Wax,2005,4,1,0,1,https://letterboxd.com/zade/film/house-of-wax-2005/1/,https://letterboxd.com/zade/film/house-of-wax-2005/1/,house-of-wax-2005,film:46580,1XaU
-2026-10-16,Night of the Living Dead,1968,3.5,0,0,1,https://letterboxd.com/zade/film/night-of-the-living-dead/,https://letterboxd.com/zade/film/night-of-the-living-dead/,night-of-the-living-dead,film:46330,1WwA
-2026-10-13,Friday the 13th: The Final Chapter,1984,1.5,0,0,1,https://letterboxd.com/zade/film/friday-the-13th-the-final-chapter/,https://letterboxd.com/zade/film/friday-the-13th-the-final-chapter/,friday-the-13th-the-final-chapter,film:46877,1XWO
-2026-10-10,3 Women,1977,3,0,0,1,https://letterboxd.com/zade/film/3-women/,https://letterboxd.com/zade/film/3-women/,3-women,film:23383,YPs
-2026-10-10,The Mummy,1999,2.5,0,0,1,https://letterboxd.com/zade/film/the-mummy-1999/,https://letterboxd.com/zade/film/the-mummy-1999/,the-mummy-1999,film:51554,2a7a
-2026-10-08,Evil Dead Rise,2023,3.5,0,0,1,https://letterboxd.com/zade/film/evil-dead-rise/,https://letterboxd.com/zade/film/evil-dead-rise/,evil-dead-rise,film:636761,qIvo
-2026-10-08,Hell House LLC,2015,0.5,0,0,1,https://letterboxd.com/zade/film/hell-house-llc/,https://letterboxd.com/zade/film/hell-house-llc/,hell-house-llc,film:291112,cdjy
-2026-10-07,Friday the 13th Part III,1982,2,0,0,1,https://letterboxd.com/zade/film/friday-the-13th-part-iii/,https://letterboxd.com/zade/film/friday-the-13th-part-iii/,friday-the-13th-part-iii,film:46879,1XX8
-2026-10-05,Onibaba,1964,1,0,0,1,https://letterboxd.com/zade/film/onibaba/,https://letterboxd.com/zade/film/onibaba/,onibaba,film:49601,252a
-2026-10-02,The Love Witch,2016,2.5,0,0,1,https://letterboxd.com/zade/film/the-love-witch/,https://letterboxd.com/zade/film/the-love-witch/,the-love-witch,film:309555,cZie
-2026-10-02,The Dead Zone,1983,2.5,0,0,1,https://letterboxd.com/zade/film/the-dead-zone/,https://letterboxd.com/zade/film/the-dead-zone/,the-dead-zone,film:45398,1U6g
-2026-10-01,Friday the 13th Part 2,1981,3,0,0,1,https://letterboxd.com/zade/film/friday-the-13th-part-2/,https://letterboxd.com/zade/film/friday-the-13th-part-2/,friday-the-13th-part-2,film:46882,1XXC
-2026-09-30,Verity,2026,4,0,0,1,https://letterboxd.com/zade/film/verity-2026/,https://letterboxd.com/zade/film/verity-2026/,verity-2026,film:1167151,MYia
-2026-09-27,Teen Beach Movie,2013,2.5,0,0,1,https://letterboxd.com/zade/film/teen-beach-movie/,https://letterboxd.com/zade/film/teen-beach-movie/,teen-beach-movie,film:129829,5rKa
-2026-09-27,The Invite,2026,2,0,0,1,https://letterboxd.com/zade/film/the-invite-2026/,https://letterboxd.com/zade/film/the-invite-2026/,the-invite-2026,film:854831,zRNY
-2026-09-25,The Color of Pomegranates,1969,1,1,0,0,https://letterboxd.com/zade/film/the-color-of-pomegranates/1/,,the-color-of-pomegranates,film:35421,1u94
-2026-09-25,Angel's Egg,1985,2.5,0,0,1,https://letterboxd.com/zade/film/angels-egg/,https://letterboxd.com/zade/film/angels-egg/,angels-egg,film:41990,1LeA
-2026-09-18,Friday the 13th,1980,2.5,0,0,1,https://letterboxd.com/zade/film/friday-the-13th/,https://letterboxd.com/zade/film/friday-the-13th/,friday-the-13th,film:49299,24fs
-2026-09-12,Spider-Man: Brand New Day,2026,4.5,0,0,1,https://letterboxd.com/zade/film/spider-man-brand-new-day/,https://letterboxd.com/zade/film/spider-man-brand-new-day/,spider-man-brand-new-day,film:872871,ACJE
-2026-09-11,The Tale of The Princess Kaguya,2013,4,0,0,1,https://letterboxd.com/zade/film/the-tale-of-the-princess-kaguya/,https://letterboxd.com/zade/film/the-tale-of-the-princess-kaguya/,the-tale-of-the-princess-kaguya,film:112956,4JQI
-2026-08-23,Bridget Jones's Diary,2001,2,0,0,1,https://letterboxd.com/zade/film/bridget-joness-diary/,https://letterboxd.com/zade/film/bridget-joness-diary/,bridget-joness-diary,film:51490,29WQ
-2026-08-21,Braindead,1992,2,0,0,1,https://letterboxd.com/zade/film/braindead-1992/,https://letterboxd.com/zade/film/braindead-1992/,braindead-1992,film:51389,29Gy
-2026-08-16,Spirited Away,2001,3.5,0,0,1,https://letterboxd.com/zade/film/spirited-away/,https://letterboxd.com/zade/film/spirited-away/,spirited-away,film:51921,2b4m
-2026-08-16,The Color of Pomegranates,1969,0.5,0,0,1,https://letterboxd.com/zade/film/the-color-of-pomegranates/,https://letterboxd.com/zade/film/the-color-of-pomegranates/,the-color-of-pomegranates,film:35421,1u94
-2026-08-14,I Am Cuba,1964,2.5,0,0,1,https://letterboxd.com/zade/film/i-am-cuba/,https://letterboxd.com/zade/film/i-am-cuba/,i-am-cuba,film:30720,1hUQ
-2026-08-10,The Thing,1982,4,0,0,1,https://letterboxd.com/zade/film/the-thing/,https://letterboxd.com/zade/film/the-thing/,the-thing,film:51155,294O
-2026-08-02,Bingo: The King of the Mornings,2017,3,1,0,0,https://letterboxd.com/zade/film/bingo-the-king-of-the-mornings/1/,,bingo-the-king-of-the-mornings,film:362368,fcGs
-2026-07-31,Elize: Shadows of a Woman,2026,2,0,0,1,https://letterboxd.com/zade/film/elize-shadows-of-a-woman/,https://letterboxd.com/zade/film/elize-shadows-of-a-woman/,elize-shadows-of-a-woman,film:1364689,Vgb8
-2026-07-24,Sambizanga,1972,2,0,0,1,https://letterboxd.com/zade/film/sambizanga/,https://letterboxd.com/zade/film/sambizanga/,sambizanga,film:73717,35LQ
-2026-07-18,Scarface,1983,4,0,0,1,https://letterboxd.com/zade/film/scarface-1983/,https://letterboxd.com/zade/film/scarface-1983/,scarface-1983,film:51939,2b7g
-2026-07-17,Jurassic Park,1993,3,0,0,0,https://letterboxd.com/zade/film/jurassic-park/,,jurassic-park,film:51733,2aA2
-2026-07-05,Backrooms,2026,2,0,0,1,https://letterboxd.com/zade/film/backrooms-2026/,https://letterboxd.com/zade/film/backrooms-2026/,backrooms-2026,film:976419,EY6W
-2026-07-05,Obsession,2025,3,0,0,1,https://letterboxd.com/zade/film/obsession-2025/,https://letterboxd.com/zade/film/obsession-2025/,obsession-2025,film:1234472,PNqo
-2026-06-20,I Saw the TV Glow,2024,1,0,0,1,https://letterboxd.com/zade/film/i-saw-the-tv-glow/,https://letterboxd.com/zade/film/i-saw-the-tv-glow/,i-saw-the-tv-glow,film:772230,woVe
-2026-06-14,Scream 7,2026,1,0,0,1,https://letterboxd.com/zade/film/scream-7/,https://letterboxd.com/zade/film/scream-7/,scream-7,film:1045381,HRvQ
-2026-06-13,Scream VI,2023,2,0,0,1,https://letterboxd.com/zade/film/scream-vi/,https://letterboxd.com/zade/film/scream-vi/,scream-vi,film:839244,zdfW
-2026-06-07,Scream,2022,3,0,0,1,https://letterboxd.com/zade/film/scream-2022/,https://letterboxd.com/zade/film/scream-2022/,scream-2022,film:572119,o0lg
-2026-05-31,Scream 4,2011,4,0,0,1,https://letterboxd.com/zade/film/scream-4/,https://letterboxd.com/zade/film/scream-4/,scream-4,film:23586,Zmc
-2026-05-16,Scream 3,2000,1.5,0,0,0,https://letterboxd.com/zade/film/scream-3/,,scream-3,film:49453,24Ei
-2026-05-09,The Drama,2026,3,0,0,1,https://letterboxd.com/zade/film/the-drama/,https://letterboxd.com/zade/film/the-drama/,the-drama,film:1205494,OA2w
-2026-05-09,Scream 2,1997,2.5,0,0,1,https://letterboxd.com/zade/film/scream-2/,https://letterboxd.com/zade/film/scream-2/,scream-2,film:49454,24Es
-2026-05-09,It Was Just an Accident,2025,3.5,0,0,0,https://letterboxd.com/zade/film/it-was-just-an-accident/,,it-was-just-an-accident,film:1333498,TX2k
-2026-04-26,Chicken Run: Dawn of the Nugget,2023,3,1,0,1,https://letterboxd.com/zade/film/chicken-run-dawn-of-the-nugget/1/,https://letterboxd.com/zade/film/chicken-run-dawn-of-the-nugget/1/,chicken-run-dawn-of-the-nugget,film:450334,iTww
-2026-04-26,Catch Me If You Can,2002,4,0,0,1,https://letterboxd.com/zade/film/catch-me-if-you-can-2002/,https://letterboxd.com/zade/film/catch-me-if-you-can-2002/,catch-me-if-you-can-2002,film:51484,29VS
-2026-04-23,Ocean's Eight,2018,2.5,0,0,1,https://letterboxd.com/zade/film/oceans-eight/,https://letterboxd.com/zade/film/oceans-eight/,oceans-eight,film:337567,eaai
-2026-04-23,The Housemaid,2025,2,0,0,1,https://letterboxd.com/zade/film/the-housemaid-2025/,https://letterboxd.com/zade/film/the-housemaid-2025/,the-housemaid-2025,film:1255319,QFEO
-2026-04-22,The Twilight Saga: Breaking Dawn – Part 2,2012,2,0,0,1,https://letterboxd.com/zade/film/the-twilight-saga-breaking-dawn-part-2/,https://letterboxd.com/zade/film/the-twilight-saga-breaking-dawn-part-2/,the-twilight-saga-breaking-dawn-part-2,film:15076,DdC
-2026-04-18,Ratatouille,2007,4,0,0,1,https://letterboxd.com/zade/film/ratatouille/,https://letterboxd.com/zade/film/ratatouille/,ratatouille,film:50558,27ww
-2026-04-12,Shutter Island,2010,4.5,0,0,1,https://letterboxd.com/zade/film/shutter-island/,https://letterboxd.com/zade/film/shutter-island/,shutter-island,film:45409,1U82
-2026-04-11,Bee Movie,2007,3,0,0,1,https://letterboxd.com/zade/film/bee-movie/,https://letterboxd.com/zade/film/bee-movie/,bee-movie,film:48791,22Vw
-2026-04-04,Gone Girl,2014,3.5,1,0,1,https://letterboxd.com/zade/film/gone-girl/,https://letterboxd.com/zade/film/gone-girl/,gone-girl,film:149857,6hQu
-2026-03-08,The Perfect Neighbor,2025,1,0,0,1,https://letterboxd.com/zade/film/the-perfect-neighbour/,https://letterboxd.com/zade/film/the-perfect-neighbour/,the-perfect-neighbour,film:1284157,RSG6
-2026-03-08,Together,2025,3,0,0,1,https://letterboxd.com/zade/film/together-2025/,https://letterboxd.com/zade/film/together-2025/,together-2025,film:1125397,LdFE
-2026-03-07,Under the Silver Lake,2018,2.5,0,0,1,https://letterboxd.com/zade/film/under-the-silver-lake/,https://letterboxd.com/zade/film/under-the-silver-lake/,under-the-silver-lake,film:330810,dSAs
-2026-02-21,Marty Supreme,2025,4,0,0,1,https://letterboxd.com/zade/film/marty-supreme/,https://letterboxd.com/zade/film/marty-supreme/,marty-supreme,film:1197499,Off0
-2026-02-20,Christiane F.,1981,3,0,0,1,https://letterboxd.com/zade/film/christiane-f/,https://letterboxd.com/zade/film/christiane-f/,christiane-f,film:47012,1YiA
-2026-02-17,Sirāt,2025,1,0,0,1,https://letterboxd.com/zade/film/sirat-2025/,https://letterboxd.com/zade/film/sirat-2025/,sirat-2025,film:1037777,HxJo
-2026-02-10,Lending My Wings,2020,4.5,0,0,0,https://letterboxd.com/zade/film/lending-my-wings/,,lending-my-wings,film:1284711,RU7s
-2026-02-07,Die My Love,2025,3,0,0,1,https://letterboxd.com/zade/film/die-my-love/,https://letterboxd.com/zade/film/die-my-love/,die-my-love,film:931480,D5cI
-2026-01-29,Hamnet,2025,2,0,0,1,https://letterboxd.com/zade/film/hamnet/,https://letterboxd.com/zade/film/hamnet/,hamnet,film:772232,woVy
-2026-01-27,Train Dreams,2025,3.5,0,0,1,https://letterboxd.com/zade/film/train-dreams/,https://letterboxd.com/zade/film/train-dreams/,train-dreams,film:1125383,LdDo
-2026-01-25,Sentimental Value,2025,2.5,0,0,1,https://letterboxd.com/zade/film/sentimental-value-2025/,https://letterboxd.com/zade/film/sentimental-value-2025/,sentimental-value-2025,film:1013357,GwcG
-2026-01-24,The King of Comedy,1982,4.5,1,0,0,https://letterboxd.com/zade/film/the-king-of-comedy/2/,,the-king-of-comedy,film:51794,2aJS
-2026-01-17,Taxi Driver,1976,3,1,0,0,https://letterboxd.com/zade/film/taxi-driver/2/,,taxi-driver,film:51947,2b8y
-2026-01-04,The Blair Witch Project,1999,2.5,0,0,1,https://letterboxd.com/zade/film/the-blair-witch-project/,https://letterboxd.com/zade/film/the-blair-witch-project/,the-blair-witch-project,film:50159,26ua
-2026-01-04,The Phoenician Scheme,2025,3,0,0,1,https://letterboxd.com/zade/film/the-phoenician-scheme/,https://letterboxd.com/zade/film/the-phoenician-scheme/,the-phoenician-scheme,film:1025047,H0Ca
-2026-01-02,Materialists,2025,3,0,0,1,https://letterboxd.com/zade/film/materialists/,https://letterboxd.com/zade/film/materialists/,materialists,film:1024562,GZlW
-2026-01-01,[REC]²,2009,2,0,0,1,https://letterboxd.com/zade/film/rec-2/,https://letterboxd.com/zade/film/rec-2/,rec-2,film:46011,1VH8
-2026-01-01,[REC],2007,2.5,0,0,1,https://letterboxd.com/zade/film/rec/,https://letterboxd.com/zade/film/rec/,rec,film:47803,20ma
-2025-12-18,Dallas Buyers Club,2013,2.5,0,0,1,https://letterboxd.com/zade/film/dallas-buyers-club/,https://letterboxd.com/zade/film/dallas-buyers-club/,dallas-buyers-club,film:114605,4O8G
-2025-12-18,The Hateful Eight,2015,3,0,0,1,https://letterboxd.com/zade/film/the-hateful-eight/,https://letterboxd.com/zade/film/the-hateful-eight/,the-hateful-eight,film:197012,8gw8
-2025-12-17,Bugonia,2025,1.5,0,0,1,https://letterboxd.com/zade/film/bugonia/,https://letterboxd.com/zade/film/bugonia/,bugonia,film:625400,qeWY
-2025-12-14,Shazam!,2019,2,0,0,1,https://letterboxd.com/zade/film/shazam/,https://letterboxd.com/zade/film/shazam/,shazam,film:213190,8WBu
-2025-12-05,We All Loved Each Other So Much,1974,3,0,0,1,https://letterboxd.com/zade/film/we-all-loved-each-other-so-much/,https://letterboxd.com/zade/film/we-all-loved-each-other-so-much/,we-all-loved-each-other-so-much,film:22802,XjK
-2025-12-02,Rear Window,1954,3,0,0,1,https://letterboxd.com/zade/film/rear-window/,https://letterboxd.com/zade/film/rear-window/,rear-window,film:51552,2a6Q
-2025-11-21,Do the Right Thing,1989,1,0,0,1,https://letterboxd.com/zade/film/do-the-right-thing/,https://letterboxd.com/zade/film/do-the-right-thing/,do-the-right-thing,film:51228,29gA
-2025-11-19,Good Boy,2025,3,0,0,1,https://letterboxd.com/zade/film/good-boy-2025/,https://letterboxd.com/zade/film/good-boy-2025/,good-boy-2025,film:1301581,SC0q
-2025-11-16,The Secret Agent,2025,4.5,0,0,1,https://letterboxd.com/zade/film/the-secret-agent-2025/,https://letterboxd.com/zade/film/the-secret-agent-2025/,the-secret-agent-2025,film:1104348,KkUE
-2025-11-12,The Long Walk,2025,3.5,0,0,1,https://letterboxd.com/zade/film/the-long-walk-2025/,https://letterboxd.com/zade/film/the-long-walk-2025/,the-long-walk-2025,film:531316,mic8
-2025-11-09,Frankenstein,2025,3,0,0,1,https://letterboxd.com/zade/film/frankenstein-2025/,https://letterboxd.com/zade/film/frankenstein-2025/,frankenstein-2025,film:958100,Ecsg
-2025-11-02,The Woman King,2022,3,0,0,1,https://letterboxd.com/zade/film/the-woman-king/,https://letterboxd.com/zade/film/the-woman-king/,the-woman-king,film:647008,r9a8
-2025-10-31,Rosemary's Baby,1968,4,0,0,1,https://letterboxd.com/zade/film/rosemarys-baby/,https://letterboxd.com/zade/film/rosemarys-baby/,rosemarys-baby,film:51347,29zM
-2025-10-26,Dear John,2010,3,1,0,1,https://letterboxd.com/zade/film/dear-john/,https://letterboxd.com/zade/film/dear-john/,dear-john,film:37597,1zO2
-2025-10-26,Good Manners,2017,3.5,0,0,1,https://letterboxd.com/zade/film/good-manners/,https://letterboxd.com/zade/film/good-manners/,good-manners,film:242302,aakY
-2025-10-25,Scary Movie,2000,3,1,0,0,https://letterboxd.com/zade/film/scary-movie-2000/1/,,scary-movie-2000,film:49443,24CG
-2025-10-22,Gremlins,1984,3.5,0,0,0,https://letterboxd.com/zade/film/gremlins/,,gremlins,film:51226,29gg
-2025-10-21,The Exorcist,1973,3,0,0,0,https://letterboxd.com/zade/film/the-exorcist/,,the-exorcist,film:47048,1Yoo
-2025-10-21,Tag,2015,1,0,0,1,https://letterboxd.com/zade/film/tag/,https://letterboxd.com/zade/film/tag/,tag,film:269661,bjvI
-2025-10-17,A Wolf at the Door,2013,3.5,0,0,1,https://letterboxd.com/zade/film/a-wolf-at-the-door/,https://letterboxd.com/zade/film/a-wolf-at-the-door/,a-wolf-at-the-door,film:152108,6nHy
-2025-10-15,Scream,1996,3,0,0,0,https://letterboxd.com/zade/film/scream/,,scream,film:49455,24EC
-2025-10-02,One Battle After Another,2025,4,0,0,0,https://letterboxd.com/zade/film/one-battle-after-another/,,one-battle-after-another,film:951277,DUHM
-2025-09-29,The Twilight Saga: Breaking Dawn – Part 1,2011,1.5,0,0,1,https://letterboxd.com/zade/film/the-twilight-saga-breaking-dawn-part-1/,https://letterboxd.com/zade/film/the-twilight-saga-breaking-dawn-part-1/,the-twilight-saga-breaking-dawn-part-1,film:15077,DdM
-2025-09-22,Prometheus,2012,3.5,0,0,1,https://letterboxd.com/zade/film/prometheus/,https://letterboxd.com/zade/film/prometheus/,prometheus,film:58486,2s9e
-2025-09-21,The Twilight Saga: Eclipse,2010,2,0,0,1,https://letterboxd.com/zade/film/the-twilight-saga-eclipse/,https://letterboxd.com/zade/film/the-twilight-saga-eclipse/,the-twilight-saga-eclipse,film:37088,1ytW
-2025-09-21,The Twilight Saga: New Moon,2009,3,1,0,0,https://letterboxd.com/zade/film/the-twilight-saga-new-moon/1/,,the-twilight-saga-new-moon,film:40480,1Hj2
-2025-09-21,Ghost Killer,2024,3,0,0,0,https://letterboxd.com/zade/film/ghost-killer-2024/,,ghost-killer-2024,film:1210083,OLYG
-2025-09-17,Sex and the City 2,2010,1.5,0,0,1,https://letterboxd.com/zade/film/sex-and-the-city-2/1/,https://letterboxd.com/zade/film/sex-and-the-city-2/1/,sex-and-the-city-2,film:26722,17w0
-2025-09-17,Sex and the City,2008,3,0,0,0,https://letterboxd.com/zade/film/sex-and-the-city/,,sex-and-the-city,film:49243,246q
-2025-09-14,The Twilight Saga: New Moon,2009,3,0,0,0,https://letterboxd.com/zade/film/the-twilight-saga-new-moon/,,the-twilight-saga-new-moon,film:40480,1Hj2
-2025-09-11,Weapons,2025,4,0,0,1,https://letterboxd.com/zade/film/weapons-2025/,https://letterboxd.com/zade/film/weapons-2025/,weapons-2025,film:972109,EMTM
-2025-09-05,The Nice Guys,2016,3,0,0,1,https://letterboxd.com/zade/film/the-nice-guys/,https://letterboxd.com/zade/film/the-nice-guys/,the-nice-guys,film:216301,94Hg
-2025-09-04,Hacksaw Ridge,2016,2,0,0,1,https://letterboxd.com/zade/film/hacksaw-ridge/,https://letterboxd.com/zade/film/hacksaw-ridge/,hacksaw-ridge,film:251872,azew
-2025-08-23,Blade Runner 2049,2017,3.5,0,0,1,https://letterboxd.com/zade/film/blade-runner-2049/,https://letterboxd.com/zade/film/blade-runner-2049/,blade-runner-2049,film:265439,b8wK
-2025-08-22,The Terminal,2004,3.5,0,0,1,https://letterboxd.com/zade/film/the-terminal/,https://letterboxd.com/zade/film/the-terminal/,the-terminal,film:51527,2a2O
-2025-08-22,Funny Games,1997,0.5,0,0,1,https://letterboxd.com/zade/film/funny-games/,https://letterboxd.com/zade/film/funny-games/,funny-games,film:46418,1WKM
-2025-08-18,Captain Fantastic,2016,2,0,0,1,https://letterboxd.com/zade/film/captain-fantastic/,https://letterboxd.com/zade/film/captain-fantastic/,captain-fantastic,film:263215,b2K2
-2025-08-18,Adaptation.,2002,3,0,0,1,https://letterboxd.com/zade/film/adaptation/,https://letterboxd.com/zade/film/adaptation/,adaptation,film:50112,26mA
-2025-08-17,Planet of the Apes,1968,3.5,0,0,1,https://letterboxd.com/zade/film/planet-of-the-apes/,https://letterboxd.com/zade/film/planet-of-the-apes/,planet-of-the-apes,film:51281,29p8
-2025-08-17,Vanilla Sky,2001,2.5,0,0,1,https://letterboxd.com/zade/film/vanilla-sky/,https://letterboxd.com/zade/film/vanilla-sky/,vanilla-sky,film:50702,27TK
-2025-08-17,Drive-Away Dolls,2024,2,0,0,1,https://letterboxd.com/zade/film/drive-away-dolls/1/,https://letterboxd.com/zade/film/drive-away-dolls/1/,drive-away-dolls,film:861250,A8vi
-2025-08-17,Chuck Billy and The Marvelous Guava Tree,2024,3,0,0,1,https://letterboxd.com/zade/film/chuck-billy-and-the-marvelous-guava-tree/,https://letterboxd.com/zade/film/chuck-billy-and-the-marvelous-guava-tree/,chuck-billy-and-the-marvelous-guava-tree,film:840795,zhi6
-2025-08-15,Aftersun,2022,4,1,0,0,https://letterboxd.com/zade/film/aftersun/1/,,aftersun,film:868558,Arw0
-2025-08-15,Requiem for a Dream,2000,4,0,0,1,https://letterboxd.com/zade/film/requiem-for-a-dream/,https://letterboxd.com/zade/film/requiem-for-a-dream/,requiem-for-a-dream,film:51483,29VI
-2025-08-14,Creep,2014,3,0,0,0,https://letterboxd.com/zade/film/creep-2014/,,creep-2014,film:174928,7l4c
-2025-08-12,28 Years Later,2025,2.5,0,0,1,https://letterboxd.com/zade/film/28-years-later/,https://letterboxd.com/zade/film/28-years-later/,28-years-later,film:992786,FEGM
-2025-08-10,Lars and the Real Girl,2007,4.5,0,0,1,https://letterboxd.com/zade/film/lars-and-the-real-girl/,https://letterboxd.com/zade/film/lars-and-the-real-girl/,lars-and-the-real-girl,film:48234,21tG
-2025-08-10,Donnie Darko,2001,3,0,0,1,https://letterboxd.com/zade/film/donnie-darko/,https://letterboxd.com/zade/film/donnie-darko/,donnie-darko,film:51910,2b2A
-2025-08-10,All About My Mother,1999,3,0,0,1,https://letterboxd.com/zade/film/all-about-my-mother/,https://letterboxd.com/zade/film/all-about-my-mother/,all-about-my-mother,film:51951,2b9c
-2025-08-01,Sorry to Bother You,2018,3.5,0,0,1,https://letterboxd.com/zade/film/sorry-to-bother-you/1/,https://letterboxd.com/zade/film/sorry-to-bother-you/1/,sorry-to-bother-you,film:358271,f21E
-2025-07-26,A Man Called Otto,2022,3,0,0,1,https://letterboxd.com/zade/film/a-man-called-otto/,https://letterboxd.com/zade/film/a-man-called-otto/,a-man-called-otto,film:842221,zl06
-2025-07-26,Until Dawn,2025,1,0,0,1,https://letterboxd.com/zade/film/until-dawn-2025/,https://letterboxd.com/zade/film/until-dawn-2025/,until-dawn-2025,film:1115597,KOb0
-2025-07-26,Beautiful Boy,2018,2.5,0,0,1,https://letterboxd.com/zade/film/beautiful-boy-2018/,https://letterboxd.com/zade/film/beautiful-boy-2018/,beautiful-boy-2018,film:384058,g76Q
-2025-07-26,How to Make Millions Before Grandma Dies,2024,4,0,0,1,https://letterboxd.com/zade/film/how-to-make-millions-before-grandma-dies/,https://letterboxd.com/zade/film/how-to-make-millions-before-grandma-dies/,how-to-make-millions-before-grandma-dies,film:995274,FLa4
-2025-07-25,The Taste of Tea,2004,1.5,0,0,1,https://letterboxd.com/zade/film/the-taste-of-tea/,https://letterboxd.com/zade/film/the-taste-of-tea/,the-taste-of-tea,film:42459,1Mse
-2025-07-25,"Master, a Building in Copacabana",2002,5,0,0,1,https://letterboxd.com/zade/film/master-a-building-in-copacabana/,https://letterboxd.com/zade/film/master-a-building-in-copacabana/,master-a-building-in-copacabana,film:6434,gJK
-2025-07-25,Vitória,2025,1,0,0,1,https://letterboxd.com/zade/film/vitoria-2025/,https://letterboxd.com/zade/film/vitoria-2025/,vitoria-2025,film:941254,DuDa
-2025-07-21,But I'm a Cheerleader,1999,3.5,0,0,1,https://letterboxd.com/zade/film/but-im-a-cheerleader/,https://letterboxd.com/zade/film/but-im-a-cheerleader/,but-im-a-cheerleader,film:38800,1CW4
-2025-07-21,The Happytime Murders,2018,3,0,0,0,https://letterboxd.com/zade/film/the-happytime-murders/,,the-happytime-murders,film:347072,eyTm
-2025-07-20,Bring Her Back,2025,3,0,0,1,https://letterboxd.com/zade/film/bring-her-back/,https://letterboxd.com/zade/film/bring-her-back/,bring-her-back,film:1037627,Hxlc
-2025-07-19,Reflections of a Blender,2010,4,0,0,0,https://letterboxd.com/zade/film/reflections-of-a-blender/,,reflections-of-a-blender,film:118498,4YgA
-2025-07-18,28 Weeks Later,2007,3.5,0,0,0,https://letterboxd.com/zade/film/28-weeks-later/,,28-weeks-later,film:50972,28Bi
-2025-07-18,Snowpiercer,2013,3,0,0,0,https://letterboxd.com/zade/film/snowpiercer/,,snowpiercer,film:88488,3Icg
-2025-07-17,Addams Family Values,1993,3,0,0,1,https://letterboxd.com/zade/film/addams-family-values/,https://letterboxd.com/zade/film/addams-family-values/,addams-family-values,film:50111,26mq
-2025-07-16,Superman,2025,4.5,0,0,1,https://letterboxd.com/zade/film/superman-2025/,https://letterboxd.com/zade/film/superman-2025/,superman-2025,film:957050,E9IU
-2025-07-13,Where the Wild Things Are,2009,1,0,0,1,https://letterboxd.com/zade/film/where-the-wild-things-are/,https://letterboxd.com/zade/film/where-the-wild-things-are/,where-the-wild-things-are,film:41519,1K0C
-2025-07-13,Primer,2004,3.5,0,0,1,https://letterboxd.com/zade/film/primer/,https://letterboxd.com/zade/film/primer/,primer,film:2682,6YA
-2025-07-12,Game Night,2018,3,0,0,1,https://letterboxd.com/zade/film/game-night/,https://letterboxd.com/zade/film/game-night/,game-night,film:378048,fRtu
-2025-07-12,My Life as a Zucchini,2016,5,0,0,1,https://letterboxd.com/zade/film/my-life-as-a-zucchini/,https://letterboxd.com/zade/film/my-life-as-a-zucchini/,my-life-as-a-zucchini,film:327909,dL2y
-2025-07-12,Shiva Baby,2020,4,0,0,1,https://letterboxd.com/zade/film/shiva-baby-2020/,https://letterboxd.com/zade/film/shiva-baby-2020/,shiva-baby-2020,film:589093,oIv0
-2025-07-11,Spotlight,2015,3,0,0,1,https://letterboxd.com/zade/film/spotlight/,https://letterboxd.com/zade/film/spotlight/,spotlight,film:241430,a84k
-2025-07-04,Eyes Wide Shut,1999,2,0,0,1,https://letterboxd.com/zade/film/eyes-wide-shut/,https://letterboxd.com/zade/film/eyes-wide-shut/,eyes-wide-shut,film:51717,2axs
-2025-07-03,Barbarian,2022,3,0,0,1,https://letterboxd.com/zade/film/barbarian-2022/,https://letterboxd.com/zade/film/barbarian-2022/,barbarian-2022,film:819648,yohi
-2025-07-03,How to Train Your Dragon,2010,4.5,0,0,1,https://letterboxd.com/zade/film/how-to-train-your-dragon/,https://letterboxd.com/zade/film/how-to-train-your-dragon/,how-to-train-your-dragon,film:46460,1WRy
-2025-07-02,28 Days Later,2002,4,0,0,0,https://letterboxd.com/zade/film/28-days-later/,,28-days-later,film:51881,2aXU
-2025-06-29,The Addams Family,1991,3,0,0,1,https://letterboxd.com/zade/film/the-addams-family/,https://letterboxd.com/zade/film/the-addams-family/,the-addams-family,film:50017,267g
-2025-06-27,Movie 43,2013,1,0,0,1,https://letterboxd.com/zade/film/movie-43/,https://letterboxd.com/zade/film/movie-43/,movie-43,film:74355,37qK
-2025-06-26,Run Lola Run,1998,3,0,0,0,https://letterboxd.com/zade/film/run-lola-run/,,run-lola-run,film:51946,2b8o
-2025-06-23,Babygirl,2024,0.5,0,0,1,https://letterboxd.com/zade/film/babygirl-2024/,https://letterboxd.com/zade/film/babygirl-2024/,babygirl-2024,film:989125,Fvai
-2025-06-22,KPop Demon Hunters,2025,2.5,0,0,1,https://letterboxd.com/zade/film/kpop-demon-hunters/,https://letterboxd.com/zade/film/kpop-demon-hunters/,kpop-demon-hunters,film:720953,ufwK
-2025-06-21,Judas and the Black Messiah,2021,5,0,0,1,https://letterboxd.com/zade/film/judas-and-the-black-messiah/,https://letterboxd.com/zade/film/judas-and-the-black-messiah/,judas-and-the-black-messiah,film:511342,lsew
-2025-06-16,Dawn of the Dead,2004,3.5,0,0,1,https://letterboxd.com/zade/film/dawn-of-the-dead-2004/,https://letterboxd.com/zade/film/dawn-of-the-dead-2004/,dawn-of-the-dead-2004,film:51229,29gK
-2025-06-15,Boyhood,2014,3,0,0,1,https://letterboxd.com/zade/film/boyhood/,https://letterboxd.com/zade/film/boyhood/,boyhood,film:71927,3178
-2025-06-14,Lisa Frankenstein,2024,4,1,0,0,https://letterboxd.com/zade/film/lisa-frankenstein/1/,,lisa-frankenstein,film:895007,ByjY
-2025-06-14,The VelociPastor,2017,3,0,0,1,https://letterboxd.com/zade/film/the-velocipastor/,https://letterboxd.com/zade/film/the-velocipastor/,the-velocipastor,film:389620,glzW
-2025-06-13,Possession,1981,0.5,0,0,1,https://letterboxd.com/zade/film/possession/,https://letterboxd.com/zade/film/possession/,possession,film:38374,1BPm
-2025-06-10,Taste of Cherry,1997,2,0,0,1,https://letterboxd.com/zade/film/taste-of-cherry/,https://letterboxd.com/zade/film/taste-of-cherry/,taste-of-cherry,film:32345,1m8W
-2025-06-08,Mickey 17,2025,3,0,0,1,https://letterboxd.com/zade/film/mickey-17/,https://letterboxd.com/zade/film/mickey-17/,mickey-17,film:620281,q1Dk
-2025-05-31,Fargo,1996,4,0,0,0,https://letterboxd.com/zade/film/fargo/,,fargo,film:51781,2aHM
-2025-05-30,Ponyo,2008,3.5,0,0,0,https://letterboxd.com/zade/film/ponyo/,,ponyo,film:44594,1S0A
-2025-05-30,Mars Attacks!,1996,2,0,0,1,https://letterboxd.com/zade/film/mars-attacks/,https://letterboxd.com/zade/film/mars-attacks/,mars-attacks,film:51975,2bd4
-2025-05-30,What We Do in the Shadows,2014,3.5,0,0,1,https://letterboxd.com/zade/film/what-we-do-in-the-shadows/,https://letterboxd.com/zade/film/what-we-do-in-the-shadows/,what-we-do-in-the-shadows,film:172537,7eQy
-2025-05-25,Companion,2025,3.5,0,0,0,https://letterboxd.com/zade/film/companion-2025/,,companion-2025,film:977172,F04o
-2025-05-23,Melancholia,2011,3,0,0,1,https://letterboxd.com/zade/film/melancholia/,https://letterboxd.com/zade/film/melancholia/,melancholia,film:4549,bPI
-2025-05-23,All Saints,2017,2,0,0,1,https://letterboxd.com/zade/film/all-saints/,https://letterboxd.com/zade/film/all-saints/,all-saints,film:382878,g42w
-2025-05-07,Thunderbolts*,2025,2.5,0,0,1,https://letterboxd.com/zade/film/thunderbolts/,https://letterboxd.com/zade/film/thunderbolts/,thunderbolts,film:887653,BfbQ
-2025-05-01,Jojo Rabbit,2019,4,0,0,1,https://letterboxd.com/zade/film/jojo-rabbit/,https://letterboxd.com/zade/film/jojo-rabbit/,jojo-rabbit,film:444600,iEBG
-2025-05-01,Contra-Filé,2019,4,0,0,1,https://letterboxd.com/zade/film/contra-file/,https://letterboxd.com/zade/film/contra-file/,contra-file,film:619181,pYLU
-2025-05-01,The Wolf House,2018,2.5,0,0,1,https://letterboxd.com/zade/film/the-wolf-house/,https://letterboxd.com/zade/film/the-wolf-house/,the-wolf-house,film:429571,i1vE
-2025-04-27,We Live in Time,2024,3,0,0,1,https://letterboxd.com/zade/film/we-live-in-time/,https://letterboxd.com/zade/film/we-live-in-time/,we-live-in-time,film:991786,FC5u
-2025-04-27,Sinners,2025,4,0,0,1,https://letterboxd.com/zade/film/sinners-2025/,https://letterboxd.com/zade/film/sinners-2025/,sinners-2025,film:1116600,KQMM
-2025-04-25,They Live,1988,3.5,0,0,1,https://letterboxd.com/zade/film/they-live/,https://letterboxd.com/zade/film/they-live/,they-live,film:47798,20lm
-2025-04-24,Novocaine,2025,3,0,0,1,https://letterboxd.com/zade/film/novocaine-2025/,https://letterboxd.com/zade/film/novocaine-2025/,novocaine-2025,film:1081017,JmdA
-2025-04-18,City of God,2002,4,0,0,1,https://letterboxd.com/zade/film/city-of-god/,https://letterboxd.com/zade/film/city-of-god/,city-of-god,film:51523,2a2a
-2025-04-17,I'm Still Here,2024,5,1,0,0,https://letterboxd.com/zade/film/im-still-here-2024/1/,,im-still-here-2024,film:901671,BPEO
-2025-04-17,Central Station,1998,4,0,0,0,https://letterboxd.com/zade/film/central-station/,,central-station,film:51458,29RG
-2025-04-13,"Basic Sanitation, the Movie",2007,4.5,0,0,1,https://letterboxd.com/zade/film/basic-sanitation-the-movie/,https://letterboxd.com/zade/film/basic-sanitation-the-movie/,basic-sanitation-the-movie,film:537,1oC
-2025-04-04,Groundhog Day,1993,3.5,0,0,1,https://letterboxd.com/zade/film/groundhog-day/,https://letterboxd.com/zade/film/groundhog-day/,groundhog-day,film:51914,2b3e
-2025-03-14,"Night Is Short, Walk On Girl",2017,3.5,0,0,1,https://letterboxd.com/zade/film/night-is-short-walk-on-girl/,https://letterboxd.com/zade/film/night-is-short-walk-on-girl/,night-is-short-walk-on-girl,film:363460,ffwA
-2025-02-28,A Clockwork Orange,1971,3,0,0,1,https://letterboxd.com/zade/film/a-clockwork-orange/,https://letterboxd.com/zade/film/a-clockwork-orange/,a-clockwork-orange,film:51867,2aVE
-2025-02-22,Flow,2024,5,0,0,1,https://letterboxd.com/zade/film/flow-2024/,https://letterboxd.com/zade/film/flow-2024/,flow-2024,film:739451,v1Ei
-2025-02-22,The Brutalist,2024,1.5,0,0,1,https://letterboxd.com/zade/film/the-brutalist/,https://letterboxd.com/zade/film/the-brutalist/,the-brutalist,film:478428,k4BO
-2025-02-19,Queer,2024,0.5,0,0,1,https://letterboxd.com/zade/film/queer-2024/,https://letterboxd.com/zade/film/queer-2024/,queer-2024,film:955184,E4RW
-2025-02-16,Maria,2024,1.5,0,0,1,https://letterboxd.com/zade/film/maria-2024/,https://letterboxd.com/zade/film/maria-2024/,maria-2024,film:936040,Dh4c
-2025-02-16,The Girl with the Needle,2024,4.5,0,0,1,https://letterboxd.com/zade/film/the-girl-with-the-needle/,https://letterboxd.com/zade/film/the-girl-with-the-needle/,the-girl-with-the-needle,film:1116321,KQ3M
-2025-02-12,Nickel Boys,2024,4,0,0,1,https://letterboxd.com/zade/film/nickel-boys/,https://letterboxd.com/zade/film/nickel-boys/,nickel-boys,film:926589,CStQ
-2025-02-11,A Complete Unknown,2024,0.5,0,0,1,https://letterboxd.com/zade/film/a-complete-unknown/,https://letterboxd.com/zade/film/a-complete-unknown/,a-complete-unknown,film:586583,oBYa
-2025-02-04,Wicked,2024,3,0,0,1,https://letterboxd.com/zade/film/wicked-2024/,https://letterboxd.com/zade/film/wicked-2024/,wicked-2024,film:337036,e8ME
-2025-01-28,A Real Pain,2024,3,0,0,1,https://letterboxd.com/zade/film/a-real-pain/,https://letterboxd.com/zade/film/a-real-pain/,a-real-pain,film:913258,CjNG
-2025-01-27,Anora,2024,0.5,0,0,1,https://letterboxd.com/zade/film/anora/,https://letterboxd.com/zade/film/anora/,anora,film:959540,Egcw
-2025-01-27,Emilia Pérez,2024,0.5,0,0,1,https://letterboxd.com/zade/film/emilia-perez/,https://letterboxd.com/zade/film/emilia-perez/,emilia-perez,film:877608,AP3G
-2025-01-23,Conclave,2024,4,0,0,1,https://letterboxd.com/zade/film/conclave/,https://letterboxd.com/zade/film/conclave/,conclave,film:877253,AO8q
-2025-01-20,Battle Royale,2000,3,0,0,1,https://letterboxd.com/zade/film/battle-royale/,https://letterboxd.com/zade/film/battle-royale/,battle-royale,film:49810,25zS
-2025-01-17,Eraserhead,1977,2.5,0,0,1,https://letterboxd.com/zade/film/eraserhead/,https://letterboxd.com/zade/film/eraserhead/,eraserhead,film:51184,299u
-2025-01-17,Perfect Days,2023,3,0,0,1,https://letterboxd.com/zade/film/perfect-days-2023/,https://letterboxd.com/zade/film/perfect-days-2023/,perfect-days-2023,film:879229,ATh8
-2025-01-15,Nosferatu,2024,3,0,0,1,https://letterboxd.com/zade/film/nosferatu-2024/,https://letterboxd.com/zade/film/nosferatu-2024/,nosferatu-2024,film:359505,f5eG
-2024-12-25,Yi Yi,2000,1,0,0,1,https://letterboxd.com/zade/film/yi-yi/,https://letterboxd.com/zade/film/yi-yi/,yi-yi,film:35988,1vCw
-2024-11-29,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,1964,3,0,0,1,https://letterboxd.com/zade/film/dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb/,https://letterboxd.com/zade/film/dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb/,dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb,film:51218,29eY
-2024-11-17,The Sixth Sense,1999,3,0,0,1,https://letterboxd.com/zade/film/the-sixth-sense/,https://letterboxd.com/zade/film/the-sixth-sense/,the-sixth-sense,film:51407,29Js
-2024-11-15,Deadpool & Wolverine,2024,2.5,0,0,1,https://letterboxd.com/zade/film/deadpool-wolverine/,https://letterboxd.com/zade/film/deadpool-wolverine/,deadpool-wolverine,film:462870,jq8s
-2024-11-14,I'm Still Here,2024,5,0,0,1,https://letterboxd.com/zade/film/im-still-here-2024/,https://letterboxd.com/zade/film/im-still-here-2024/,im-still-here-2024,film:901671,BPEO
-2024-11-03,My Best Friend's Exorcism,2022,1,0,0,1,https://letterboxd.com/zade/film/my-best-friends-exorcism/,https://letterboxd.com/zade/film/my-best-friends-exorcism/,my-best-friends-exorcism,film:733404,uLUY
-2024-11-03,Lisa Frankenstein,2024,4,0,0,1,https://letterboxd.com/zade/film/lisa-frankenstein/,https://letterboxd.com/zade/film/lisa-frankenstein/,lisa-frankenstein,film:895007,ByjY
-2024-11-03,Parasite,2019,5,1,1,0,https://letterboxd.com/zade/film/parasite-2019/3/,,parasite-2019,film:426406,hTha
-2024-11-01,Halloween,1978,4.5,0,0,1,https://letterboxd.com/zade/film/halloween-1978/,https://letterboxd.com/zade/film/halloween-1978/,halloween-1978,film:60298,2wRu
-2024-10-31,Alien: Romulus,2024,2,0,0,1,https://letterboxd.com/zade/film/alien-romulus/,https://letterboxd.com/zade/film/alien-romulus/,alien-romulus,film:850459,zGqO
-2024-10-26,"Love, Rosie",2014,5,1,1,0,https://letterboxd.com/zade/film/love-rosie/,,love-rosie,film:143875,62hE
-2024-10-25,The Lighthouse,2019,2.5,0,0,1,https://letterboxd.com/zade/film/the-lighthouse-2019/,https://letterboxd.com/zade/film/the-lighthouse-2019/,the-lighthouse-2019,film:433863,icFU
-2024-10-25,I Saw the Devil,2010,5,0,0,1,https://letterboxd.com/zade/film/i-saw-the-devil/,https://letterboxd.com/zade/film/i-saw-the-devil/,i-saw-the-devil,film:15827,FaK
-2024-10-24,Titane,2021,1,0,0,1,https://letterboxd.com/zade/film/titane/,https://letterboxd.com/zade/film/titane/,titane,film:556553,nlQC
-2024-10-23,Fresh,2022,4,0,0,1,https://letterboxd.com/zade/film/fresh-2022/,https://letterboxd.com/zade/film/fresh-2022/,fresh-2022,film:706064,tCNi
-2024-10-19,The Substance,2024,3.5,0,0,1,https://letterboxd.com/zade/film/the-substance/,https://letterboxd.com/zade/film/the-substance/,the-substance,film:838140,zanS
-2024-10-18,The Wild Robot,2024,4,0,0,1,https://letterboxd.com/zade/film/the-wild-robot/,https://letterboxd.com/zade/film/the-wild-robot/,the-wild-robot,film:1071196,IWFy
-2024-10-11,Hatching,2022,1,0,0,1,https://letterboxd.com/zade/film/hatching/,https://letterboxd.com/zade/film/hatching/,hatching,film:446917,iKDo
-2024-09-20,A Girl Walks Home Alone at Night,2014,3,0,0,1,https://letterboxd.com/zade/film/a-girl-walks-home-alone-at-night/,https://letterboxd.com/zade/film/a-girl-walks-home-alone-at-night/,a-girl-walks-home-alone-at-night,film:176053,7nZE
-2024-09-15,The Help,2011,4,0,0,1,https://letterboxd.com/zade/film/the-help/,https://letterboxd.com/zade/film/the-help/,the-help,film:15620,EDm
-2024-09-15,Kinds of Kindness,2024,3.5,0,0,1,https://letterboxd.com/zade/film/kinds-of-kindness/,https://letterboxd.com/zade/film/kinds-of-kindness/,kinds-of-kindness,film:928261,CWPw
-2024-09-15,Longlegs,2024,2,0,0,1,https://letterboxd.com/zade/film/longlegs/,https://letterboxd.com/zade/film/longlegs/,longlegs,film:1110059,KzLM
-2024-09-13,The Legend of Pipi,2022,4,0,0,0,https://letterboxd.com/zade/film/the-legend-of-pipi/,,the-legend-of-pipi,film:901229,BOvw
-2024-09-13,Under This Luminous Sky,2022,4.5,0,0,0,https://letterboxd.com/zade/film/under-this-luminous-sky/,,under-this-luminous-sky,film:896526,BCgY
-2024-09-13,Tellervo,2023,4,0,0,0,https://letterboxd.com/zade/film/tellervo/,,tellervo,film:1134142,LAq8
-2024-09-13,Cursed,2014,5,0,0,0,https://letterboxd.com/zade/film/cursed-2014/,,cursed-2014,film:305279,cOay
-2024-09-13,Villain,2023,1,0,0,0,https://letterboxd.com/zade/film/villain-2023/,,villain-2023,film:972499,ENUG
-2024-09-13,The Alchemists,2023,4,0,0,0,https://letterboxd.com/zade/film/the-alchemists-2023/,,the-alchemists-2023,film:1078357,Jfiy
-2024-09-13,Evenveil,2022,1,0,0,0,https://letterboxd.com/zade/film/evenveil/,,evenveil,film:961039,Ek6i
-2024-08-25,Jaws,1975,3,0,0,1,https://letterboxd.com/zade/film/jaws/,https://letterboxd.com/zade/film/jaws/,jaws,film:51542,2a5e
-2024-08-24,Still Walking,2008,2,0,0,1,https://letterboxd.com/zade/film/still-walking/,https://letterboxd.com/zade/film/still-walking/,still-walking,film:36328,1wvm
-2024-08-24,Brokeback Mountain,2005,3,0,0,1,https://letterboxd.com/zade/film/brokeback-mountain/,https://letterboxd.com/zade/film/brokeback-mountain/,brokeback-mountain,film:51909,2b2q
-2024-08-23,Isle of Dogs,2018,5,1,0,1,https://letterboxd.com/zade/film/isle-of-dogs-2018/1/,https://letterboxd.com/zade/film/isle-of-dogs-2018/1/,isle-of-dogs-2018,film:333448,dZrW
-2024-08-23,eXistenZ,1999,3,0,0,1,https://letterboxd.com/zade/film/existenz/,https://letterboxd.com/zade/film/existenz/,existenz,film:50662,27Ni
-2024-08-21,MaXXXine,2024,2,0,0,1,https://letterboxd.com/zade/film/maxxxine/,https://letterboxd.com/zade/film/maxxxine/,maxxxine,film:922858,CIM4
-2024-08-19,Madame Satã,2002,2,0,0,1,https://letterboxd.com/zade/film/madame-sata/,https://letterboxd.com/zade/film/madame-sata/,madame-sata,film:18377,LO2
-2024-08-18,Scott Pilgrim vs. the World,2010,2.5,0,0,1,https://letterboxd.com/zade/film/scott-pilgrim-vs-the-world/,https://letterboxd.com/zade/film/scott-pilgrim-vs-the-world/,scott-pilgrim-vs-the-world,film:37833,1Aq6
-2024-08-18,Priscilla,2023,3.5,0,0,1,https://letterboxd.com/zade/film/priscilla/,https://letterboxd.com/zade/film/priscilla/,priscilla,film:919121,Cz3k
-2024-08-17,The Lobster,2015,4,0,0,1,https://letterboxd.com/zade/film/the-lobster/,https://letterboxd.com/zade/film/the-lobster/,the-lobster,film:178123,7tnw
-2024-08-17,Monster,2023,2,0,0,1,https://letterboxd.com/zade/film/monster-2023/,https://letterboxd.com/zade/film/monster-2023/,monster-2023,film:947030,DJEM
-2024-08-17,Strange Circus,2005,3.5,0,0,1,https://letterboxd.com/zade/film/strange-circus/,https://letterboxd.com/zade/film/strange-circus/,strange-circus,film:45843,1Vg2
-2024-08-16,The Godfather,1972,1.5,0,0,1,https://letterboxd.com/zade/film/the-godfather/,https://letterboxd.com/zade/film/the-godfather/,the-godfather,film:51818,2aNK
-2024-08-15,Gia,1998,1.5,0,0,1,https://letterboxd.com/zade/film/gia/,https://letterboxd.com/zade/film/gia/,gia,film:43018,1NUo
-2024-08-15,Legally Blonde,2001,2,0,0,1,https://letterboxd.com/zade/film/legally-blonde/,https://letterboxd.com/zade/film/legally-blonde/,legally-blonde,film:47586,1ZNa
-2024-08-14,Zodiac,2007,3,0,0,1,https://letterboxd.com/zade/film/zodiac/,https://letterboxd.com/zade/film/zodiac/,zodiac,film:50659,27MO
-2024-07-21,Easy A,2010,4,1,0,0,https://letterboxd.com/zade/film/easy-a/,,easy-a,film:26770,17DK
-2024-07-21,Final Destination 5,2011,3,0,0,1,https://letterboxd.com/zade/film/final-destination-5/,https://letterboxd.com/zade/film/final-destination-5/,final-destination-5,film:10387,r1k
-2024-07-20,Astral City 2: The Messengers,2024,0.5,0,0,1,https://letterboxd.com/zade/film/astral-city-2-the-messengers/,https://letterboxd.com/zade/film/astral-city-2-the-messengers/,astral-city-2-the-messengers,film:904799,BXNk
-2024-07-15,Despicable Me 4,2024,4.5,0,0,1,https://letterboxd.com/zade/film/despicable-me-4/,https://letterboxd.com/zade/film/despicable-me-4/,despicable-me-4,film:448506,iOLG
-2024-07-07,Jennifer's Body,2009,4,0,0,1,https://letterboxd.com/zade/film/jennifers-body/,https://letterboxd.com/zade/film/jennifers-body/,jennifers-body,film:39305,1Efw
-2024-06-28,Santa Sangre,1989,3,0,0,1,https://letterboxd.com/zade/film/santa-sangre/,https://letterboxd.com/zade/film/santa-sangre/,santa-sangre,film:39765,1FrI
-2024-06-28,Three Identical Strangers,2018,3,0,0,1,https://letterboxd.com/zade/film/three-identical-strangers/,https://letterboxd.com/zade/film/three-identical-strangers/,three-identical-strangers,film:420458,hDNO
-2024-06-28,Inside Out 2,2024,4,0,0,0,https://letterboxd.com/zade/film/inside-out-2-2024/,,inside-out-2-2024,film:921578,CFrC
-2024-06-28,The Ladykillers,1955,3,0,0,0,https://letterboxd.com/zade/film/the-ladykillers/,,the-ladykillers,film:48822,230w
-2024-06-21,Blade Runner,1982,3.5,0,0,1,https://letterboxd.com/zade/film/blade-runner/,https://letterboxd.com/zade/film/blade-runner/,blade-runner,film:51972,2bcA
-2024-06-16,Foreign Land,1995,3,0,0,1,https://letterboxd.com/zade/film/foreign-land/,https://letterboxd.com/zade/film/foreign-land/,foreign-land,film:8384,lOg
-2024-06-15,Moana,2016,3,0,0,1,https://letterboxd.com/zade/film/moana-2016/,https://letterboxd.com/zade/film/moana-2016/,moana-2016,film:201909,8tfY
-2024-06-15,Onward,2020,2.5,0,0,1,https://letterboxd.com/zade/film/onward-2020/,https://letterboxd.com/zade/film/onward-2020/,onward-2020,film:438272,io92
-2024-06-14,Pet Sematary,1989,2,0,0,1,https://letterboxd.com/zade/film/pet-sematary/,https://letterboxd.com/zade/film/pet-sematary/,pet-sematary,film:47514,1ZBy
-2024-06-12,Hereditary,2018,5,1,0,0,https://letterboxd.com/zade/film/hereditary/2/,,hereditary,film:424348,hNVe
-2024-05-20,Love Lies Bleeding,2024,3.5,0,0,1,https://letterboxd.com/zade/film/love-lies-bleeding-2024/,https://letterboxd.com/zade/film/love-lies-bleeding-2024/,love-lies-bleeding-2024,film:853011,zN4q
-2024-05-19,Challengers,2024,3,0,0,1,https://letterboxd.com/zade/film/challengers/,https://letterboxd.com/zade/film/challengers/,challengers,film:842301,zld0
-2024-05-11,The Garfield Movie,2024,3,0,0,1,https://letterboxd.com/zade/film/the-garfield-movie/,https://letterboxd.com/zade/film/the-garfield-movie/,the-garfield-movie,film:670800,s93y
-2024-05-11,The Idea of You,2024,2,0,0,1,https://letterboxd.com/zade/film/the-idea-of-you-2024/,https://letterboxd.com/zade/film/the-idea-of-you-2024/,the-idea-of-you-2024,film:758397,vOW6
-2024-05-11,M3GAN,2022,2.5,0,0,1,https://letterboxd.com/zade/film/m3gan/,https://letterboxd.com/zade/film/m3gan/,m3gan,film:465649,jxmG
-2024-05-10,The Florida Project,2017,1,0,0,1,https://letterboxd.com/zade/film/the-florida-project/,https://letterboxd.com/zade/film/the-florida-project/,the-florida-project,film:328538,dMG0
-2024-05-08,Tully,2018,3,0,0,1,https://letterboxd.com/zade/film/tully-2018/,https://letterboxd.com/zade/film/tully-2018/,tully-2018,film:335322,e4kc
-2024-05-06,The Imitation Game,2014,3,0,0,1,https://letterboxd.com/zade/film/the-imitation-game/,https://letterboxd.com/zade/film/the-imitation-game/,the-imitation-game,film:146954,6aig
-2024-05-05,A Summer's Tale,1996,0.5,0,0,1,https://letterboxd.com/zade/film/a-summers-tale/,https://letterboxd.com/zade/film/a-summers-tale/,a-summers-tale,film:26928,183e
-2024-05-04,Estômago: A Gastronomic Story,2007,4,1,0,0,https://letterboxd.com/zade/film/estomago-a-gastronomic-story/1/,,estomago-a-gastronomic-story,film:54348,2hnO
-2024-05-03,Fallen Angels,1995,5,0,0,1,https://letterboxd.com/zade/film/fallen-angels/,https://letterboxd.com/zade/film/fallen-angels/,fallen-angels,film:45489,1UkW
-2024-05-01,Promising Young Woman,2020,2,0,0,1,https://letterboxd.com/zade/film/promising-young-woman/,https://letterboxd.com/zade/film/promising-young-woman/,promising-young-woman,film:510047,loRE
-2024-05-01,Aloners,2021,1.5,0,0,1,https://letterboxd.com/zade/film/aloners/,https://letterboxd.com/zade/film/aloners/,aloners,film:722379,ujeK
-2024-04-28,Pearl,2022,3,1,0,0,https://letterboxd.com/zade/film/pearl-2022/2/,,pearl-2022,film:853822,zPbe
-2024-04-27,O Voo do Impossível,2021,2.5,0,0,1,https://letterboxd.com/zade/film/o-voo-do-impossivel/,https://letterboxd.com/zade/film/o-voo-do-impossivel/,o-voo-do-impossivel,film:703726,twIc
-2024-04-20,A Dog's Will,2000,3.5,0,0,1,https://letterboxd.com/zade/film/a-dogs-will/,https://letterboxd.com/zade/film/a-dogs-will/,a-dogs-will,film:24788,12u4
-2024-04-19,Black Swan,2010,4.5,0,0,1,https://letterboxd.com/zade/film/black-swan/,https://letterboxd.com/zade/film/black-swan/,black-swan,film:20956,Sw0
-2024-04-19,The Big Lebowski,1998,3,0,0,1,https://letterboxd.com/zade/film/the-big-lebowski/,https://letterboxd.com/zade/film/the-big-lebowski/,the-big-lebowski,film:51935,2b6C
-2024-04-14,Pearl,2022,3,1,0,1,https://letterboxd.com/zade/film/pearl-2022/1/,https://letterboxd.com/zade/film/pearl-2022/1/,pearl-2022,film:853822,zPbe
-2024-04-14,Dead Snow,2009,2,0,0,1,https://letterboxd.com/zade/film/dead-snow/,https://letterboxd.com/zade/film/dead-snow/,dead-snow,film:43079,1O4e
-2024-04-12,The Room,2003,0.5,0,0,1,https://letterboxd.com/zade/film/the-room/,https://letterboxd.com/zade/film/the-room/,the-room,film:40988,1ICY
-2024-04-07,"Crazy, Stupid, Love.",2011,3,0,0,1,https://letterboxd.com/zade/film/crazy-stupid-love/,https://letterboxd.com/zade/film/crazy-stupid-love/,crazy-stupid-love,film:15051,D9A
-2024-04-05,Lady Vengeance,2005,3.5,0,0,1,https://letterboxd.com/zade/film/lady-vengeance/,https://letterboxd.com/zade/film/lady-vengeance/,lady-vengeance,film:49257,248G
-2024-03-25,Me Before You,2016,4.5,1,0,1,https://letterboxd.com/zade/film/me-before-you/,https://letterboxd.com/zade/film/me-before-you/,me-before-you,film:223393,9n98
-2024-03-24,Notting Hill,1999,1.5,0,0,1,https://letterboxd.com/zade/film/notting-hill/,https://letterboxd.com/zade/film/notting-hill/,notting-hill,film:51601,2aeK
-2024-03-24,Women Talking,2022,4,0,0,1,https://letterboxd.com/zade/film/women-talking/,https://letterboxd.com/zade/film/women-talking/,women-talking,film:696310,tdq4
-2024-03-17,Barbie,2023,5,1,0,0,https://letterboxd.com/zade/film/barbie/2/,,barbie,film:277064,bCLK
-2024-03-17,The Boy and the Heron,2023,4.5,0,0,1,https://letterboxd.com/zade/film/the-boy-and-the-heron/,https://letterboxd.com/zade/film/the-boy-and-the-heron/,the-boy-and-the-heron,film:438692,ipeM
-2024-03-16,Breakfast on Pluto,2005,4,0,0,1,https://letterboxd.com/zade/film/breakfast-on-pluto/,https://letterboxd.com/zade/film/breakfast-on-pluto/,breakfast-on-pluto,film:51044,28MU
-2024-03-16,The Second Mother,2015,4,0,0,1,https://letterboxd.com/zade/film/the-second-mother/,https://letterboxd.com/zade/film/the-second-mother/,the-second-mother,film:237642,9Ydm
-2024-03-15,Videodrome,1983,3.5,0,0,1,https://letterboxd.com/zade/film/videodrome/,https://letterboxd.com/zade/film/videodrome/,videodrome,film:51315,29uC
-2024-03-13,Bottoms,2023,4.5,1,0,1,https://letterboxd.com/zade/film/bottoms/3/,https://letterboxd.com/zade/film/bottoms/3/,bottoms,film:731222,uGf2
-2024-03-09,Dune,2021,3,0,0,1,https://letterboxd.com/zade/film/dune-2021/,https://letterboxd.com/zade/film/dune-2021/,dune-2021,film:371378,fA7G
-2024-03-09,May December,2023,3,0,0,1,https://letterboxd.com/zade/film/may-december/,https://letterboxd.com/zade/film/may-december/,may-december,film:754441,vEE2
-2024-03-08,All of Us Strangers,2023,2,0,0,1,https://letterboxd.com/zade/film/all-of-us-strangers/,https://letterboxd.com/zade/film/all-of-us-strangers/,all-of-us-strangers,film:895290,Bz3C
-2024-03-07,Mean Girls,2024,0.5,0,0,1,https://letterboxd.com/zade/film/mean-girls-2024/,https://letterboxd.com/zade/film/mean-girls-2024/,mean-girls-2024,film:598274,p6nO
-2024-03-07,The Zone of Interest,2023,1,0,0,1,https://letterboxd.com/zade/film/the-zone-of-interest/,https://letterboxd.com/zade/film/the-zone-of-interest/,the-zone-of-interest,film:398800,gJsA
-2024-03-07,Poor Things,2023,4,0,0,1,https://letterboxd.com/zade/film/poor-things-2023/,https://letterboxd.com/zade/film/poor-things-2023/,poor-things-2023,film:710352,tNWU
-2024-03-06,PlayTime,1967,,0,0,1,https://letterboxd.com/zade/film/playtime/,https://letterboxd.com/zade/film/playtime/,playtime,film:46424,1WLK
-2024-02-14,Black Widow,2021,2,0,0,1,https://letterboxd.com/zade/film/black-widow-2021/,https://letterboxd.com/zade/film/black-widow-2021/,black-widow-2021,film:427807,hWV8
-2024-02-14,Mr. & Mrs. Smith,2005,2.5,0,0,1,https://letterboxd.com/zade/film/mr-mrs-smith-2005/,https://letterboxd.com/zade/film/mr-mrs-smith-2005/,mr-mrs-smith-2005,film:51365,29CG
-2024-02-13,One Day,2011,5,1,1,1,https://letterboxd.com/zade/film/one-day-2011/1/,https://letterboxd.com/zade/film/one-day-2011/1/,one-day-2011,film:14015,Asu
-2024-02-11,Memento,2000,3,0,0,1,https://letterboxd.com/zade/film/memento/,https://letterboxd.com/zade/film/memento/,memento,film:51973,2bcK
-2024-02-11,Room,2015,4.5,0,0,1,https://letterboxd.com/zade/film/room-2015/,https://letterboxd.com/zade/film/room-2015/,room-2015,film:187975,7T0y
-2024-02-09,Anatomy of a Fall,2023,3,0,0,1,https://letterboxd.com/zade/film/anatomy-of-a-fall/,https://letterboxd.com/zade/film/anatomy-of-a-fall/,anatomy-of-a-fall,film:822093,yuDE
-2024-02-09,Wonka,2023,1.5,0,0,1,https://letterboxd.com/zade/film/wonka/,https://letterboxd.com/zade/film/wonka/,wonka,film:706083,tCQm
-2024-02-09,The Holdovers,2023,4,0,0,1,https://letterboxd.com/zade/film/the-holdovers/,https://letterboxd.com/zade/film/the-holdovers/,the-holdovers,film:755564,vHza
-2024-02-09,Poison,2023,2,0,0,1,https://letterboxd.com/zade/film/poison-2023/,https://letterboxd.com/zade/film/poison-2023/,poison-2023,film:1059455,Is7Q
-2024-02-08,The Wonderful Story of Henry Sugar,2023,3,0,0,1,https://letterboxd.com/zade/film/the-wonderful-story-of-henry-sugar/,https://letterboxd.com/zade/film/the-wonderful-story-of-henry-sugar/,the-wonderful-story-of-henry-sugar,film:829364,yNyo
-2024-02-08,Maestro,2023,1.5,0,0,1,https://letterboxd.com/zade/film/maestro-2023/,https://letterboxd.com/zade/film/maestro-2023/,maestro-2023,film:453069,j0DE
-2024-02-02,Despicable Me 3,2017,3,0,0,0,https://letterboxd.com/zade/film/despicable-me-3/,,despicable-me-3,film:251940,azpu
-2024-02-01,Despicable Me 2,2013,4,0,0,1,https://letterboxd.com/zade/film/despicable-me-2/,https://letterboxd.com/zade/film/despicable-me-2/,despicable-me-2,film:77748,3gg0
-2024-01-27,Birdman or (The Unexpected Virtue of Ignorance),2014,3,0,0,1,https://letterboxd.com/zade/film/birdman-or-the-unexpected-virtue-of-ignorance/,https://letterboxd.com/zade/film/birdman-or-the-unexpected-virtue-of-ignorance/,birdman-or-the-unexpected-virtue-of-ignorance,film:139795,5RFA
-2024-01-25,Loving Vincent,2017,4,0,0,1,https://letterboxd.com/zade/film/loving-vincent/,https://letterboxd.com/zade/film/loving-vincent/,loving-vincent,film:269358,biIQ
-2024-01-22,Furious 7,2015,3,0,0,1,https://letterboxd.com/zade/film/furious-7/,https://letterboxd.com/zade/film/furious-7/,furious-7,film:124133,5cVs
-2024-01-14,Society of the Snow,2023,3,0,0,1,https://letterboxd.com/zade/film/society-of-the-snow/,https://letterboxd.com/zade/film/society-of-the-snow/,society-of-the-snow,film:813840,y9aw
-2024-01-07,The Hunger Games: The Ballad of Songbirds & Snakes,2023,3.5,0,0,1,https://letterboxd.com/zade/film/the-hunger-games-the-ballad-of-songbirds-snakes/,https://letterboxd.com/zade/film/the-hunger-games-the-ballad-of-songbirds-snakes/,the-hunger-games-the-ballad-of-songbirds-snakes,film:619510,pZCY
-2024-01-01,Incendies,2010,4,0,0,1,https://letterboxd.com/zade/film/incendies/,https://letterboxd.com/zade/film/incendies/,incendies,film:18627,Msm
-2024-01-01,Killers of the Flower Moon,2023,3,0,0,1,https://letterboxd.com/zade/film/killers-of-the-flower-moon/,https://letterboxd.com/zade/film/killers-of-the-flower-moon/,killers-of-the-flower-moon,film:398009,gHp0
-2023-12-30,Leave the World Behind,2023,3,0,0,0,https://letterboxd.com/zade/film/leave-the-world-behind-2023/,,leave-the-world-behind-2023,film:648869,re0i
-2023-12-25,The Karate Kid Part II,1986,2.5,0,0,0,https://letterboxd.com/zade/film/the-karate-kid-part-ii/,,the-karate-kid-part-ii,film:47565,1ZJM
-2023-12-25,The Karate Kid,1984,3.5,0,0,0,https://letterboxd.com/zade/film/the-karate-kid/,,the-karate-kid,film:50718,27Wk
-2023-12-24,Nobody,2021,1,0,0,1,https://letterboxd.com/zade/film/nobody-2021/,https://letterboxd.com/zade/film/nobody-2021/,nobody-2021,film:542555,mLqS
-2023-12-24,Barbie,2023,5,1,0,0,https://letterboxd.com/zade/film/barbie/1/,,barbie,film:277064,bCLK
-2023-12-24,How the Grinch Stole Christmas,2000,3,0,0,1,https://letterboxd.com/zade/film/how-the-grinch-stole-christmas-2000/,https://letterboxd.com/zade/film/how-the-grinch-stole-christmas-2000/,how-the-grinch-stole-christmas-2000,film:47553,1ZHQ
-2023-12-23,Saltburn,2023,1,0,0,1,https://letterboxd.com/zade/film/saltburn/,https://letterboxd.com/zade/film/saltburn/,saltburn,film:835774,z4eg
-2023-12-22,Maze Runner: The Death Cure,2018,3,0,0,0,https://letterboxd.com/zade/film/maze-runner-the-death-cure/,,maze-runner-the-death-cure,film:266132,bakw
-2023-12-21,Maze Runner: The Scorch Trials,2015,2.5,0,0,1,https://letterboxd.com/zade/film/maze-runner-the-scorch-trials/,https://letterboxd.com/zade/film/maze-runner-the-scorch-trials/,maze-runner-the-scorch-trials,film:221232,9hwA
-2023-12-18,The Maze Runner,2014,4,1,0,0,https://letterboxd.com/zade/film/the-maze-runner/,,the-maze-runner,film:142549,5YPM
-2023-12-16,Chicken Run: Dawn of the Nugget,2023,3,0,0,1,https://letterboxd.com/zade/film/chicken-run-dawn-of-the-nugget/,https://letterboxd.com/zade/film/chicken-run-dawn-of-the-nugget/,chicken-run-dawn-of-the-nugget,film:450334,iTww
-2023-12-15,Nosferatu,1922,3,0,0,1,https://letterboxd.com/zade/film/nosferatu/,https://letterboxd.com/zade/film/nosferatu/,nosferatu,film:51471,29TM
-2023-12-13,Bottoms,2023,4.5,1,0,0,https://letterboxd.com/zade/film/bottoms/2/,,bottoms,film:731222,uGf2
-2023-12-08,Superhero Movie,2008,3,1,0,1,https://letterboxd.com/zade/film/superhero-movie/1/,https://letterboxd.com/zade/film/superhero-movie/1/,superhero-movie,film:44888,1SM0
-2023-12-05,The Hunger Games: Mockingjay – Part 2,2015,3,1,0,0,https://letterboxd.com/zade/film/the-hunger-games-mockingjay-part-2/,,the-hunger-games-mockingjay-part-2,film:101990,4hk0
-2023-12-03,Close,2022,3,0,0,1,https://letterboxd.com/zade/film/close-2022/,https://letterboxd.com/zade/film/close-2022/,close-2022,film:812015,y4qa
-2023-12-01,Oldboy,2003,3,1,0,1,https://letterboxd.com/zade/film/oldboy/1/,https://letterboxd.com/zade/film/oldboy/1/,oldboy,film:51454,29R2
-2023-11-27,The Hunger Games: Mockingjay – Part 1,2014,3,1,0,0,https://letterboxd.com/zade/film/the-hunger-games-mockingjay-part-1/,,the-hunger-games-mockingjay-part-1,film:101991,4hka
-2023-11-25,Licorice Pizza,2021,2,0,0,1,https://letterboxd.com/zade/film/licorice-pizza/,https://letterboxd.com/zade/film/licorice-pizza/,licorice-pizza,film:641086,qTKY
-2023-11-24,Superbad,2007,4,1,0,0,https://letterboxd.com/zade/film/superbad/1/,,superbad,film:47776,20hO
-2023-11-17,Barefoot Gen,1983,4.5,0,0,1,https://letterboxd.com/zade/film/barefoot-gen/,https://letterboxd.com/zade/film/barefoot-gen/,barefoot-gen,film:43355,1OMK
-2023-11-12,Napoleon Dynamite,2004,1.5,0,0,1,https://letterboxd.com/zade/film/napoleon-dynamite/,https://letterboxd.com/zade/film/napoleon-dynamite/,napoleon-dynamite,film:47867,20wu
-2023-11-05,Marcel the Shell with Shoes On,2021,4,0,0,1,https://letterboxd.com/zade/film/marcel-the-shell-with-shoes-on-2021/,https://letterboxd.com/zade/film/marcel-the-shell-with-shoes-on-2021/,marcel-the-shell-with-shoes-on-2021,film:781326,wMAk
-2023-11-02,Booksmart,2019,4.5,1,1,1,https://letterboxd.com/zade/film/booksmart/1/,https://letterboxd.com/zade/film/booksmart/1/,booksmart,film:435450,igNS
-2023-11-02,Hereditary,2018,5,1,0,1,https://letterboxd.com/zade/film/hereditary/1/,https://letterboxd.com/zade/film/hereditary/1/,hereditary,film:424348,hNVe
-2023-11-01,No Hard Feelings,2023,3,0,0,1,https://letterboxd.com/zade/film/no-hard-feelings-2023/,https://letterboxd.com/zade/film/no-hard-feelings-2023/,no-hard-feelings-2023,film:795897,xouu
-2023-10-31,Scary Movie 2,2001,2.5,1,0,0,https://letterboxd.com/zade/film/scary-movie-2/,,scary-movie-2,film:49442,24Cw
-2023-10-31,Scary Movie,2000,3,0,0,1,https://letterboxd.com/zade/film/scary-movie-2000/,https://letterboxd.com/zade/film/scary-movie-2000/,scary-movie-2000,film:49443,24CG
-2023-10-30,Ammonite,2020,0.5,0,0,1,https://letterboxd.com/zade/film/ammonite/,https://letterboxd.com/zade/film/ammonite/,ammonite,film:496805,kQpQ
-2023-10-29,Orphan: First Kill,2022,3,0,0,1,https://letterboxd.com/zade/film/orphan-first-kill/,https://letterboxd.com/zade/film/orphan-first-kill/,orphan-first-kill,film:680383,sxZc
-2023-10-29,Isle of Dogs,2018,4.5,0,0,1,https://letterboxd.com/zade/film/isle-of-dogs-2018/,https://letterboxd.com/zade/film/isle-of-dogs-2018/,isle-of-dogs-2018,film:333448,dZrW
-2023-10-27,Beau Is Afraid,2023,3,0,0,1,https://letterboxd.com/zade/film/beau-is-afraid/,https://letterboxd.com/zade/film/beau-is-afraid/,beau-is-afraid,film:715856,u2gE
-2023-10-23,Back to the Future Part III,1990,3,0,0,1,https://letterboxd.com/zade/film/back-to-the-future-part-iii/,https://letterboxd.com/zade/film/back-to-the-future-part-iii/,back-to-the-future-part-iii,film:51856,2aTS
-2023-10-22,Talk to Me,2022,2,0,0,1,https://letterboxd.com/zade/film/talk-to-me-2022/,https://letterboxd.com/zade/film/talk-to-me-2022/,talk-to-me-2022,film:908144,C6uQ
-2023-10-21,The Matrix,1999,4,0,0,0,https://letterboxd.com/zade/film/the-matrix/,,the-matrix,film:51518,2a1m
-2023-10-20,Perfect Blue,1997,4.5,0,0,1,https://letterboxd.com/zade/film/perfect-blue/,https://letterboxd.com/zade/film/perfect-blue/,perfect-blue,film:46175,1W7A
-2023-10-13,Saw X,2023,3,0,0,1,https://letterboxd.com/zade/film/saw-x/,https://letterboxd.com/zade/film/saw-x/,saw-x,film:856036,zUWk
-2023-10-12,The Menu,2022,4.5,1,0,1,https://letterboxd.com/zade/film/the-menu-2022/1/,https://letterboxd.com/zade/film/the-menu-2022/1/,the-menu-2022,film:521323,lScm
-2023-10-12,Evil Dead II,1987,3,1,0,0,https://letterboxd.com/zade/film/evil-dead-ii/1/,,evil-dead-ii,film:51387,29Ge
-2023-10-10,Bottoms,2023,4.5,1,0,1,https://letterboxd.com/zade/film/bottoms/1/,https://letterboxd.com/zade/film/bottoms/1/,bottoms,film:731222,uGf2
-2023-10-05,Back to the Future Part II,1989,3.5,0,0,1,https://letterboxd.com/zade/film/back-to-the-future-part-ii/,https://letterboxd.com/zade/film/back-to-the-future-part-ii/,back-to-the-future-part-ii,film:51886,2aYI
-2023-09-24,Bottoms,2023,4.5,0,0,1,https://letterboxd.com/zade/film/bottoms/,https://letterboxd.com/zade/film/bottoms/,bottoms,film:731222,uGf2
-2023-09-22,Past Lives,2023,4,0,0,1,https://letterboxd.com/zade/film/past-lives/,https://letterboxd.com/zade/film/past-lives/,past-lives,film:591053,oNB8
-2023-09-16,The King of Comedy,1982,4.5,1,0,0,https://letterboxd.com/zade/film/the-king-of-comedy/1/,,the-king-of-comedy,film:51794,2aJS
-2023-09-16,Goat Story,2008,1,0,0,1,https://letterboxd.com/zade/film/goat-story/,https://letterboxd.com/zade/film/goat-story/,goat-story,film:38554,1Cio
-2023-09-15,Ferris Bueller's Day Off,1986,4,0,0,1,https://letterboxd.com/zade/film/ferris-buellers-day-off/,https://letterboxd.com/zade/film/ferris-buellers-day-off/,ferris-buellers-day-off,film:47219,1YPY
-2023-09-07,Teenage Mutant Ninja Turtles: Mutant Mayhem,2023,3,0,0,1,https://letterboxd.com/zade/film/teenage-mutant-ninja-turtles-mutant-mayhem/,https://letterboxd.com/zade/film/teenage-mutant-ninja-turtles-mutant-mayhem/,teenage-mutant-ninja-turtles-mutant-mayhem,film:542005,mK0a
-2023-09-03,Speed Racer,2008,4,0,0,1,https://letterboxd.com/zade/film/speed-racer/,https://letterboxd.com/zade/film/speed-racer/,speed-racer,film:48018,20UQ
-2023-09-03,GoodFellas,1990,3,0,0,1,https://letterboxd.com/zade/film/goodfellas/,https://letterboxd.com/zade/film/goodfellas/,goodfellas,film:51383,29FA
-2023-09-02,Knock at the Cabin,2023,3,0,0,1,https://letterboxd.com/zade/film/knock-at-the-cabin/,https://letterboxd.com/zade/film/knock-at-the-cabin/,knock-at-the-cabin,film:558056,npL2
-2023-08-26,Palm Springs,2020,4,1,0,1,https://letterboxd.com/zade/film/palm-springs-2020/1/,https://letterboxd.com/zade/film/palm-springs-2020/1/,palm-springs-2020,film:515467,lCXQ
-2023-08-26,Cinderella,2021,1,0,0,1,https://letterboxd.com/zade/film/cinderella-2021/,https://letterboxd.com/zade/film/cinderella-2021/,cinderella-2021,film:521488,lSCY
-2023-08-24,About Time,2013,5,1,1,1,https://letterboxd.com/zade/film/about-time/1/,https://letterboxd.com/zade/film/about-time/1/,about-time,film:96557,43bI
-2023-08-19,"Red, White & Royal Blue",2023,4.5,0,0,1,https://letterboxd.com/zade/film/red-white-royal-blue/,https://letterboxd.com/zade/film/red-white-royal-blue/,red-white-royal-blue,film:835417,z3iG
-2023-08-11,Army of Darkness,1992,1.5,0,0,1,https://letterboxd.com/zade/film/army-of-darkness/,https://letterboxd.com/zade/film/army-of-darkness/,army-of-darkness,film:51386,29G4
-2023-08-06,Evil Dead II,1987,3.5,0,0,1,https://letterboxd.com/zade/film/evil-dead-ii/,https://letterboxd.com/zade/film/evil-dead-ii/,evil-dead-ii,film:51387,29Ge
-2023-08-06,Harry Potter and the Order of the Phoenix,2007,3,0,0,0,https://letterboxd.com/zade/film/harry-potter-and-the-order-of-the-phoenix/,,harry-potter-and-the-order-of-the-phoenix,film:51449,29Qe
-2023-08-06,The Evil Dead,1981,3,0,0,1,https://letterboxd.com/zade/film/the-evil-dead/,https://letterboxd.com/zade/film/the-evil-dead/,the-evil-dead,film:51388,29Go
-2023-08-06,50/50,2011,2,0,0,0,https://letterboxd.com/zade/film/50-50/,,50-50,film:24177,10Tw
-2023-08-05,Guardians of the Galaxy Vol. 3,2023,4,1,0,0,https://letterboxd.com/zade/film/guardians-of-the-galaxy-vol-3/1/,,guardians-of-the-galaxy-vol-3,film:379711,fVNI
-2023-07-30,Harry Potter and the Goblet of Fire,2005,3,0,0,1,https://letterboxd.com/zade/film/harry-potter-and-the-goblet-of-fire/,https://letterboxd.com/zade/film/harry-potter-and-the-goblet-of-fire/,harry-potter-and-the-goblet-of-fire,film:51450,29Qo
-2023-07-25,Lisbela and the Prisoner,2003,3,0,0,1,https://letterboxd.com/zade/film/lisbela-and-the-prisoner/,https://letterboxd.com/zade/film/lisbela-and-the-prisoner/,lisbela-and-the-prisoner,film:13540,zdS
-2023-07-23,The Flash,2023,1,0,0,1,https://letterboxd.com/zade/film/the-flash/,https://letterboxd.com/zade/film/the-flash/,the-flash,film:225845,9twC
-2023-07-23,Oppenheimer,2023,2.5,0,0,1,https://letterboxd.com/zade/film/oppenheimer-2023/,https://letterboxd.com/zade/film/oppenheimer-2023/,oppenheimer-2023,film:784328,wUow
-2023-07-21,Barbie,2023,5,0,0,1,https://letterboxd.com/zade/film/barbie/,https://letterboxd.com/zade/film/barbie/,barbie,film:277064,bCLK
-2023-07-16,Asteroid City,2023,2.5,0,0,1,https://letterboxd.com/zade/film/asteroid-city/,https://letterboxd.com/zade/film/asteroid-city/,asteroid-city,film:668555,s3ds
-2023-07-05,Kung Fu Hustle,2004,3,0,0,0,https://letterboxd.com/zade/film/kung-fu-hustle/,,kung-fu-hustle,film:47128,1YBi
-2023-06-16,Bones and All,2022,1,0,0,1,https://letterboxd.com/zade/film/bones-and-all/,https://letterboxd.com/zade/film/bones-and-all/,bones-and-all,film:709299,tLd4
-2023-06-13,BlacKkKlansman,2018,4,0,0,1,https://letterboxd.com/zade/film/blackkklansman/,https://letterboxd.com/zade/film/blackkklansman/,blackkklansman,film:418135,hxL8
-2023-06-09,Spider-Man: Across the Spider-Verse,2023,5,0,0,1,https://letterboxd.com/zade/film/spider-man-across-the-spider-verse/,https://letterboxd.com/zade/film/spider-man-across-the-spider-verse/,spider-man-across-the-spider-verse,film:497631,kSz4
-2023-05-28,Zoolander,2001,4,1,0,0,https://letterboxd.com/zade/film/zoolander/1/,,zoolander,film:47198,1YMA
-2023-05-28,The Package,2018,2.5,0,0,1,https://letterboxd.com/zade/film/the-package-2018/,https://letterboxd.com/zade/film/the-package-2018/,the-package-2018,film:433461,ibD4
-2023-05-20,Guardians of the Galaxy Vol. 3,2023,4,0,0,0,https://letterboxd.com/zade/film/guardians-of-the-galaxy-vol-3/,,guardians-of-the-galaxy-vol-3,film:379711,fVNI
-2023-05-07,The Man Who Copied,2003,4.5,0,0,1,https://letterboxd.com/zade/film/the-man-who-copied/,https://letterboxd.com/zade/film/the-man-who-copied/,the-man-who-copied,film:24163,10Rg
-2023-05-05,Marrowbone,2017,3,0,0,0,https://letterboxd.com/zade/film/marrowbone/,,marrowbone,film:333632,dZVC
-2023-04-30,Kingsman: The Golden Circle,2017,3,0,0,1,https://letterboxd.com/zade/film/kingsman-the-golden-circle/,https://letterboxd.com/zade/film/kingsman-the-golden-circle/,kingsman-the-golden-circle,film:273974,buJm
-2023-04-29,Kingsman: The Secret Service,2014,4,0,0,0,https://letterboxd.com/zade/film/kingsman-the-secret-service/,,kingsman-the-secret-service,film:148200,6dxe
-2023-04-12,The Super Mario Bros. Movie,2023,3,0,0,1,https://letterboxd.com/zade/film/the-super-mario-bros-movie/,https://letterboxd.com/zade/film/the-super-mario-bros-movie/,the-super-mario-bros-movie,film:432302,i8C8
-2023-04-08,La Haine,1995,2,0,0,1,https://letterboxd.com/zade/film/la-haine/,https://letterboxd.com/zade/film/la-haine/,la-haine,film:51684,2as8
-2023-03-12,Meet Joe Black,1998,1,0,0,1,https://letterboxd.com/zade/film/meet-joe-black/,https://letterboxd.com/zade/film/meet-joe-black/,meet-joe-black,film:51762,2aEI
-2023-03-12,Prisoners,2013,3.5,0,0,0,https://letterboxd.com/zade/film/prisoners/,,prisoners,film:110740,4E5i
-2023-03-10,Mad Max: Fury Road,2015,2.5,0,0,1,https://letterboxd.com/zade/film/mad-max-fury-road/,https://letterboxd.com/zade/film/mad-max-fury-road/,mad-max-fury-road,film:62780,2DjO
-2023-03-05,The Banshees of Inisherin,2022,3,0,0,1,https://letterboxd.com/zade/film/the-banshees-of-inisherin/,https://letterboxd.com/zade/film/the-banshees-of-inisherin/,the-banshees-of-inisherin,film:598882,p7XS
-2023-03-04,Glass Onion,2022,3,0,0,1,https://letterboxd.com/zade/film/glass-onion/,https://letterboxd.com/zade/film/glass-onion/,glass-onion,film:586723,oCkK
-2023-03-04,Knives Out,2019,1,1,0,1,https://letterboxd.com/zade/film/knives-out-2019/1/,https://letterboxd.com/zade/film/knives-out-2019/1/,knives-out-2019,film:475370,jWEA
-2023-03-03,Harry Potter and the Prisoner of Azkaban,2004,4,0,0,0,https://letterboxd.com/zade/film/harry-potter-and-the-prisoner-of-azkaban/,,harry-potter-and-the-prisoner-of-azkaban,film:51451,29Qy
-2023-02-25,Sausage Party,2016,3,0,0,0,https://letterboxd.com/zade/film/sausage-party/,,sausage-party,film:157841,6CCe
-2023-02-25,The Whale,2022,2.5,0,0,1,https://letterboxd.com/zade/film/the-whale-2022/,https://letterboxd.com/zade/film/the-whale-2022/,the-whale-2022,film:703478,tw4c
-2023-02-25,Cars 3,2017,4,0,0,1,https://letterboxd.com/zade/film/cars-3/,https://letterboxd.com/zade/film/cars-3/,cars-3,film:184062,7IPq
-2023-02-22,Cars 2,2011,2,0,0,1,https://letterboxd.com/zade/film/cars-2/,https://letterboxd.com/zade/film/cars-2/,cars-2,film:16560,H4Y
-2023-02-20,Rio,2011,4,1,0,0,https://letterboxd.com/zade/film/rio-2011/,,rio-2011,film:19122,NKc
-2023-02-19,Bullet Train,2022,3.5,0,0,1,https://letterboxd.com/zade/film/bullet-train/,https://letterboxd.com/zade/film/bullet-train/,bullet-train,film:641961,qW26
-2023-02-18,Neighbors 2: Sorority Rising,2016,3,0,0,0,https://letterboxd.com/zade/film/neighbors-2-sorority-rising/,,neighbors-2-sorority-rising,film:252216,aA80
-2023-02-18,The Fabelmans,2022,3,0,0,1,https://letterboxd.com/zade/film/the-fabelmans/,https://letterboxd.com/zade/film/the-fabelmans/,the-fabelmans,film:721288,ugoM
-2023-02-14,Shark Tale,2004,4,0,0,1,https://letterboxd.com/zade/film/shark-tale/,https://letterboxd.com/zade/film/shark-tale/,shark-tale,film:46117,1VYe
-2023-02-14,Blonde,2022,2,0,0,1,https://letterboxd.com/zade/film/blonde-2022/,https://letterboxd.com/zade/film/blonde-2022/,blonde-2022,film:228594,9AG0
-2023-02-13,TÁR,2022,1.5,0,0,1,https://letterboxd.com/zade/film/tar-2022/,https://letterboxd.com/zade/film/tar-2022/,tar-2022,film:734096,uNIA
-2023-02-12,Cars,2006,4,0,0,1,https://letterboxd.com/zade/film/cars/,https://letterboxd.com/zade/film/cars/,cars,film:51233,29ho
-2023-02-08,Babylon,2022,4,0,0,1,https://letterboxd.com/zade/film/babylon-2022/,https://letterboxd.com/zade/film/babylon-2022/,babylon-2022,film:542773,mM02
-2023-02-07,My First Summer,2020,2,0,0,1,https://letterboxd.com/zade/film/my-first-summer/,https://letterboxd.com/zade/film/my-first-summer/,my-first-summer,film:662825,rOjg
-2023-02-05,Black Panther: Wakanda Forever,2022,1,0,0,1,https://letterboxd.com/zade/film/black-panther-wakanda-forever/,https://letterboxd.com/zade/film/black-panther-wakanda-forever/,black-panther-wakanda-forever,film:435460,igPu
-2023-02-04,RRR,2022,3.5,0,0,0,https://letterboxd.com/zade/film/rrr/,,rrr,film:508037,ljDs
-2023-02-04,Triangle of Sadness,2022,3.5,0,0,1,https://letterboxd.com/zade/film/triangle-of-sadness/,https://letterboxd.com/zade/film/triangle-of-sadness/,triangle-of-sadness,film:427970,hXlq
-2023-02-03,Everything Everywhere All at Once,2022,3,0,0,1,https://letterboxd.com/zade/film/everything-everywhere-all-at-once/,https://letterboxd.com/zade/film/everything-everywhere-all-at-once/,everything-everywhere-all-at-once,film:474474,jUk4
-2023-01-29,12 Years a Slave,2013,3,0,0,1,https://letterboxd.com/zade/film/12-years-a-slave/,https://letterboxd.com/zade/film/12-years-a-slave/,12-years-a-slave,film:62671,2D2e
-2023-01-28,Palm Springs,2020,4,0,0,1,https://letterboxd.com/zade/film/palm-springs-2020/,https://letterboxd.com/zade/film/palm-springs-2020/,palm-springs-2020,film:515467,lCXQ
-2023-01-28,Elvis,2022,1.5,0,0,1,https://letterboxd.com/zade/film/elvis-2022/,https://letterboxd.com/zade/film/elvis-2022/,elvis-2022,film:542032,mK4w
-2023-01-27,Bingo: The King of the Mornings,2017,3,0,0,0,https://letterboxd.com/zade/film/bingo-the-king-of-the-mornings/,,bingo-the-king-of-the-mornings,film:362368,fcGs
-2023-01-23,The Worst Person in the World,2021,2,0,0,1,https://letterboxd.com/zade/film/the-worst-person-in-the-world/,https://letterboxd.com/zade/film/the-worst-person-in-the-world/,the-worst-person-in-the-world,film:585258,oyws
-2023-01-22,Fantastic Mr. Fox,2009,4,0,0,0,https://letterboxd.com/zade/film/fantastic-mr-fox/,,fantastic-mr-fox,film:46344,1WyQ
-2023-01-21,Emergency,2022,2,0,0,1,https://letterboxd.com/zade/film/emergency-2022/,https://letterboxd.com/zade/film/emergency-2022/,emergency-2022,film:735545,uRui
-2023-01-20,Puss in Boots: The Last Wish,2022,3.5,0,0,1,https://letterboxd.com/zade/film/puss-in-boots-the-last-wish/,https://letterboxd.com/zade/film/puss-in-boots-the-last-wish/,puss-in-boots-the-last-wish,film:242285,aaie
-2023-01-19,Roma,2018,2,0,0,1,https://letterboxd.com/zade/film/roma-2018/,https://letterboxd.com/zade/film/roma-2018/,roma-2018,film:359859,f69M
-2023-01-18,The Menu,2022,4.5,0,0,1,https://letterboxd.com/zade/film/the-menu-2022/,https://letterboxd.com/zade/film/the-menu-2022/,the-menu-2022,film:521323,lScm
-2023-01-14,The Great Gatsby,2013,4,0,0,1,https://letterboxd.com/zade/film/the-great-gatsby-2013/,https://letterboxd.com/zade/film/the-great-gatsby-2013/,the-great-gatsby-2013,film:285,JY
-2023-01-14,The Humans,2021,2,0,0,1,https://letterboxd.com/zade/film/the-humans/,https://letterboxd.com/zade/film/the-humans/,the-humans,film:516192,lEQM
-2023-01-13,Aftersun,2022,4,0,0,1,https://letterboxd.com/zade/film/aftersun/,https://letterboxd.com/zade/film/aftersun/,aftersun,film:868558,Arw0
-2023-01-12,Pride,2014,4,0,0,1,https://letterboxd.com/zade/film/pride-2014/,https://letterboxd.com/zade/film/pride-2014/,pride-2014,film:164342,6TwM
-2023-01-11,Free Solo,2018,3,0,0,1,https://letterboxd.com/zade/film/free-solo/,https://letterboxd.com/zade/film/free-solo/,free-solo,film:444617,iEEq
-2023-01-08,Hannah Gadsby: Nanette,2018,1,0,0,1,https://letterboxd.com/zade/film/hannah-gadsby-nanette/,https://letterboxd.com/zade/film/hannah-gadsby-nanette/,hannah-gadsby-nanette,film:458804,jfyE
-2023-01-08,1917,2019,2.5,0,0,1,https://letterboxd.com/zade/film/1917/,https://letterboxd.com/zade/film/1917/,1917,film:460155,jj4y
-2023-01-08,Get Out,2017,4.5,1,0,1,https://letterboxd.com/zade/film/get-out-2017/1/,https://letterboxd.com/zade/film/get-out-2017/1/,get-out-2017,film:353117,eOCm
-2023-01-08,Puss in Boots,2011,4,0,0,1,https://letterboxd.com/zade/film/puss-in-boots/,https://letterboxd.com/zade/film/puss-in-boots/,puss-in-boots,film:351745,eL34
-2023-01-06,Scooby-Doo,2002,4,0,0,1,https://letterboxd.com/zade/film/scooby-doo/,https://letterboxd.com/zade/film/scooby-doo/,scooby-doo,film:46964,1YaQ
-2022-12-28,Guillermo del Toro's Pinocchio,2022,3.5,0,0,0,https://letterboxd.com/zade/film/guillermo-del-toros-pinocchio/,,guillermo-del-toros-pinocchio,film:484263,kjMW
-2022-12-25,Home Alone,1990,4.5,1,0,0,https://letterboxd.com/zade/film/home-alone/,,home-alone,film:51381,29Fg
-2022-12-20,Avatar: The Way of Water,2022,3,0,0,1,https://letterboxd.com/zade/film/avatar-the-way-of-water/,https://letterboxd.com/zade/film/avatar-the-way-of-water/,avatar-the-way-of-water,film:63058,2E2E
-2022-12-18,Zoolander,2001,4,0,0,0,https://letterboxd.com/zade/film/zoolander/,,zoolander,film:47198,1YMA
-2022-12-02,Don't Worry Darling,2022,2,0,0,1,https://letterboxd.com/zade/film/dont-worry-darling/,https://letterboxd.com/zade/film/dont-worry-darling/,dont-worry-darling,film:546347,mViu
-2022-11-19,Begin Again,2013,2.5,0,0,1,https://letterboxd.com/zade/film/begin-again/,https://letterboxd.com/zade/film/begin-again/,begin-again,film:142299,5Ybs
-2022-11-08,The Woman in the Window,2021,2,0,0,1,https://letterboxd.com/zade/film/the-woman-in-the-window-2021/,https://letterboxd.com/zade/film/the-woman-in-the-window-2021/,the-woman-in-the-window-2021,film:450164,iT56
-2022-11-04,X,2022,2,0,0,1,https://letterboxd.com/zade/film/x-2022/,https://letterboxd.com/zade/film/x-2022/,x-2022,film:680358,sxVa
-2022-11-02,Pearl,2022,3,0,0,1,https://letterboxd.com/zade/film/pearl-2022/,https://letterboxd.com/zade/film/pearl-2022/,pearl-2022,film:853822,zPbe
-2022-10-22,Set It Up,2018,3,1,0,1,https://letterboxd.com/zade/film/set-it-up/1/,https://letterboxd.com/zade/film/set-it-up/1/,set-it-up,film:319550,dpik
-2022-10-21,Ex Machina,2015,4,0,0,1,https://letterboxd.com/zade/film/ex-machina-2015/,https://letterboxd.com/zade/film/ex-machina-2015/,ex-machina-2015,film:187986,7T2k
-2022-10-15,Whiplash,2014,3.5,0,0,1,https://letterboxd.com/zade/film/whiplash-2014/,https://letterboxd.com/zade/film/whiplash-2014/,whiplash-2014,film:171384,7bQA
-2022-10-09,Entergalactic,2022,2,0,0,1,https://letterboxd.com/zade/film/entergalactic/,https://letterboxd.com/zade/film/entergalactic/,entergalactic,film:925555,CPN4
-2022-10-07,DC League of Super-Pets,2022,4,0,0,0,https://letterboxd.com/zade/film/dc-league-of-super-pets/,,dc-league-of-super-pets,film:468929,jFTI
-2022-10-01,Avatar,2009,4,0,0,0,https://letterboxd.com/zade/film/avatar/,,avatar,film:39304,1Efm
-2022-09-26,Bodies Bodies Bodies,2022,4,0,0,1,https://letterboxd.com/zade/film/bodies-bodies-bodies/,https://letterboxd.com/zade/film/bodies-bodies-bodies/,bodies-bodies-bodies,film:449442,iRcE
-2022-09-18,The Skin I Live In,2011,1.5,0,0,1,https://letterboxd.com/zade/film/the-skin-i-live-in/,https://letterboxd.com/zade/film/the-skin-i-live-in/,the-skin-i-live-in,film:3519,99A
-2022-09-17,Do Revenge,2022,2.5,0,0,1,https://letterboxd.com/zade/film/do-revenge/,https://letterboxd.com/zade/film/do-revenge/,do-revenge,film:683194,sFiA
-2022-09-16,Thor: Love and Thunder,2022,3,1,0,1,https://letterboxd.com/zade/film/thor-love-and-thunder/1/,https://letterboxd.com/zade/film/thor-love-and-thunder/1/,thor-love-and-thunder,film:543002,mMAY
-2022-09-11,Superhero Movie,2008,3,0,0,0,https://letterboxd.com/zade/film/superhero-movie/,,superhero-movie,film:44888,1SM0
-2022-09-04,Once Upon a Time... in Hollywood,2019,3,0,0,1,https://letterboxd.com/zade/film/once-upon-a-time-in-hollywood/,https://letterboxd.com/zade/film/once-upon-a-time-in-hollywood/,once-upon-a-time-in-hollywood,film:397859,gH0O
-2022-08-28,Punch-Drunk Love,2002,4,0,0,0,https://letterboxd.com/zade/film/punch-drunk-love/,,punch-drunk-love,film:47914,20E4
-2022-08-27,There Will Be Blood,2007,3.5,0,0,1,https://letterboxd.com/zade/film/there-will-be-blood/,https://letterboxd.com/zade/film/there-will-be-blood/,there-will-be-blood,film:48044,20Z2
-2022-08-26,Nope,2022,2.5,0,0,1,https://letterboxd.com/zade/film/nope/,https://letterboxd.com/zade/film/nope/,nope,film:682547,sDCe
-2022-08-21,Vivarium,2019,3,0,0,0,https://letterboxd.com/zade/film/vivarium/,,vivarium,film:390139,gmVE
-2022-08-20,Minions: The Rise of Gru,2022,4.5,0,0,1,https://letterboxd.com/zade/film/minions-the-rise-of-gru/,https://letterboxd.com/zade/film/minions-the-rise-of-gru/,minions-the-rise-of-gru,film:371005,fz9w
-2022-08-14,Not Okay,2022,3,0,0,0,https://letterboxd.com/zade/film/not-okay/,,not-okay,film:753678,vCEY
-2022-08-13,Paddington,2014,4,0,0,1,https://letterboxd.com/zade/film/paddington/,https://letterboxd.com/zade/film/paddington/,paddington,film:92160,3RKw
-2022-08-13,Logan,2017,4,0,0,1,https://letterboxd.com/zade/film/logan-2017/,https://letterboxd.com/zade/film/logan-2017/,logan-2017,film:186549,7Piy
-2022-08-06,The Babysitter: Killer Queen,2020,3,0,0,1,https://letterboxd.com/zade/film/the-babysitter-killer-queen/,https://letterboxd.com/zade/film/the-babysitter-killer-queen/,the-babysitter-killer-queen,film:550049,n4VA
-2022-08-05,The Babysitter,2017,3,0,0,0,https://letterboxd.com/zade/film/the-babysitter-2017/,,the-babysitter-2017,film:353273,eP1w
-2022-08-05,Lightyear,2022,3.5,0,0,1,https://letterboxd.com/zade/film/lightyear-2022/,https://letterboxd.com/zade/film/lightyear-2022/,lightyear-2022,film:641574,qV1G
-2022-08-03,The Social Network,2010,3.5,0,0,0,https://letterboxd.com/zade/film/the-social-network/,,the-social-network,film:26711,17ue
-2022-08-02,The Black Phone,2021,2.5,0,0,1,https://letterboxd.com/zade/film/the-black-phone/,https://letterboxd.com/zade/film/the-black-phone/,the-black-phone,film:677571,sqFE
-2022-08-01,The Butterfly Effect,2004,3,0,0,1,https://letterboxd.com/zade/film/the-butterfly-effect/,https://letterboxd.com/zade/film/the-butterfly-effect/,the-butterfly-effect,film:50654,27M0
-2022-08-01,The Fast and the Furious: Tokyo Drift,2006,2.5,0,0,1,https://letterboxd.com/zade/film/the-fast-and-the-furious-tokyo-drift/,https://letterboxd.com/zade/film/the-fast-and-the-furious-tokyo-drift/,the-fast-and-the-furious-tokyo-drift,film:46986,1Yeo
-2022-07-31,Ralph Breaks the Internet,2018,4,0,0,1,https://letterboxd.com/zade/film/ralph-breaks-the-internet/,https://letterboxd.com/zade/film/ralph-breaks-the-internet/,ralph-breaks-the-internet,film:338883,edAy
-2022-07-31,The King of Comedy,1982,4.5,0,0,1,https://letterboxd.com/zade/film/the-king-of-comedy/,https://letterboxd.com/zade/film/the-king-of-comedy/,the-king-of-comedy,film:51794,2aJS
-2022-07-30,Taxi Driver,1976,2.5,0,0,1,https://letterboxd.com/zade/film/taxi-driver/,https://letterboxd.com/zade/film/taxi-driver/,taxi-driver,film:51947,2b8y
-2022-07-30,Drive,2011,3,0,0,1,https://letterboxd.com/zade/film/drive-2011/,https://letterboxd.com/zade/film/drive-2011/,drive-2011,film:277,IG
-2022-07-30,Fyre,2018,4,0,0,1,https://letterboxd.com/zade/film/fyre-2018/,https://letterboxd.com/zade/film/fyre-2018/,fyre-2018,film:496262,kP0g
-2022-07-30,Memories of Murder,2003,4.5,0,0,0,https://letterboxd.com/zade/film/memories-of-murder/,,memories-of-murder,film:45312,1TSo
-2022-07-27,Monica and Friends: Lessons,2021,4,0,0,0,https://letterboxd.com/zade/film/monica-and-friends-lessons/,,monica-and-friends-lessons,film:587860,oFi8
-2022-07-27,Monica and Friends: Bonds,2019,4,0,0,0,https://letterboxd.com/zade/film/monica-and-friends-bonds/,,monica-and-friends-bonds,film:391407,gqea
-2022-07-22,Superbad,2007,4,0,0,0,https://letterboxd.com/zade/film/superbad/,,superbad,film:47776,20hO
-2022-07-20,The Host,2006,4,0,0,0,https://letterboxd.com/zade/film/the-host/,,the-host,film:51125,28ZY
-2022-07-15,Baby Driver,2017,3,0,0,1,https://letterboxd.com/zade/film/baby-driver/,https://letterboxd.com/zade/film/baby-driver/,baby-driver,film:268950,bhF2
-2022-07-10,Estômago: A Gastronomic Story,2007,4,0,0,0,https://letterboxd.com/zade/film/estomago-a-gastronomic-story/,,estomago-a-gastronomic-story,film:54348,2hnO
-2022-07-08,Thor: Love and Thunder,2022,3.5,0,0,0,https://letterboxd.com/zade/film/thor-love-and-thunder/,,thor-love-and-thunder,film:543002,mMAY
-2022-06-25,Out,2020,3,0,0,0,https://letterboxd.com/zade/film/out-2020-1/,,out-2020-1,film:630439,qs3I
-2022-06-18,Rango,2011,2.5,0,0,1,https://letterboxd.com/zade/film/rango/,https://letterboxd.com/zade/film/rango/,rango,film:20307,QPk
-2022-06-17,The Grand Budapest Hotel,2014,4.5,0,0,0,https://letterboxd.com/zade/film/the-grand-budapest-hotel/,,the-grand-budapest-hotel,film:95113,3ZqO
-2022-06-16,The Shape of Water,2017,3.5,0,0,0,https://letterboxd.com/zade/film/the-shape-of-water/,,the-shape-of-water,film:333308,dZ5m
-2022-06-12,Inglourious Basterds,2009,3.5,0,0,0,https://letterboxd.com/zade/film/inglourious-basterds/,,inglourious-basterds,film:41352,1JzG
-2022-06-11,Monster House,2006,3,0,0,0,https://letterboxd.com/zade/film/monster-house/,,monster-house,film:47295,1Z2e
-2022-06-11,Sonic the Hedgehog 2,2022,3.5,0,0,0,https://letterboxd.com/zade/film/sonic-the-hedgehog-2/,,sonic-the-hedgehog-2,film:600103,pb8O
-2022-06-05,Sonic the Hedgehog,2020,5,0,0,0,https://letterboxd.com/zade/film/sonic-the-hedgehog/,,sonic-the-hedgehog,film:386608,gdK8
-2022-05-24,Chip 'n Dale: Rescue Rangers,2022,3.5,0,0,0,https://letterboxd.com/zade/film/chip-n-dale-rescue-rangers/,,chip-n-dale-rescue-rangers,film:354541,eSk2
-2022-05-22,Doctor Strange in the Multiverse of Madness,2022,4,0,0,1,https://letterboxd.com/zade/film/doctor-strange-in-the-multiverse-of-madness/,https://letterboxd.com/zade/film/doctor-strange-in-the-multiverse-of-madness/,doctor-strange-in-the-multiverse-of-madness,film:385511,gaTc
-2022-05-17,American Psycho,2000,3.5,0,0,0,https://letterboxd.com/zade/film/american-psycho/,,american-psycho,film:51097,28Vs
-2022-05-16,Spree,2020,3,0,0,0,https://letterboxd.com/zade/film/spree-2020/,,spree-2020,film:579023,oiiO
-2022-05-14,Clueless,1995,4,0,0,0,https://letterboxd.com/zade/film/clueless/,,clueless,film:46998,1Ygk
-2022-05-13,The Northman,2022,3,0,0,1,https://letterboxd.com/zade/film/the-northman/,https://letterboxd.com/zade/film/the-northman/,the-northman,film:565852,nK2s
-2022-04-21,Harry Potter and the Chamber of Secrets,2002,3,0,0,0,https://letterboxd.com/zade/film/harry-potter-and-the-chamber-of-secrets/,,harry-potter-and-the-chamber-of-secrets,film:51452,29QI
-2022-04-16,The Hunt,2012,2,0,0,1,https://letterboxd.com/zade/film/the-hunt-2012/,https://letterboxd.com/zade/film/the-hunt-2012/,the-hunt-2012,film:84051,3wEC
-2022-04-16,Spider-Man: Into the Spider-Verse,2018,4,0,0,1,https://letterboxd.com/zade/film/spider-man-into-the-spider-verse/,https://letterboxd.com/zade/film/spider-man-into-the-spider-verse/,spider-man-into-the-spider-verse,film:251943,azpY
-2022-04-15,Fantastic Beasts: The Secrets of Dumbledore,2022,4,0,0,1,https://letterboxd.com/zade/film/fantastic-beasts-the-secrets-of-dumbledore/,https://letterboxd.com/zade/film/fantastic-beasts-the-secrets-of-dumbledore/,fantastic-beasts-the-secrets-of-dumbledore,film:268366,bg8Q
-2022-04-14,Fantastic Beasts: The Crimes of Grindelwald,2018,2.5,0,0,1,https://letterboxd.com/zade/film/fantastic-beasts-the-crimes-of-grindelwald/,https://letterboxd.com/zade/film/fantastic-beasts-the-crimes-of-grindelwald/,fantastic-beasts-the-crimes-of-grindelwald,film:268365,bg8G
-2022-04-14,Fantastic Beasts and Where to Find Them,2016,4,0,0,1,https://letterboxd.com/zade/film/fantastic-beasts-and-where-to-find-them/,https://letterboxd.com/zade/film/fantastic-beasts-and-where-to-find-them/,fantastic-beasts-and-where-to-find-them,film:182910,7FPC
-2022-04-11,Little Miss Sunshine,2006,4.5,0,0,1,https://letterboxd.com/zade/film/little-miss-sunshine/,https://letterboxd.com/zade/film/little-miss-sunshine/,little-miss-sunshine,film:51379,29EW
-2022-04-02,Morbius,2022,1,0,0,1,https://letterboxd.com/zade/film/morbius/,https://letterboxd.com/zade/film/morbius/,morbius,film:456327,j978
-2022-03-20,Spider-Man: Far From Home,2019,4,0,0,1,https://letterboxd.com/zade/film/spider-man-far-from-home/,https://letterboxd.com/zade/film/spider-man-far-from-home/,spider-man-far-from-home,film:362977,fegG
-2022-03-17,Despicable Me,2010,4.5,1,0,1,https://letterboxd.com/zade/film/despicable-me/1/,https://letterboxd.com/zade/film/despicable-me/1/,despicable-me,film:39067,1DD8
-2022-03-16,The Addams Family,2019,3,1,0,0,https://letterboxd.com/zade/film/the-addams-family-2019/1/,,the-addams-family-2019,film:412066,hhYg
-2022-03-13,Turning Red,2022,4,0,0,1,https://letterboxd.com/zade/film/turning-red/,https://letterboxd.com/zade/film/turning-red/,turning-red,film:438727,ipkq
-2022-03-12,Kimi,2022,2.5,0,0,1,https://letterboxd.com/zade/film/kimi/,https://letterboxd.com/zade/film/kimi/,kimi,film:717972,u7LW
-2022-03-08,House of Gucci,2021,0.5,0,0,1,https://letterboxd.com/zade/film/house-of-gucci/,https://letterboxd.com/zade/film/house-of-gucci/,house-of-gucci,film:570193,nVkC
-2022-03-01,The Batman,2022,3.5,0,0,1,https://letterboxd.com/zade/film/the-batman/,https://letterboxd.com/zade/film/the-batman/,the-batman,film:348914,eDGs
-2022-02-28,Spider-Man: Homecoming,2017,4,1,0,0,https://letterboxd.com/zade/film/spider-man-homecoming/,,spider-man-homecoming,film:242710,aboM
-2022-02-20,Unbroken,2014,2,0,0,1,https://letterboxd.com/zade/film/unbroken/,https://letterboxd.com/zade/film/unbroken/,unbroken,film:159976,6IaA
-2022-02-19,The Tinder Swindler,2022,2,0,0,0,https://letterboxd.com/zade/film/the-tinder-swindler/,,the-tinder-swindler,film:829061,yMLw
-2022-02-13,The Favourite,2018,2,0,0,0,https://letterboxd.com/zade/film/the-favourite/,,the-favourite,film:310705,d2hI
-2022-02-12,Swiss Army Man,2016,2,0,0,0,https://letterboxd.com/zade/film/swiss-army-man/,,swiss-army-man,film:277413,bDG2
-2022-02-12,Parasite,2019,5,1,0,0,https://letterboxd.com/zade/film/parasite-2019/2/,,parasite-2019,film:426406,hTha
-2022-02-12,Kill Bill: Vol. 2,2004,2,0,0,0,https://letterboxd.com/zade/film/kill-bill-vol-2/,,kill-bill-vol-2,film:51696,2au4
-2022-02-06,Kill Bill: Vol. 1,2003,4,0,0,0,https://letterboxd.com/zade/film/kill-bill-vol-1/,,kill-bill-vol-1,film:2694,70w
-2022-01-30,In the Mood for Love,2000,0.5,0,0,1,https://letterboxd.com/zade/film/in-the-mood-for-love/,https://letterboxd.com/zade/film/in-the-mood-for-love/,in-the-mood-for-love,film:51309,29tE
-2022-01-28,The Hunger Games,2012,3,1,0,1,https://letterboxd.com/zade/film/the-hunger-games/,https://letterboxd.com/zade/film/the-hunger-games/,the-hunger-games,film:59281,2uds
-2022-01-22,The Amazing Spider-Man 2,2014,2.5,0,0,1,https://letterboxd.com/zade/film/the-amazing-spider-man-2/,https://letterboxd.com/zade/film/the-amazing-spider-man-2/,the-amazing-spider-man-2,film:83215,3utM
-2022-01-15,The Amazing Spider-Man,2012,3,1,0,0,https://letterboxd.com/zade/film/the-amazing-spider-man/,,the-amazing-spider-man,film:50677,27PI
-2022-01-11,Notebook on Cities and Clothes,1989,2,0,0,1,https://letterboxd.com/zade/film/notebook-on-cities-and-clothes/,https://letterboxd.com/zade/film/notebook-on-cities-and-clothes/,notebook-on-cities-and-clothes,film:63794,2FXm
-2022-01-08,Mamma Mia!,2008,4.5,1,0,0,https://letterboxd.com/zade/film/mamma-mia/1/,,mamma-mia,film:45120,1Tnq
-2022-01-01,Raya and the Last Dragon,2021,3.5,0,0,0,https://letterboxd.com/zade/film/raya-and-the-last-dragon/1/,,raya-and-the-last-dragon,film:457180,jbkI
-2022-01-01,Eighth Grade,2018,4,0,0,1,https://letterboxd.com/zade/film/eighth-grade/,https://letterboxd.com/zade/film/eighth-grade/,eighth-grade,film:420451,hDMG
-2021-12-31,Spider-Man 3,2007,4,0,0,1,https://letterboxd.com/zade/film/spider-man-3/,https://letterboxd.com/zade/film/spider-man-3/,spider-man-3,film:51559,2a7Y
-2021-12-30,"The French Dispatch of the Liberty, Kansas Evening Sun",2021,2,0,0,1,https://letterboxd.com/zade/film/the-french-dispatch-of-the-liberty-kansas/,https://letterboxd.com/zade/film/the-french-dispatch-of-the-liberty-kansas/,the-french-dispatch-of-the-liberty-kansas,film:471207,jLP8
-2021-12-30,Fight Club,1999,3.5,0,0,0,https://letterboxd.com/zade/film/fight-club/,,fight-club,film:51568,2a9q
-2021-12-27,Encanto,2021,1,0,0,1,https://letterboxd.com/zade/film/encanto/,https://letterboxd.com/zade/film/encanto/,encanto,film:496592,kPRu
-2021-12-26,Don't Look Up,2021,0.5,0,0,1,https://letterboxd.com/zade/film/dont-look-up-2021/,https://letterboxd.com/zade/film/dont-look-up-2021/,dont-look-up-2021,film:572255,o0Hc
-2021-12-18,Sing Street,2016,5,1,1,0,https://letterboxd.com/zade/film/sing-street/1/,,sing-street,film:305363,cOo6
-2021-12-18,Sing Street,2016,5,1,1,1,https://letterboxd.com/zade/film/sing-street/,https://letterboxd.com/zade/film/sing-street/,sing-street,film:305363,cOo6
-2021-12-16,Spider-Man: No Way Home,2021,4,0,0,1,https://letterboxd.com/zade/film/spider-man-no-way-home/,https://letterboxd.com/zade/film/spider-man-no-way-home/,spider-man-no-way-home,film:560787,nwRw
-2021-12-15,The Unforgivable,2021,1,0,0,1,https://letterboxd.com/zade/film/the-unforgivable/,https://letterboxd.com/zade/film/the-unforgivable/,the-unforgivable,film:571629,nZ4e
-2021-12-12,Spider-Man 2,2004,3.5,0,0,0,https://letterboxd.com/zade/film/spider-man-2/,,spider-man-2,film:51560,2a88
-2021-12-04,Spider-Man,2002,3.5,0,0,0,https://letterboxd.com/zade/film/spider-man/,,spider-man,film:51561,2a8i
-2021-11-27,A Dog's Journey,2019,3,0,0,1,https://letterboxd.com/zade/film/a-dogs-journey/,https://letterboxd.com/zade/film/a-dogs-journey/,a-dogs-journey,film:452100,iY7m
-2021-11-22,The Girl on the Train,2016,3,1,0,0,https://letterboxd.com/zade/film/the-girl-on-the-train-2016/1/,,the-girl-on-the-train-2016,film:277053,bCJY
-2021-11-16,The Girl on the Train,2021,3,0,0,1,https://letterboxd.com/zade/film/the-girl-on-the-train-2021/,https://letterboxd.com/zade/film/the-girl-on-the-train-2021/,the-girl-on-the-train-2021,film:619555,pZKe
-2021-11-15,Ciao Alberto,2021,3,0,0,0,https://letterboxd.com/zade/film/ciao-alberto/,,ciao-alberto,film:788275,x4F8
-2021-11-15,Most Dangerous Game,2020,1.5,0,0,1,https://letterboxd.com/zade/film/most-dangerous-game-2020/,https://letterboxd.com/zade/film/most-dangerous-game-2020/,most-dangerous-game-2020,film:1025809,H2B4
-2021-11-15,All Too Well: The Short Film,2021,4,0,0,1,https://letterboxd.com/zade/film/all-too-well-the-short-film/,https://letterboxd.com/zade/film/all-too-well-the-short-film/,all-too-well-the-short-film,film:807762,xTmc
-2021-11-14,Just Go with It,2011,3.5,0,0,1,https://letterboxd.com/zade/film/just-go-with-it/,https://letterboxd.com/zade/film/just-go-with-it/,just-go-with-it,film:15143,Doq
-2021-11-13,We're the Millers,2013,3.5,0,0,1,https://letterboxd.com/zade/film/were-the-millers/,https://letterboxd.com/zade/film/were-the-millers/,were-the-millers,film:106267,4srQ
-2021-11-10,Bauhaus: The Face of the Twentieth Century,1994,3,1,0,0,https://letterboxd.com/zade/film/bauhaus-the-face-of-the-twentieth-century/1/,,bauhaus-the-face-of-the-twentieth-century,film:92421,3SqC
-2021-11-04,Zootopia,2016,4,0,0,0,https://letterboxd.com/zade/film/zootopia/,,zootopia,film:192410,84xS
-2021-11-02,Aquarius,2016,4,0,0,0,https://letterboxd.com/zade/film/aquarius/,,aquarius,film:312510,d6YQ
-2021-10-31,A Quiet Place,2018,4,0,0,1,https://letterboxd.com/zade/film/a-quiet-place-2018/,https://letterboxd.com/zade/film/a-quiet-place-2018/,a-quiet-place-2018,film:379687,fVJQ
-2021-10-27,Kiki's Delivery Service,1989,4,0,0,1,https://letterboxd.com/zade/film/kikis-delivery-service/,https://letterboxd.com/zade/film/kikis-delivery-service/,kikis-delivery-service,film:41360,1JAY
-2021-10-24,Frozen II,2019,3,0,0,0,https://letterboxd.com/zade/film/frozen-2/,,frozen-2,film:258127,aPvo
-2021-10-24,The Shining,1980,4,0,0,0,https://letterboxd.com/zade/film/the-shining/,,the-shining,film:51432,29Nu
-2021-10-17,Whisper of the Heart,1995,3,0,0,0,https://letterboxd.com/zade/film/whisper-of-the-heart/,,whisper-of-the-heart,film:26713,17uy
-2021-10-16,Malignant,2021,1,0,0,0,https://letterboxd.com/zade/film/malignant-2021/,,malignant-2021,film:546348,mViE
-2021-10-12,Happy Death Day,2017,4.5,0,0,0,https://letterboxd.com/zade/film/happy-death-day/,,happy-death-day,film:372701,fDz4
-2021-10-12,The Mitchells vs. the Machines,2021,4,0,0,0,https://letterboxd.com/zade/film/the-mitchells-vs-the-machines/,,the-mitchells-vs-the-machines,film:431888,i7xm
-2021-10-10,Nightcrawler,2014,4,0,0,0,https://letterboxd.com/zade/film/nightcrawler/,,nightcrawler,film:169907,780m
-2021-10-03,The Boy Who Killed My Parents,2021,3,0,0,0,https://letterboxd.com/zade/film/the-boy-who-killed-my-parents/,,the-boy-who-killed-my-parents,film:717904,u7AY
-2021-10-03,The Girl Who Killed Her Parents,2021,3,0,0,0,https://letterboxd.com/zade/film/the-girl-who-killed-her-parents/,,the-girl-who-killed-her-parents,film:535985,mulc
-2021-10-02,Knives Out,2019,1,0,0,1,https://letterboxd.com/zade/film/knives-out-2019/,https://letterboxd.com/zade/film/knives-out-2019/,knives-out-2019,film:475370,jWEA
-2021-09-18,Rocketman,2019,2.5,0,0,0,https://letterboxd.com/zade/film/rocketman-2019/,,rocketman-2019,film:434482,iehK
-2021-09-11,Shang-Chi and the Legend of the Ten Rings,2021,4,0,0,0,https://letterboxd.com/zade/film/shang-chi-and-the-legend-of-the-ten-rings/,,shang-chi-and-the-legend-of-the-ten-rings,film:494969,kLDI
-2021-09-05,Before Sunrise,1995,4,1,0,0,https://letterboxd.com/zade/film/before-sunrise/1/,,before-sunrise,film:51974,2bcU
-2021-08-25,Casanova,1971,0.5,0,0,1,https://letterboxd.com/zade/film/casanova-1971/,https://letterboxd.com/zade/film/casanova-1971/,casanova-1971,film:95095,3ZnU
-2021-08-22,Before I Go to Sleep,2014,4,1,0,0,https://letterboxd.com/zade/film/before-i-go-to-sleep/,,before-i-go-to-sleep,film:146540,69du
-2021-08-15,A Sun,2019,3.5,0,0,0,https://letterboxd.com/zade/film/a-sun/,,a-sun,film:549496,n3uo
-2021-08-11,The Suicide Squad,2021,4,0,0,1,https://letterboxd.com/zade/film/the-suicide-squad/,https://letterboxd.com/zade/film/the-suicide-squad/,the-suicide-squad,film:369835,fw6O
-2021-07-30,Hotel Rwanda,2004,3,0,0,1,https://letterboxd.com/zade/film/hotel-rwanda/,https://letterboxd.com/zade/film/hotel-rwanda/,hotel-rwanda,film:51848,2aSA
-2021-07-20,Dersu Uzala,1975,2,1,0,1,https://letterboxd.com/zade/film/dersu-uzala/1/,https://letterboxd.com/zade/film/dersu-uzala/1/,dersu-uzala,film:46846,1XRO
-2021-07-11,Luca,2021,4.5,0,0,0,https://letterboxd.com/zade/film/luca-2021/,,luca-2021,film:438722,ipjC
-2021-07-11,Harry Potter and the Philosopher's Stone,2001,3,1,0,1,https://letterboxd.com/zade/film/harry-potter-and-the-philosophers-stone/,https://letterboxd.com/zade/film/harry-potter-and-the-philosophers-stone/,harry-potter-and-the-philosophers-stone,film:51453,29QS
-2021-06-22,The King Is Dancing,2000,2.5,0,0,1,https://letterboxd.com/zade/film/the-king-is-dancing/,https://letterboxd.com/zade/film/the-king-is-dancing/,the-king-is-dancing,film:20263,QIe
-2021-06-15,The Agony and the Ecstasy,1965,3.5,0,0,0,https://letterboxd.com/zade/film/the-agony-and-the-ecstasy/,,the-agony-and-the-ecstasy,film:27586,19Lm
-2021-06-12,Cruella,2021,1,0,0,0,https://letterboxd.com/zade/film/cruella/,,cruella,film:266676,bbKg
-2021-06-03,Barbie as the Island Princess,2007,4,0,0,0,https://letterboxd.com/zade/film/barbie-as-the-island-princess/,,barbie-as-the-island-princess,film:44011,1Quy
-2021-06-02,Oxygen,2021,4,0,0,0,https://letterboxd.com/zade/film/oxygen-2021/,,oxygen-2021,film:402858,gU16
-2021-05-31,Float,2019,2,0,0,0,https://letterboxd.com/zade/film/float-2019/,,float-2019,film:502342,l4OU
-2021-05-30,The Silence of the Lambs,1991,3,0,0,1,https://letterboxd.com/zade/film/the-silence-of-the-lambs/,https://letterboxd.com/zade/film/the-silence-of-the-lambs/,the-silence-of-the-lambs,film:51782,2aHW
-2021-05-27,"I, Tonya",2017,4,0,0,1,https://letterboxd.com/zade/film/i-tonya/,https://letterboxd.com/zade/film/i-tonya/,i-tonya,film:323609,dzR0
-2021-05-25,Jack Reacher: Never Go Back,2016,3.5,0,0,0,https://letterboxd.com/zade/film/jack-reacher-never-go-back/,,jack-reacher-never-go-back,film:273922,buAY
-2021-05-15,Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train,2020,4,0,0,0,https://letterboxd.com/zade/film/demon-slayer-kimetsu-no-yaiba-the-movie-mugen/,,demon-slayer-kimetsu-no-yaiba-the-movie-mugen,film:561521,nyLU
-2021-05-12,The Name of the Rose,1986,2,1,0,0,https://letterboxd.com/zade/film/the-name-of-the-rose/,,the-name-of-the-rose,film:51860,2aUw
-2021-05-09,The Devil Wears Prada,2006,3.5,0,0,1,https://letterboxd.com/zade/film/the-devil-wears-prada/,https://letterboxd.com/zade/film/the-devil-wears-prada/,the-devil-wears-prada,film:51712,2awE
-2021-04-29,Dersu Uzala,1975,1.5,0,0,1,https://letterboxd.com/zade/film/dersu-uzala/,https://letterboxd.com/zade/film/dersu-uzala/,dersu-uzala,film:46846,1XRO
-2021-04-18,Howl's Moving Castle,2004,4.5,0,0,0,https://letterboxd.com/zade/film/howls-moving-castle/,,howls-moving-castle,film:49062,23De
-2021-04-18,One Day,2011,5,1,1,0,https://letterboxd.com/zade/film/one-day-2011/,,one-day-2011,film:14015,Asu
-2021-04-10,Run,2020,2.5,0,0,1,https://letterboxd.com/zade/film/run-2020/,https://letterboxd.com/zade/film/run-2020/,run-2020,film:475032,jVM4
-2021-04-07,15 Minutes of War,2019,3,0,0,0,https://letterboxd.com/zade/film/15-minutes-of-war/,,15-minutes-of-war,film:415489,hqSm
-2021-04-03,Remember Me,2010,3.5,0,0,0,https://letterboxd.com/zade/film/remember-me/,,remember-me,film:37502,1zyI
-2021-04-03,mother!,2017,3.5,0,0,1,https://letterboxd.com/zade/film/mother-2017/,https://letterboxd.com/zade/film/mother-2017/,mother-2017,film:316311,dgRU
-2021-04-01,M8 - When Death Rescues Life,2019,2,0,0,1,https://letterboxd.com/zade/film/m8-when-death-rescues-life/,https://letterboxd.com/zade/film/m8-when-death-rescues-life/,m8-when-death-rescues-life,film:577390,oe3q
-2021-03-16,A Ghost Story,2017,2.5,0,0,0,https://letterboxd.com/zade/film/a-ghost-story-2017/,,a-ghost-story-2017,film:361725,fb0K
-2021-03-14,Twilight,2008,2,0,0,1,https://letterboxd.com/zade/film/twilight-2008/,https://letterboxd.com/zade/film/twilight-2008/,twilight-2008,film:47469,1Zui
-2021-02-12,To All the Boys: Always and Forever,2021,3,0,0,1,https://letterboxd.com/zade/film/to-all-the-boys-always-and-forever/,https://letterboxd.com/zade/film/to-all-the-boys-always-and-forever/,to-all-the-boys-always-and-forever,film:541245,mI1A
-2021-02-06,About Time,2013,5,1,1,0,https://letterboxd.com/zade/film/about-time/,,about-time,film:96557,43bI
-2021-01-05,Crazy Rich Asians,2018,4,0,0,1,https://letterboxd.com/zade/film/crazy-rich-asians/,https://letterboxd.com/zade/film/crazy-rich-asians/,crazy-rich-asians,film:387238,gfnK
-2021-01-01,His House,2020,4.5,0,0,0,https://letterboxd.com/zade/film/his-house/,,his-house,film:503889,l8Qq
-2021-01-01,Wonder Woman 1984,2020,2.5,0,0,1,https://letterboxd.com/zade/film/wonder-woman-1984/,https://letterboxd.com/zade/film/wonder-woman-1984/,wonder-woman-1984,film:395731,gBtA
-2021-01-01,Minari,2020,4,0,0,1,https://letterboxd.com/zade/film/minari/,https://letterboxd.com/zade/film/minari/,minari,film:542449,mL9M
-2020-12-29,Lost & Found,2018,4.5,0,0,1,https://letterboxd.com/zade/film/lost-found-2018-3/,https://letterboxd.com/zade/film/lost-found-2018-3/,lost-found-2018-3,film:452659,iZzw
-2020-12-29,My Moon,2018,3,0,0,0,https://letterboxd.com/zade/film/my-moon-2018/,,my-moon-2018,film:488181,ktYS
-2020-12-26,Soul,2020,4.5,0,0,0,https://letterboxd.com/zade/film/soul-2020/,,soul-2020,film:438511,ioLA
-2020-12-26,Percy Jackson & the Olympians: The Lightning Thief,2010,2.5,1,0,0,https://letterboxd.com/zade/film/percy-jackson-the-olympians-the-lightning-thief/,,percy-jackson-the-olympians-the-lightning-thief,film:30264,1gJi
-2020-12-25,Before Midnight,2013,2,0,0,1,https://letterboxd.com/zade/film/before-midnight/,https://letterboxd.com/zade/film/before-midnight/,before-midnight,film:102444,4ive
-2020-12-25,Burrow,2020,2,0,0,0,https://letterboxd.com/zade/film/burrow/,,burrow,film:668378,s2KU
-2020-12-25,Smallfoot,2018,3,0,0,0,https://letterboxd.com/zade/film/smallfoot/,,smallfoot,film:379258,fUCE
-2020-12-23,Uncut Gems,2019,1,0,0,1,https://letterboxd.com/zade/film/uncut-gems/,https://letterboxd.com/zade/film/uncut-gems/,uncut-gems,film:404266,gXGc
-2020-12-22,Bohemian Rhapsody,2018,3.5,1,0,0,https://letterboxd.com/zade/film/bohemian-rhapsody/1/,,bohemian-rhapsody,film:358222,f1TK
-2020-12-14,Bohemian Rhapsody,2018,3.5,0,0,1,https://letterboxd.com/zade/film/bohemian-rhapsody/,https://letterboxd.com/zade/film/bohemian-rhapsody/,bohemian-rhapsody,film:358222,f1TK
-2020-11-27,If Anything Happens I Love You,2020,1.5,0,0,0,https://letterboxd.com/zade/film/if-anything-happens-i-love-you/,,if-anything-happens-i-love-you,film:636759,qIv4
-2020-11-26,The Story of Diana,2017,4.5,0,0,1,https://letterboxd.com/zade/film/the-story-of-diana/,https://letterboxd.com/zade/film/the-story-of-diana/,the-story-of-diana,film:617529,pUts
-2020-11-25,A Star Is Born,2018,5,0,0,1,https://letterboxd.com/zade/film/a-star-is-born-2018/,https://letterboxd.com/zade/film/a-star-is-born-2018/,a-star-is-born-2018,film:261108,aXgc
-2020-11-17,Megan Is Missing,2011,1,0,0,1,https://letterboxd.com/zade/film/megan-is-missing/,https://letterboxd.com/zade/film/megan-is-missing/,megan-is-missing,film:685284,sKJG
-2020-11-09,Tyler,2020,4,0,0,1,https://letterboxd.com/zade/film/tyler-2020/,https://letterboxd.com/zade/film/tyler-2020/,tyler-2020,film:624370,qcgQ
-2020-11-09,James,2008,2,0,0,1,https://letterboxd.com/zade/film/james/,https://letterboxd.com/zade/film/james/,james,film:20034,Q7i
-2020-11-06,Batman Begins,2005,3,0,0,1,https://letterboxd.com/zade/film/batman-begins/,https://letterboxd.com/zade/film/batman-begins/,batman-begins,film:51784,2aIg
-2020-11-01,The Transporter Refueled,2015,3,0,0,0,https://letterboxd.com/zade/film/the-transporter-refueled/,,the-transporter-refueled,film:213191,8WBE
-2020-11-01,It,2017,4,1,0,0,https://letterboxd.com/zade/film/it-2017/,,it-2017,film:276819,bC8e
-2020-10-25,Before Sunset,2004,4,0,0,1,https://letterboxd.com/zade/film/before-sunset/,https://letterboxd.com/zade/film/before-sunset/,before-sunset,film:51970,2bcg
-2020-10-18,Inception,2010,3,0,0,1,https://letterboxd.com/zade/film/inception/,https://letterboxd.com/zade/film/inception/,inception,film:34722,1skk
-2020-10-12,Despicable Me,2010,4,0,0,0,https://letterboxd.com/zade/film/despicable-me/,,despicable-me,film:39067,1DD8
-2020-10-01,Stand by Me,1986,3.5,0,0,0,https://letterboxd.com/zade/film/stand-by-me/,,stand-by-me,film:51821,2aOe
-2020-09-28,Bauhaus: The Face of the Twentieth Century,1994,3,0,0,0,https://letterboxd.com/zade/film/bauhaus-the-face-of-the-twentieth-century/,,bauhaus-the-face-of-the-twentieth-century,film:92421,3SqC
-2020-09-28,Trevor,1994,4,0,0,0,https://letterboxd.com/zade/film/trevor/,,trevor,film:90484,3Noc
-2020-09-27,Enola Holmes,2020,4,0,0,0,https://letterboxd.com/zade/film/enola-holmes/,,enola-holmes,film:427852,hX2o
-2020-09-23,The Devil All the Time,2020,2,0,0,1,https://letterboxd.com/zade/film/the-devil-all-the-time/,https://letterboxd.com/zade/film/the-devil-all-the-time/,the-devil-all-the-time,film:429945,i2tY
-2020-09-21,Paris Is Burning,1990,4,0,0,0,https://letterboxd.com/zade/film/paris-is-burning/,,paris-is-burning,film:31355,1jzg
-2020-09-20,Seventh Son,2014,2.5,0,0,0,https://letterboxd.com/zade/film/seventh-son/,,seventh-son,film:52498,2czq
-2020-09-11,Psycho,1960,3.5,0,0,1,https://letterboxd.com/zade/film/psycho/,https://letterboxd.com/zade/film/psycho/,psycho,film:51578,2ab2
-2020-09-07,Coco,2017,4.5,0,0,0,https://letterboxd.com/zade/film/coco-2017/,,coco-2017,film:285509,bYJQ
-2020-09-07,Dating Amber,2020,4,0,0,0,https://letterboxd.com/zade/film/dating-amber/,,dating-amber,film:562151,nApw
-2020-09-06,Scouts Guide to the Zombie Apocalypse,2015,3.5,0,0,1,https://letterboxd.com/zade/film/scouts-guide-to-the-zombie-apocalypse/,https://letterboxd.com/zade/film/scouts-guide-to-the-zombie-apocalypse/,scouts-guide-to-the-zombie-apocalypse,film:197624,8i6Q
-2020-08-31,Black Panther,2018,3.5,1,0,0,https://letterboxd.com/zade/film/black-panther/,,black-panther,film:209383,8MHs
-2020-08-17,Persona,1966,3.5,0,0,0,https://letterboxd.com/zade/film/persona/,,persona,film:51355,29B4
-2020-08-12,My Mom Is a Character 3,2019,4,0,0,0,https://letterboxd.com/zade/film/my-mom-is-a-character-3/,,my-mom-is-a-character-3,film:547510,mYk4
-2020-08-11,Summerland,2020,4.5,0,0,0,https://letterboxd.com/zade/film/summerland-2020/,,summerland-2020,film:453543,j1S6
-2020-08-10,Twelve Monkeys,1995,2.5,0,0,1,https://letterboxd.com/zade/film/twelve-monkeys/,https://letterboxd.com/zade/film/twelve-monkeys/,twelve-monkeys,film:51986,2beQ
-2020-08-09,The Truman Show,1998,4,0,0,0,https://letterboxd.com/zade/film/the-truman-show/,,the-truman-show,film:27256,18U8
-2020-07-24,The Kissing Booth 2,2020,1,0,0,0,https://letterboxd.com/zade/film/the-kissing-booth-2/,,the-kissing-booth-2,film:510995,lrky
-2020-07-20,Justice League,2017,2.5,0,0,1,https://letterboxd.com/zade/film/justice-league/,https://letterboxd.com/zade/film/justice-league/,justice-league,film:107670,4w68
-2020-07-16,Capernaum,2018,5,0,0,1,https://letterboxd.com/zade/film/capernaum/,https://letterboxd.com/zade/film/capernaum/,capernaum,film:447463,iM3s
-2020-07-13,Only the Brave,2017,4,0,0,0,https://letterboxd.com/zade/film/only-the-brave-2017/,,only-the-brave-2017,film:330364,dRqw
-2020-07-12,House of Wax,2005,4,1,0,0,https://letterboxd.com/zade/film/house-of-wax-2005/,,house-of-wax-2005,film:46580,1XaU
-2020-07-12,Oldboy,2003,4,0,0,0,https://letterboxd.com/zade/film/oldboy/,,oldboy,film:51454,29R2
-2020-07-10,National Theatre Live: Fleabag,2019,4,0,0,0,https://letterboxd.com/zade/film/national-theatre-live-fleabag/,,national-theatre-live-fleabag,film:547317,mXOW
-2020-07-08,The Invisible Man,2020,4.5,0,0,1,https://letterboxd.com/zade/film/the-invisible-man-2020/,https://letterboxd.com/zade/film/the-invisible-man-2020/,the-invisible-man-2020,film:499085,kWlA
-2020-07-06,Mechanic: Resurrection,2016,3,0,0,1,https://letterboxd.com/zade/film/mechanic-resurrection/,https://letterboxd.com/zade/film/mechanic-resurrection/,mechanic-resurrection,film:203081,8wj0
-2020-07-06,Sixteen Candles,1984,1,0,0,1,https://letterboxd.com/zade/film/sixteen-candles/,https://letterboxd.com/zade/film/sixteen-candles/,sixteen-candles,film:42565,1MJk
-2020-06-29,Set It Up,2018,3,0,0,0,https://letterboxd.com/zade/film/set-it-up/,,set-it-up,film:319550,dpik
-2020-06-24,Personal Shopper,2016,1,1,0,1,https://letterboxd.com/zade/film/personal-shopper/,https://letterboxd.com/zade/film/personal-shopper/,personal-shopper,film:270114,bkGM
-2020-06-15,Mommy,2014,4.5,0,0,0,https://letterboxd.com/zade/film/mommy-2014/,,mommy-2014,film:188421,7Uau
-2020-06-12,Se7en,1995,4.5,0,0,0,https://letterboxd.com/zade/film/se7en/,,se7en,film:51345,29zs
-2020-06-11,13th,2016,5,0,0,0,https://letterboxd.com/zade/film/13th/,,13th,film:342037,elNg
-2020-06-09,If Only,2004,4,0,0,0,https://letterboxd.com/zade/film/if-only/,,if-only,film:42110,1LxW
-2020-06-09,Lost in Translation,2003,1.5,0,0,1,https://letterboxd.com/zade/film/lost-in-translation/,https://letterboxd.com/zade/film/lost-in-translation/,lost-in-translation,film:51898,2b0E
-2020-06-01,The Occupant,2020,4,0,0,0,https://letterboxd.com/zade/film/the-occupant-2020/,,the-occupant-2020,film:599455,p9si
-2020-05-21,Mamma Mia! Here We Go Again,2018,4.5,0,0,0,https://letterboxd.com/zade/film/mamma-mia-here-we-go-again/,,mamma-mia-here-we-go-again,film:390264,gnfO
-2020-05-18,1922,2017,3,0,0,0,https://letterboxd.com/zade/film/1922-2017/,,1922-2017,film:384641,g8CS
-2020-05-12,Mamma Mia!,2008,4.5,0,0,0,https://letterboxd.com/zade/film/mamma-mia/,,mamma-mia,film:45120,1Tnq
-2020-05-01,The Half of It,2020,2.5,0,0,0,https://letterboxd.com/zade/film/the-half-of-it/,,the-half-of-it,film:524663,m0T4
-2020-04-19,Miracle in Cell No. 7,2019,4.5,0,0,0,https://letterboxd.com/zade/film/miracle-in-cell-no-7-2019-1/,,miracle-in-cell-no-7-2019-1,film:564087,nFrM
-2020-04-12,Flavors of Youth,2018,3.5,0,0,0,https://letterboxd.com/zade/film/flavors-of-youth/,,flavors-of-youth,film:443053,iAAa
-2020-04-11,Circle,2015,1.5,0,0,0,https://letterboxd.com/zade/film/circle-2015/,,circle-2015,film:264420,b5So
-2020-04-11,Contagion,2011,3.5,0,0,0,https://letterboxd.com/zade/film/contagion/,,contagion,film:25156,13rq
-2020-04-10,Ready or Not,2019,4.5,0,0,0,https://letterboxd.com/zade/film/ready-or-not-2019/,,ready-or-not-2019,film:495969,kOf0
-2020-04-10,A Tale of Two Sisters,2003,2.5,0,0,0,https://letterboxd.com/zade/film/a-tale-of-two-sisters/,,a-tale-of-two-sisters,film:49255,248m
-2020-04-10,Hair Love,2019,3.5,0,0,0,https://letterboxd.com/zade/film/hair-love/,,hair-love,film:517413,lI1I
-2020-04-09,Hereditary,2018,5,0,0,1,https://letterboxd.com/zade/film/hereditary/,https://letterboxd.com/zade/film/hereditary/,hereditary,film:424348,hNVe
-2020-04-05,Us,2019,4,0,0,1,https://letterboxd.com/zade/film/us-2019/,https://letterboxd.com/zade/film/us-2019/,us-2019,film:390520,gnV6
-2020-04-05,Mary Shelley,2017,1,0,0,1,https://letterboxd.com/zade/film/mary-shelley/,https://letterboxd.com/zade/film/mary-shelley/,mary-shelley,film:260682,aW9u
-2020-04-02,Before Sunrise,1995,4,0,0,1,https://letterboxd.com/zade/film/before-sunrise/,https://letterboxd.com/zade/film/before-sunrise/,before-sunrise,film:51974,2bcU
-2020-04-02,Burning,2018,3,0,0,1,https://letterboxd.com/zade/film/burning-2018/,https://letterboxd.com/zade/film/burning-2018/,burning-2018,film:422035,hHUa
-2020-03-29,The Platform,2019,4,0,0,0,https://letterboxd.com/zade/film/the-platform/,,the-platform,film:545985,mUm6
-2020-03-08,All the Bright Places,2020,2,0,0,1,https://letterboxd.com/zade/film/all-the-bright-places/,https://letterboxd.com/zade/film/all-the-bright-places/,all-the-bright-places,film:271869,bpfQ
-2020-02-23,Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn),2020,3.5,1,0,0,https://letterboxd.com/zade/film/birds-of-prey-and-the-fantabulous-emancipation-of-one-harley-quinn/1/,,birds-of-prey-and-the-fantabulous-emancipation-of-one-harley-quinn,film:426131,hSyO
-2020-02-23,Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn),2020,3.5,1,0,0,https://letterboxd.com/zade/film/birds-of-prey-and-the-fantabulous-emancipation-of-one-harley-quinn/,,birds-of-prey-and-the-fantabulous-emancipation-of-one-harley-quinn,film:426131,hSyO
-2020-02-13,To All the Boys: P.S. I Still Love You,2020,3,0,0,0,https://letterboxd.com/zade/film/to-all-the-boys-ps-i-still-love-you/,,to-all-the-boys-ps-i-still-love-you,film:494100,kJny
-2020-02-12,Parasite,2019,4.5,1,0,0,https://letterboxd.com/zade/film/parasite-2019/1/,,parasite-2019,film:426406,hTha
-2020-02-09,Looking for Alaska,2019,3.5,0,0,1,https://letterboxd.com/zade/film/looking-for-alaska/,https://letterboxd.com/zade/film/looking-for-alaska/,looking-for-alaska,film:558036,npHO
-2020-02-08,A Cure for Wellness,2016,3.5,0,0,1,https://letterboxd.com/zade/film/a-cure-for-wellness/,https://letterboxd.com/zade/film/a-cure-for-wellness/,a-cure-for-wellness,film:270177,bkQW
-2020-02-07,Riley's First Date?,2015,2.5,0,0,0,https://letterboxd.com/zade/film/rileys-first-date/,,rileys-first-date,film:285913,bZN0
-2020-02-06,Disobedience,2017,3,0,0,0,https://letterboxd.com/zade/film/disobedience-2017/,,disobedience-2017,film:353522,ePFG
-2020-02-03,Booksmart,2019,4,0,1,1,https://letterboxd.com/zade/film/booksmart/,https://letterboxd.com/zade/film/booksmart/,booksmart,film:435450,igNS
-2020-02-02,Hotel Transylvania 3: Summer Vacation,2018,2.5,0,0,0,https://letterboxd.com/zade/film/hotel-transylvania-3-summer-vacation/,,hotel-transylvania-3-summer-vacation,film:334265,e1zI
-2020-01-26,Hotel Transylvania 2,2015,4,0,0,0,https://letterboxd.com/zade/film/hotel-transylvania-2/,,hotel-transylvania-2,film:119073,4ZLk
-2020-01-25,Star Wars,1977,2.5,0,0,0,https://letterboxd.com/zade/film/star-wars/,,star-wars,film:2706,72s
-2020-01-24,Shoplifters,2018,3,0,0,0,https://letterboxd.com/zade/film/shoplifters/,,shoplifters,film:435129,ifY6
-2020-01-23,The Addams Family,2019,3,0,0,0,https://letterboxd.com/zade/film/the-addams-family-2019/,,the-addams-family-2019,film:412066,hhYg
-2020-01-22,"Everything, Everything",2017,1,0,0,0,https://letterboxd.com/zade/film/everything-everything/,,everything-everything,film:351547,eKx8
-2020-01-22,Midsommar,2019,2.5,0,0,0,https://letterboxd.com/zade/film/midsommar/,,midsommar,film:459564,jhxe
-2020-01-21,The Edge of Seventeen,2016,4,1,0,0,https://letterboxd.com/zade/film/the-edge-of-seventeen/1/,,the-edge-of-seventeen,film:311894,d5nu
-2020-01-21,The Edge of Seventeen,2016,3.5,1,0,0,https://letterboxd.com/zade/film/the-edge-of-seventeen/,,the-edge-of-seventeen,film:311894,d5nu
-2020-01-16,Interstellar,2014,4.5,0,0,0,https://letterboxd.com/zade/film/interstellar/,,interstellar,film:117621,4VZ8
-2020-01-15,Portrait of a Lady on Fire,2019,4,0,0,0,https://letterboxd.com/zade/film/portrait-of-a-lady-on-fire/,,portrait-of-a-lady-on-fire,film:460830,jkPq
-2020-01-15,Little Women,2019,4,0,0,0,https://letterboxd.com/zade/film/little-women-2019/,,little-women-2019,film:259441,aSVk
-2020-01-14,Nick and Norah's Infinite Playlist,2008,3,1,0,0,https://letterboxd.com/zade/film/nick-and-norahs-infinite-playlist/,,nick-and-norahs-infinite-playlist,film:44723,1Slo
-2020-01-11,Elisa & Marcela,2019,3,0,0,0,https://letterboxd.com/zade/film/elisa-marcela/,,elisa-marcela,film:464484,jukM
-2020-01-02,Beauty and the Beast,1991,5,1,0,0,https://letterboxd.com/zade/film/beauty-and-the-beast-1991/,,beauty-and-the-beast-1991,film:46622,1XhG
-2020-01-01,Finding Dory,2016,4.5,1,0,0,https://letterboxd.com/zade/film/finding-dory/,,finding-dory,film:99402,4aAA
-2019-12-31,The First Temptation of Christ,2019,1.5,0,0,0,https://letterboxd.com/zade/film/the-first-temptation-of-christ/,,the-first-temptation-of-christ,film:577447,oecC
-2019-12-31,The Two Popes,2019,4,0,0,0,https://letterboxd.com/zade/film/the-two-popes/,,the-two-popes,film:480099,k8Xk
-2019-12-29,Two Night Stand,2014,2.5,0,0,0,https://letterboxd.com/zade/film/two-night-stand/,,two-night-stand,film:211827,8T3E
-2019-12-29,Pulp Fiction,1994,2,0,0,1,https://letterboxd.com/zade/film/pulp-fiction/,https://letterboxd.com/zade/film/pulp-fiction/,pulp-fiction,film:51444,29Pq
-2019-12-29,Bacurau,2019,3,0,0,0,https://letterboxd.com/zade/film/bacurau/,,bacurau,film:378601,fSUG
-2019-12-26,Still Alice,2014,4.5,0,0,1,https://letterboxd.com/zade/film/still-alice/,https://letterboxd.com/zade/film/still-alice/,still-alice,film:209606,8Nhq
-2019-12-25,The Discovery,2017,2,0,0,1,https://letterboxd.com/zade/film/the-discovery/,https://letterboxd.com/zade/film/the-discovery/,the-discovery,film:311467,d4gC
-2019-12-23,Diary of a Provincial Girl,2003,3,0,0,0,https://letterboxd.com/zade/film/diary-of-a-provincial-girl/,,diary-of-a-provincial-girl,film:100896,4ety
-2019-12-23,Toy Story 4,2019,4.5,0,0,0,https://letterboxd.com/zade/film/toy-story-4/,,toy-story-4,film:228628,9ALu
-2019-12-20,Eat Pray Love,2010,1,0,0,1,https://letterboxd.com/zade/film/eat-pray-love/,https://letterboxd.com/zade/film/eat-pray-love/,eat-pray-love,film:26376,16Cc
-2019-12-20,Get Out,2017,4.5,0,0,1,https://letterboxd.com/zade/film/get-out-2017/,https://letterboxd.com/zade/film/get-out-2017/,get-out-2017,film:353117,eOCm
-2019-12-18,A Silent Voice: The Movie,2016,3,0,0,0,https://letterboxd.com/zade/film/a-silent-voice-the-movie/,,a-silent-voice-the-movie,film:313343,d99c
-2019-12-17,Eternal Sunshine of the Spotless Mind,2004,4.5,0,0,1,https://letterboxd.com/zade/film/eternal-sunshine-of-the-spotless-mind/,https://letterboxd.com/zade/film/eternal-sunshine-of-the-spotless-mind/,eternal-sunshine-of-the-spotless-mind,film:2683,6YK
-2019-12-13,Marriage Story,2019,2.5,0,0,1,https://letterboxd.com/zade/film/marriage-story-2019/,https://letterboxd.com/zade/film/marriage-story-2019/,marriage-story-2019,film:422682,hJAw
-2019-11-21,Beginners,2010,4.5,1,1,0,https://letterboxd.com/zade/film/beginners/,,beginners,film:10781,s2S
-2019-11-18,Parasite,2019,4,0,0,1,https://letterboxd.com/zade/film/parasite-2019/,https://letterboxd.com/zade/film/parasite-2019/,parasite-2019,film:426406,hTha
-2019-11-17,"It's Not Me, I Swear!",2008,4,0,0,1,https://letterboxd.com/zade/film/its-not-me-i-swear/,https://letterboxd.com/zade/film/its-not-me-i-swear/,its-not-me-i-swear,film:40395,1H5k
-2019-11-14,Tune in for Love,2019,4,0,0,1,https://letterboxd.com/zade/film/tune-in-for-love/,https://letterboxd.com/zade/film/tune-in-for-love/,tune-in-for-love,film:498919,kVUO
-2019-11-09,Let It Snow,2019,4.5,0,0,1,https://letterboxd.com/zade/film/let-it-snow-2019/,https://letterboxd.com/zade/film/let-it-snow-2019/,let-it-snow-2019,film:222470,9kKg
-2019-10-30,Arrival,2016,3,0,0,0,https://letterboxd.com/zade/film/arrival-2016/,,arrival-2016,film:257426,aNGk
-2019-10-28,Nocturnal Animals,2016,3,0,0,1,https://letterboxd.com/zade/film/nocturnal-animals/,https://letterboxd.com/zade/film/nocturnal-animals/,nocturnal-animals,film:270106,bkFu
-2019-10-28,Lion,2016,4.5,0,0,1,https://letterboxd.com/zade/film/lion/,https://letterboxd.com/zade/film/lion/,lion,film:263222,b2La
+2026-11-27,Rebecca,1940,4.5,0,1,0,https://letterboxd.com/ruielv/film/rebecca/,,rebecca,film:51833,2aQa
+2026-11-20,"Rio, 100 Degrees F°",1955,,0,0,0,https://letterboxd.com/ruielv/film/rio-100-degrees-f/,,rio-100-degrees-f,film:110671,4DUa
+2026-11-20,Eyes Without a Face,1960,,0,0,0,https://letterboxd.com/ruielv/film/eyes-without-a-face/,,eyes-without-a-face,film:31194,1j9i
+2026-11-13,Labyrinth of Lost Boys,2025,3,0,0,0,https://letterboxd.com/ruielv/film/labyrinth-of-lost-boys/,,labyrinth-of-lost-boys,film:1173429,NeCK
+2026-11-13,Hellraiser,2022,2,0,0,0,https://letterboxd.com/ruielv/film/hellraiser-2022/,,hellraiser-2022,film:268360,bg7S
+2026-11-07,Jason X,2001,,0,0,1,https://letterboxd.com/ruielv/film/jason-x/,https://letterboxd.com/ruielv/film/jason-x/,jason-x,film:45273,1TM6
+2026-11-07,Cure,1997,4.5,0,0,0,https://letterboxd.com/ruielv/film/cure/,,cure,film:28195,1blA
+2026-11-06,Hokum,2026,2.5,0,0,0,https://letterboxd.com/ruielv/film/hokum/,,hokum,film:1308587,SUeq
+2026-10-28,Pacific Rim,2013,3.5,0,1,0,https://letterboxd.com/ruielv/film/pacific-rim/,,pacific-rim,film:52508,2cB2
+2026-10-23,Viy,1967,3.5,0,0,0,https://letterboxd.com/ruielv/film/viy/,,viy,film:8922,nd2
+2026-10-12,Digger,2026,4.5,0,0,0,https://letterboxd.com/ruielv/film/digger-2026/,,digger-2026,film:1132688,LwDC
+2026-10-03,Teenage Sex and Death at Camp Miasma,2026,2,0,0,1,https://letterboxd.com/ruielv/film/teenage-sex-and-death-at-camp-miasma/,https://letterboxd.com/ruielv/film/teenage-sex-and-death-at-camp-miasma/,teenage-sex-and-death-at-camp-miasma,film:1123867,L9GS
+2026-09-25,The Color of Pomegranates,1969,,0,1,1,https://letterboxd.com/ruielv/film/the-color-of-pomegranates/,https://letterboxd.com/ruielv/film/the-color-of-pomegranates/,the-color-of-pomegranates,film:35421,1u94
+2026-09-25,Angel's Egg,1985,4,0,1,0,https://letterboxd.com/ruielv/film/angels-egg/,,angels-egg,film:41990,1LeA
+2026-09-19,Speed Racer,2008,5,1,1,1,https://letterboxd.com/ruielv/film/speed-racer/2/,https://letterboxd.com/ruielv/film/speed-racer/2/,speed-racer,film:48018,20UQ
+2026-09-18,Friday the 13th,1980,2,1,0,1,https://letterboxd.com/ruielv/film/friday-the-13th/1/,https://letterboxd.com/ruielv/film/friday-the-13th/1/,friday-the-13th,film:49299,24fs
+2026-09-11,The Tale of The Princess Kaguya,2013,5,1,1,0,https://letterboxd.com/ruielv/film/the-tale-of-the-princess-kaguya/4/,,the-tale-of-the-princess-kaguya,film:112956,4JQI
+2026-08-28,Ed Wood,1994,5,0,1,1,https://letterboxd.com/ruielv/film/ed-wood/,https://letterboxd.com/ruielv/film/ed-wood/,ed-wood,film:51595,2adM
+2026-08-08,The Tale of The Princess Kaguya,2013,5,1,1,1,https://letterboxd.com/ruielv/film/the-tale-of-the-princess-kaguya/3/,https://letterboxd.com/ruielv/film/the-tale-of-the-princess-kaguya/3/,the-tale-of-the-princess-kaguya,film:112956,4JQI
+2026-08-04,Spider-Man: Brand New Day,2026,,0,1,1,https://letterboxd.com/ruielv/film/spider-man-brand-new-day/,https://letterboxd.com/ruielv/film/spider-man-brand-new-day/,spider-man-brand-new-day,film:872871,ACJE
+2026-08-03,Masters of the Universe,2026,,0,1,0,https://letterboxd.com/ruielv/film/masters-of-the-universe-2026/,,masters-of-the-universe-2026,film:386613,gdKW
+2026-07-27,The Odyssey,2026,4.5,0,1,0,https://letterboxd.com/ruielv/film/the-odyssey-2026/,,the-odyssey-2026,film:1255394,QFQU
+2026-07-24,Sambizanga,1972,,0,0,0,https://letterboxd.com/ruielv/film/sambizanga/,,sambizanga,film:73717,35LQ
+2026-07-17,A Fistful of Dollars,1964,4,0,0,1,https://letterboxd.com/ruielv/film/a-fistful-of-dollars/,https://letterboxd.com/ruielv/film/a-fistful-of-dollars/,a-fistful-of-dollars,film:51698,2auo
+2026-07-03,All About My Mother,1999,3.5,0,0,0,https://letterboxd.com/ruielv/film/all-about-my-mother/,,all-about-my-mother,film:51951,2b9c
+2026-07-01,Obsession,2025,4.5,0,1,0,https://letterboxd.com/ruielv/film/obsession-2025/,,obsession-2025,film:1234472,PNqo
+2026-06-26,Y Tu Mamá También,2001,4.5,0,1,0,https://letterboxd.com/ruielv/film/y-tu-mama-tambien/,,y-tu-mama-tambien,film:51068,28QM
+2026-06-21,Backrooms,2026,4,0,0,0,https://letterboxd.com/ruielv/film/backrooms-2026/,,backrooms-2026,film:976419,EY6W
+2026-05-22,Two People Exchanging Saliva,2024,4,0,1,0,https://letterboxd.com/ruielv/film/two-people-exchanging-saliva/,,two-people-exchanging-saliva,film:1233944,PM3e
+2026-05-22,Uncut Gems,2019,4,0,0,0,https://letterboxd.com/ruielv/film/uncut-gems/,,uncut-gems,film:404266,gXGc
+2026-05-01,Brazil,1985,4.5,0,0,0,https://letterboxd.com/ruielv/film/brazil/,,brazil,film:51981,2be2
+2026-04-10,"Wax, or The Discovery of Television Among the Bees",1991,4,0,1,0,https://letterboxd.com/ruielv/film/wax-or-the-discovery-of-television-among-the-bees/,,wax-or-the-discovery-of-television-among-the-bees,film:11676,une
+2026-03-27,Bodies Bodies Bodies,2022,3.5,1,1,0,https://letterboxd.com/ruielv/film/bodies-bodies-bodies/1/,,bodies-bodies-bodies,film:449442,iRcE
+2026-03-15,Marty Supreme,2025,4.5,0,1,0,https://letterboxd.com/ruielv/film/marty-supreme/,,marty-supreme,film:1197499,Off0
+2026-03-14,Sentimental Value,2025,3,0,0,0,https://letterboxd.com/ruielv/film/sentimental-value-2025/,,sentimental-value-2025,film:1013357,GwcG
+2026-03-14,Frankenstein,2025,3.5,0,0,1,https://letterboxd.com/ruielv/film/frankenstein-2025/,https://letterboxd.com/ruielv/film/frankenstein-2025/,frankenstein-2025,film:958100,Ecsg
+2026-03-13,Battle Royale,2000,3.5,1,1,0,https://letterboxd.com/ruielv/film/battle-royale/1/,,battle-royale,film:49810,25zS
+2026-03-08,Kill Bill: The Whole Bloody Affair,2004,4.5,0,1,1,https://letterboxd.com/ruielv/film/kill-bill-the-whole-bloody-affair/,https://letterboxd.com/ruielv/film/kill-bill-the-whole-bloody-affair/,kill-bill-the-whole-bloody-affair,film:348439,eCrQ
+2026-03-06,The Disaster Artist,2017,4,0,0,0,https://letterboxd.com/ruielv/film/the-disaster-artist/,,the-disaster-artist,film:307298,cTqc
+2025-12-24,Wicked: For Good,2025,2.5,0,0,1,https://letterboxd.com/ruielv/film/wicked-for-good/,https://letterboxd.com/ruielv/film/wicked-for-good/,wicked-for-good,film:871148,AyfK
+2025-12-20,Avatar: Fire and Ash,2025,4.5,0,1,0,https://letterboxd.com/ruielv/film/avatar-fire-and-ash/,,avatar-fire-and-ash,film:70007,2W7s
+2025-12-19,Tokyo Godfathers,2003,5,1,1,0,https://letterboxd.com/ruielv/film/tokyo-godfathers/4/,,tokyo-godfathers,film:43921,1Qg2
+2025-12-14,Wake Up Dead Man,2025,4.5,0,1,0,https://letterboxd.com/ruielv/film/wake-up-dead-man/,,wake-up-dead-man,film:729113,uAKS
+2025-12-05,We All Loved Each Other So Much,1974,4,0,0,0,https://letterboxd.com/ruielv/film/we-all-loved-each-other-so-much/,,we-all-loved-each-other-so-much,film:22802,XjK
+2025-12-02,JUJUTSU KAISEN: Execution,2025,,0,1,0,https://letterboxd.com/ruielv/film/jujutsu-kaisen-execution/,,jujutsu-kaisen-execution,film:1413771,XjRA
+2025-11-29,The SpongeBob Musical: Live on Stage!,2019,3.5,0,1,0,https://letterboxd.com/ruielv/film/the-spongebob-musical-live-on-stage/,,the-spongebob-musical-live-on-stage,film:577475,oeh8
+2025-11-21,Do the Right Thing,1989,4,0,1,0,https://letterboxd.com/ruielv/film/do-the-right-thing/,,do-the-right-thing,film:51228,29gA
+2025-11-15,The Secret Agent,2025,5,0,1,0,https://letterboxd.com/ruielv/film/the-secret-agent-2025/,,the-secret-agent-2025,film:1104348,KkUE
+2025-11-07,Rosemary's Baby,1968,3.5,0,0,0,https://letterboxd.com/ruielv/film/rosemarys-baby/,,rosemarys-baby,film:51347,29zM
+2025-10-26,Dead Poets Society,1989,4.5,0,1,0,https://letterboxd.com/ruielv/film/dead-poets-society/,,dead-poets-society,film:51846,2aSg
+2025-10-24,The Red Light Bandit,1968,2.5,0,0,0,https://letterboxd.com/ruielv/film/the-red-light-bandit/,,the-red-light-bandit,film:134880,5ESQ
+2025-10-24,Chungking Express,1994,5,0,1,0,https://letterboxd.com/ruielv/film/chungking-express/,,chungking-express,film:45602,1UDa
+2025-10-23,Chainsaw Man – The Movie: Reze Arc,2025,4,0,0,0,https://letterboxd.com/ruielv/film/chainsaw-man-the-movie-reze-arc/,,chainsaw-man-the-movie-reze-arc,film:1102673,Kgyu
+2025-10-17,A Wolf at the Door,2013,3.5,0,0,0,https://letterboxd.com/ruielv/film/a-wolf-at-the-door/,,a-wolf-at-the-door,film:152108,6nHy
+2025-10-16,Pearl,2022,4.5,1,0,0,https://letterboxd.com/ruielv/film/pearl-2022/1/,,pearl-2022,film:853822,zPbe
+2025-10-10,What We Do in the Shadows,2014,4,0,1,0,https://letterboxd.com/ruielv/film/what-we-do-in-the-shadows/,,what-we-do-in-the-shadows,film:172537,7eQy
+2025-10-05,One Battle After Another,2025,5,0,1,1,https://letterboxd.com/ruielv/film/one-battle-after-another/,https://letterboxd.com/ruielv/film/one-battle-after-another/,one-battle-after-another,film:951277,DUHM
+2025-09-26,The Silence of the Lambs,1991,5,0,1,0,https://letterboxd.com/ruielv/film/the-silence-of-the-lambs/,,the-silence-of-the-lambs,film:51782,2aHW
+2025-09-21,The Twilight Saga: New Moon,2009,2,0,0,0,https://letterboxd.com/ruielv/film/the-twilight-saga-new-moon/,,the-twilight-saga-new-moon,film:40480,1Hj2
+2025-09-21,The Twilight Saga: Eclipse,2010,2.5,0,0,0,https://letterboxd.com/ruielv/film/the-twilight-saga-eclipse/,,the-twilight-saga-eclipse,film:37088,1ytW
+2025-09-19,Twilight,2008,5,0,1,0,https://letterboxd.com/ruielv/film/twilight-2008/,,twilight-2008,film:47469,1Zui
+2025-09-12,Nosferato in Brazil,1970,,0,0,0,https://letterboxd.com/ruielv/film/nosferato-in-brazil/,,nosferato-in-brazil,film:253683,aDWC
+2025-09-12,"I Travel Because I Have to, I Come Back Because I Love You",2009,4,0,0,0,https://letterboxd.com/ruielv/film/i-travel-because-i-have-to-i-come-back-because-i-love-you/,,i-travel-because-i-have-to-i-come-back-because-i-love-you,film:73864,369y
+2025-09-12,Frankenstein Punk,1986,,0,0,0,https://letterboxd.com/ruielv/film/frankenstein-punk/,,frankenstein-punk,film:49836,25E4
+2025-08-29,The Seventh Seal,1957,4,0,1,0,https://letterboxd.com/ruielv/film/the-seventh-seal/,,the-seventh-seal,film:51620,2ahO
+2025-08-15,Aftersun,2022,4,0,1,1,https://letterboxd.com/ruielv/film/aftersun/,https://letterboxd.com/ruielv/film/aftersun/,aftersun,film:868558,Arw0
+2025-08-01,Sorry to Bother You,2018,4.5,1,1,0,https://letterboxd.com/ruielv/film/sorry-to-bother-you/1/,,sorry-to-bother-you,film:358271,f21E
+2025-07-26,The Fantastic 4: First Steps,2025,4,0,1,1,https://letterboxd.com/ruielv/film/the-fantastic-4-first-steps/,https://letterboxd.com/ruielv/film/the-fantastic-4-first-steps/,the-fantastic-4-first-steps,film:543967,mP6C
+2025-07-26,Sinners,2025,4.5,0,1,0,https://letterboxd.com/ruielv/film/sinners-2025/,,sinners-2025,film:1116600,KQMM
+2025-07-24,"Basic Sanitation, the Movie",2007,4.5,0,1,1,https://letterboxd.com/ruielv/film/basic-sanitation-the-movie/,https://letterboxd.com/ruielv/film/basic-sanitation-the-movie/,basic-sanitation-the-movie,film:537,1oC
+2025-07-22,KPop Demon Hunters,2025,3,0,0,1,https://letterboxd.com/ruielv/film/kpop-demon-hunters/1/,https://letterboxd.com/ruielv/film/kpop-demon-hunters/1/,kpop-demon-hunters,film:720953,ufwK
+2025-07-18,Rear Window,1954,4.5,0,1,0,https://letterboxd.com/ruielv/film/rear-window/,,rear-window,film:51552,2a6Q
+2025-07-14,Superman,2025,3.5,0,1,0,https://letterboxd.com/ruielv/film/superman-2025/,,superman-2025,film:957050,E9IU
+2025-07-07,Latin Blood – The Ballad of Ney Matogrosso,2025,3.5,0,0,1,https://letterboxd.com/ruielv/film/latin-blood-the-ballad-of-ney-matogrosso/,https://letterboxd.com/ruielv/film/latin-blood-the-ballad-of-ney-matogrosso/,latin-blood-the-ballad-of-ney-matogrosso,film:1096166,JZCY
+2025-07-04,Eyes Wide Shut,1999,4,0,0,0,https://letterboxd.com/ruielv/film/eyes-wide-shut/,,eyes-wide-shut,film:51717,2axs
+2025-06-13,Possession,1981,3,0,0,0,https://letterboxd.com/ruielv/film/possession/,,possession,film:38374,1BPm
+2025-06-06,Lars and the Real Girl,2007,4.5,0,1,0,https://letterboxd.com/ruielv/film/lars-and-the-real-girl/,,lars-and-the-real-girl,film:48234,21tG
+2025-05-23,Melancholia,2011,2,0,0,1,https://letterboxd.com/ruielv/film/melancholia/,https://letterboxd.com/ruielv/film/melancholia/,melancholia,film:4549,bPI
+2025-05-11,Black Mirror: Hotel Reverie,2025,2,0,0,1,https://letterboxd.com/ruielv/film/black-mirror-hotel-reverie/,https://letterboxd.com/ruielv/film/black-mirror-hotel-reverie/,black-mirror-hotel-reverie,film:1335375,U1V4
+2025-05-11,Black Mirror: Common People,2025,,0,0,0,https://letterboxd.com/ruielv/film/black-mirror-common-people/,,black-mirror-common-people,film:1335378,U1Vy
+2025-05-04,Thunderbolts*,2025,3.5,0,0,0,https://letterboxd.com/ruielv/film/thunderbolts/,,thunderbolts,film:887653,BfbQ
+2025-05-02,Fantastic Mr. Fox,2009,4.5,1,1,0,https://letterboxd.com/ruielv/film/fantastic-mr-fox/1/,,fantastic-mr-fox,film:46344,1WyQ
+2025-04-25,They Live,1988,4.5,0,1,1,https://letterboxd.com/ruielv/film/they-live/,https://letterboxd.com/ruielv/film/they-live/,they-live,film:47798,20lm
+2025-04-11,Estômago: A Gastronomic Story,2007,4,0,0,0,https://letterboxd.com/ruielv/film/estomago-a-gastronomic-story/,,estomago-a-gastronomic-story,film:54348,2hnO
+2025-04-08,A Minecraft Movie,2025,2.5,0,0,1,https://letterboxd.com/ruielv/film/a-minecraft-movie/,https://letterboxd.com/ruielv/film/a-minecraft-movie/,a-minecraft-movie,film:854691,zRro
+2025-04-04,Groundhog Day,1993,4,0,0,0,https://letterboxd.com/ruielv/film/groundhog-day/,,groundhog-day,film:51914,2b3e
+2025-03-28,Adolescence,2025,,0,0,0,https://letterboxd.com/ruielv/film/adolescence-2025/,,adolescence-2025,film:1326828,TFGw
+2025-02-16,Chuck Billy and The Marvelous Guava Tree,2024,4,0,1,1,https://letterboxd.com/ruielv/film/chuck-billy-and-the-marvelous-guava-tree/,https://letterboxd.com/ruielv/film/chuck-billy-and-the-marvelous-guava-tree/,chuck-billy-and-the-marvelous-guava-tree,film:840795,zhi6
+2025-02-09,Conclave,2024,4.5,0,1,1,https://letterboxd.com/ruielv/film/conclave/,https://letterboxd.com/ruielv/film/conclave/,conclave,film:877253,AO8q
+2025-01-16,Dune,1984,,0,0,1,https://letterboxd.com/ruielv/film/dune/,https://letterboxd.com/ruielv/film/dune/,dune,film:51311,29tY
+2025-01-12,Men Are from Mars... And That's Where I'm Going!,2014,2.5,0,0,0,https://letterboxd.com/ruielv/film/men-are-from-mars-and-thats-where-im-going/,,men-are-from-mars-and-thats-where-im-going,film:160369,6JbY
+2025-01-07,Emilia Pérez,2024,2,0,0,1,https://letterboxd.com/ruielv/film/emilia-perez/,https://letterboxd.com/ruielv/film/emilia-perez/,emilia-perez,film:877608,AP3G
+2025-01-05,Sonic the Hedgehog 3,2024,4,0,1,1,https://letterboxd.com/ruielv/film/sonic-the-hedgehog-3/,https://letterboxd.com/ruielv/film/sonic-the-hedgehog-3/,sonic-the-hedgehog-3,film:844148,zq0U
+2025-01-05,Nosferatu,2024,4.5,0,1,0,https://letterboxd.com/ruielv/film/nosferatu-2024/,,nosferatu-2024,film:359505,f5eG
+2025-01-01,Wicked,2024,4,0,0,0,https://letterboxd.com/ruielv/film/wicked-2024/,,wicked-2024,film:337036,e8ME
+2024-12-31,I Saw the TV Glow,2024,3.5,0,1,1,https://letterboxd.com/ruielv/film/i-saw-the-tv-glow/,https://letterboxd.com/ruielv/film/i-saw-the-tv-glow/,i-saw-the-tv-glow,film:772230,woVe
+2024-12-30,Oldboy,2003,4,0,0,0,https://letterboxd.com/ruielv/film/oldboy/,,oldboy,film:51454,29R2
+2024-12-27,Doctor Who: The End of Time,2009,,0,1,0,https://letterboxd.com/ruielv/film/doctor-who-the-end-of-time/,,doctor-who-the-end-of-time,film:1110738,KBxi
+2024-12-27,Doctor Who: The Waters of Mars,2009,,0,1,1,https://letterboxd.com/ruielv/film/doctor-who-the-waters-of-mars/,https://letterboxd.com/ruielv/film/doctor-who-the-waters-of-mars/,doctor-who-the-waters-of-mars,film:207255,8Hae
+2024-12-27,Doctor Who: Planet of the Dead,2009,,0,1,0,https://letterboxd.com/ruielv/film/doctor-who-planet-of-the-dead/,,doctor-who-planet-of-the-dead,film:208263,8JMO
+2024-12-27,Doctor Who: The Next Doctor,2008,,0,0,0,https://letterboxd.com/ruielv/film/doctor-who-the-next-doctor/,,doctor-who-the-next-doctor,film:244221,afku
+2024-12-25,Tokyo Godfathers,2003,5,1,1,0,https://letterboxd.com/ruielv/film/tokyo-godfathers/3/,,tokyo-godfathers,film:43921,1Qg2
+2024-12-23,Anora,2024,3.5,0,0,0,https://letterboxd.com/ruielv/film/anora/,,anora,film:959540,Egcw
+2024-12-23,The Man Who Copied,2003,4,0,0,0,https://letterboxd.com/ruielv/film/the-man-who-copied/,,the-man-who-copied,film:24163,10Rg
+2024-12-22,Central Station,1998,4.5,0,1,0,https://letterboxd.com/ruielv/film/central-station/,,central-station,film:51458,29RG
+2024-12-22,The Green Knight,2021,4,1,1,0,https://letterboxd.com/ruielv/film/the-green-knight/1/,,the-green-knight,film:488399,kuy2
+2024-12-04,I'm Still Here,2024,5,0,1,0,https://letterboxd.com/ruielv/film/im-still-here-2024/,,im-still-here-2024,film:901671,BPEO
+2024-10-28,The Substance,2024,4.5,0,1,0,https://letterboxd.com/ruielv/film/the-substance/,,the-substance,film:838140,zanS
+2024-10-06,Joker: Folie à Deux,2024,2,0,0,1,https://letterboxd.com/ruielv/film/joker-folie-a-deux/,https://letterboxd.com/ruielv/film/joker-folie-a-deux/,joker-folie-a-deux,film:800858,xBoE
+2024-09-09,Moonrise Kingdom,2012,4.5,0,1,0,https://letterboxd.com/ruielv/film/moonrise-kingdom/,,moonrise-kingdom,film:70105,2Wng
+2024-08-04,Deadpool & Wolverine,2024,3,0,0,1,https://letterboxd.com/ruielv/film/deadpool-wolverine/,https://letterboxd.com/ruielv/film/deadpool-wolverine/,deadpool-wolverine,film:462870,jq8s
+2024-07-28,The Exorcist,1973,4,0,0,0,https://letterboxd.com/ruielv/film/the-exorcist/,,the-exorcist,film:47048,1Yoo
+2024-07-19,Isle of Flowers,1989,5,1,1,0,https://letterboxd.com/ruielv/film/isle-of-flowers/,,isle-of-flowers,film:19920,POU
+2024-07-18,MaXXXine,2024,2,0,0,0,https://letterboxd.com/ruielv/film/maxxxine/,,maxxxine,film:922858,CIM4
+2024-06-17,Shrek the Third,2007,2.5,1,0,0,https://letterboxd.com/ruielv/film/shrek-the-third/,,shrek-the-third,film:51342,29yY
+2024-06-04,Traces of Love,2024,3,0,0,0,https://letterboxd.com/ruielv/film/traces-of-love-2024/,,traces-of-love-2024,film:999736,FWLK
+2024-05-24,Furiosa: A Mad Max Saga,2024,4.5,0,0,0,https://letterboxd.com/ruielv/film/furiosa-a-mad-max-saga/,,furiosa-a-mad-max-saga,film:705221,tABk
+2024-05-20,Challengers,2024,3.5,0,0,0,https://letterboxd.com/ruielv/film/challengers/,,challengers,film:842301,zld0
+2024-05-15,Bingo: The King of the Mornings,2017,4,1,0,0,https://letterboxd.com/ruielv/film/bingo-the-king-of-the-mornings/2/,,bingo-the-king-of-the-mornings,film:362368,fcGs
+2024-05-04,Madonna: The Celebration Tour in Rio,2024,5,0,0,0,https://letterboxd.com/ruielv/film/madonna-the-celebration-tour-in-rio/,,madonna-the-celebration-tour-in-rio,film:1163847,MPHg
+2024-05-01,Sausage Party,2016,,0,0,0,https://letterboxd.com/ruielv/film/sausage-party/,,sausage-party,film:157841,6CCe
+2024-04-14,The Tale of The Princess Kaguya,2013,5,1,1,0,https://letterboxd.com/ruielv/film/the-tale-of-the-princess-kaguya/2/,,the-tale-of-the-princess-kaguya,film:112956,4JQI
+2024-03-29,Howl's Moving Castle,2004,5,1,1,0,https://letterboxd.com/ruielv/film/howls-moving-castle/1/,,howls-moving-castle,film:49062,23De
+2024-03-13,Inside Out,2015,3.5,1,1,0,https://letterboxd.com/ruielv/film/inside-out-2015/,,inside-out-2015,film:113284,4KHC
+2024-03-04,Dune: Part Two,2024,5,1,1,0,https://letterboxd.com/ruielv/film/dune-part-two/1/,,dune-part-two,film:617443,pUfA
+2024-03-03,Dune: Part Two,2024,5,0,1,0,https://letterboxd.com/ruielv/film/dune-part-two/,,dune-part-two,film:617443,pUfA
+2024-03-03,Dune,2021,5,1,1,0,https://letterboxd.com/ruielv/film/dune-2021/2/,,dune-2021,film:371378,fA7G
+2024-02-23,The Boy and the Heron,2023,4.5,0,1,0,https://letterboxd.com/ruielv/film/the-boy-and-the-heron/,,the-boy-and-the-heron,film:438692,ipeM
+2024-02-22,Judas and the Black Messiah,2021,4.5,0,1,1,https://letterboxd.com/ruielv/film/judas-and-the-black-messiah/,https://letterboxd.com/ruielv/film/judas-and-the-black-messiah/,judas-and-the-black-messiah,film:511342,lsew
+2024-02-07,Society of the Snow,2023,4,0,1,0,https://letterboxd.com/ruielv/film/society-of-the-snow/,,society-of-the-snow,film:813840,y9aw
+2024-02-05,Coraline,2009,4.5,0,1,0,https://letterboxd.com/ruielv/film/coraline/,,coraline,film:42779,1NhQ
+2024-02-03,Doctor Who: The Runaway Bride,2006,,0,0,0,https://letterboxd.com/ruielv/film/doctor-who-the-runaway-bride/,,doctor-who-the-runaway-bride,film:208063,8Jgy
+2024-01-21,Chicken Run: Dawn of the Nugget,2023,3.5,0,0,0,https://letterboxd.com/ruielv/film/chicken-run-dawn-of-the-nugget/,,chicken-run-dawn-of-the-nugget,film:450334,iTww
+2024-01-09,Mad Max: Fury Road,2015,4.5,0,0,0,https://letterboxd.com/ruielv/film/mad-max-fury-road/,,mad-max-fury-road,film:62780,2DjO
+2024-01-08,Inglourious Basterds,2009,5,1,1,0,https://letterboxd.com/ruielv/film/inglourious-basterds/,,inglourious-basterds,film:41352,1JzG
+2024-01-07,The Truman Show,1998,4.5,0,0,0,https://letterboxd.com/ruielv/film/the-truman-show/,,the-truman-show,film:27256,18U8
+2024-01-05,Doctor Who: The Christmas Invasion,2005,,0,0,0,https://letterboxd.com/ruielv/film/doctor-who-the-christmas-invasion/,,doctor-who-the-christmas-invasion,film:1097960,K4ik
+2024-01-05,Minority Report,2002,3.5,0,0,0,https://letterboxd.com/ruielv/film/minority-report/,,minority-report,film:51871,2aWi
+2024-01-03,Bingo: The King of the Mornings,2017,4,1,0,0,https://letterboxd.com/ruielv/film/bingo-the-king-of-the-mornings/1/,,bingo-the-king-of-the-mornings,film:362368,fcGs
+2023-12-28,Just Another Christmas,2020,4,0,1,0,https://letterboxd.com/ruielv/film/just-another-christmas/,,just-another-christmas,film:675677,slKa
+2023-12-26,Tokyo Godfathers,2003,5,1,1,0,https://letterboxd.com/ruielv/film/tokyo-godfathers/2/,,tokyo-godfathers,film:43921,1Qg2
+2023-12-09,Jurassic Park,1993,5,0,0,0,https://letterboxd.com/ruielv/film/jurassic-park/,,jurassic-park,film:51733,2aA2
+2023-12-04,Catch Me If You Can,2002,4,0,0,0,https://letterboxd.com/ruielv/film/catch-me-if-you-can-2002/,,catch-me-if-you-can-2002,film:51484,29VS
+2023-11-27,The Hunger Games: Catching Fire,2013,4,0,0,0,https://letterboxd.com/ruielv/film/the-hunger-games-catching-fire/,,the-hunger-games-catching-fire,film:82488,3sAw
+2023-11-22,The Hunger Games,2012,3.5,0,0,0,https://letterboxd.com/ruielv/film/the-hunger-games/,,the-hunger-games,film:59281,2uds
+2023-11-21,The Hunger Games: The Ballad of Songbirds & Snakes,2023,3.5,0,0,0,https://letterboxd.com/ruielv/film/the-hunger-games-the-ballad-of-songbirds-snakes/,,the-hunger-games-the-ballad-of-songbirds-snakes,film:619510,pZCY
+2023-11-18,Scott Pilgrim vs. the World,2010,5,1,1,0,https://letterboxd.com/ruielv/film/scott-pilgrim-vs-the-world/1/,,scott-pilgrim-vs-the-world,film:37833,1Aq6
+2023-11-17,Jennifer's Body,2009,3,1,0,0,https://letterboxd.com/ruielv/film/jennifers-body/1/,,jennifers-body,film:39305,1Efw
+2023-11-09,Ponyo,2008,4,0,0,0,https://letterboxd.com/ruielv/film/ponyo/,,ponyo,film:44594,1S0A
+2023-10-29,The Wolf of Wall Street,2013,5,0,1,0,https://letterboxd.com/ruielv/film/the-wolf-of-wall-street/,,the-wolf-of-wall-street,film:86114,3C1m
+2023-10-28,Killers of the Flower Moon,2023,4,0,0,0,https://letterboxd.com/ruielv/film/killers-of-the-flower-moon/,,killers-of-the-flower-moon,film:398009,gHp0
+2023-10-27,Five Nights at Freddy's,2023,1.5,1,0,1,https://letterboxd.com/ruielv/film/five-nights-at-freddys/2/,https://letterboxd.com/ruielv/film/five-nights-at-freddys/2/,five-nights-at-freddys,film:436948,ikHu
+2023-10-27,American Psycho,2000,4.5,1,0,0,https://letterboxd.com/ruielv/film/american-psycho/1/,,american-psycho,film:51097,28Vs
+2023-10-06,It Follows,2014,4,0,0,0,https://letterboxd.com/ruielv/film/it-follows/,,it-follows,film:193554,87wo
+2023-09-25,Bottoms,2023,3.5,0,0,0,https://letterboxd.com/ruielv/film/bottoms/,,bottoms,film:731222,uGf2
+2023-09-22,Little Miss Sunshine,2006,5,0,1,0,https://letterboxd.com/ruielv/film/little-miss-sunshine/,,little-miss-sunshine,film:51379,29EW
+2023-09-17,Blindness,2008,2,0,0,0,https://letterboxd.com/ruielv/film/blindness/,,blindness,film:47797,20lc
+2023-09-11,Teenage Mutant Ninja Turtles: Mutant Mayhem,2023,4,0,1,0,https://letterboxd.com/ruielv/film/teenage-mutant-ninja-turtles-mutant-mayhem/,,teenage-mutant-ninja-turtles-mutant-mayhem,film:542005,mK0a
+2023-09-10,All About Lily Chou-Chou,2001,,0,0,0,https://letterboxd.com/ruielv/film/all-about-lily-chou-chou/,,all-about-lily-chou-chou,film:41447,1JP0
+2023-09-09,Barbie,2023,4,0,0,1,https://letterboxd.com/ruielv/film/barbie/,https://letterboxd.com/ruielv/film/barbie/,barbie,film:277064,bCLK
+2023-09-06,A Dog's Will,2000,5,0,1,1,https://letterboxd.com/ruielv/film/a-dogs-will/,https://letterboxd.com/ruielv/film/a-dogs-will/,a-dogs-will,film:24788,12u4
+2023-09-05,Shin Kamen Rider,2023,3.5,0,0,0,https://letterboxd.com/ruielv/film/shin-kamen-rider/,,shin-kamen-rider,film:730109,uDlw
+2023-08-21,Scream VI,2023,4,0,0,0,https://letterboxd.com/ruielv/film/scream-vi/,,scream-vi,film:839244,zdfW
+2023-08-20,Scream,2022,4,0,0,0,https://letterboxd.com/ruielv/film/scream-2022/,,scream-2022,film:572119,o0lg
+2023-08-20,Scream 4,2011,3.5,0,0,0,https://letterboxd.com/ruielv/film/scream-4/,,scream-4,film:23586,Zmc
+2023-08-13,Black Swan,2010,4,1,1,0,https://letterboxd.com/ruielv/film/black-swan/1/,,black-swan,film:20956,Sw0
+2023-08-07,Spider-Man: Across the Spider-Verse,2023,5,1,1,0,https://letterboxd.com/ruielv/film/spider-man-across-the-spider-verse/1/,,spider-man-across-the-spider-verse,film:497631,kSz4
+2023-08-04,Saw,2004,3.5,0,0,0,https://letterboxd.com/ruielv/film/saw/,,saw,film:51875,2aWW
+2023-08-03,Scream 3,2000,3.5,0,1,0,https://letterboxd.com/ruielv/film/scream-3/,,scream-3,film:49453,24Ei
+2023-07-30,Nimona,2023,4,0,0,0,https://letterboxd.com/ruielv/film/nimona-2023/,,nimona-2023,film:865112,Aiyc
+2023-07-24,Oppenheimer,2023,5,0,1,0,https://letterboxd.com/ruielv/film/oppenheimer-2023/,,oppenheimer-2023,film:784328,wUow
+2023-07-20,The Incredibles,2004,5,0,1,1,https://letterboxd.com/ruielv/film/the-incredibles/,https://letterboxd.com/ruielv/film/the-incredibles/,the-incredibles,film:46806,1XLm
+2023-07-18,The Flash,2023,3.5,0,0,0,https://letterboxd.com/ruielv/film/the-flash/,,the-flash,film:225845,9twC
+2023-07-12,Scream 2,1997,3,0,0,0,https://letterboxd.com/ruielv/film/scream-2/,,scream-2,film:49454,24Es
+2023-07-11,Jennifer's Body,2009,3,0,0,0,https://letterboxd.com/ruielv/film/jennifers-body/,,jennifers-body,film:39305,1Efw
+2023-06-29,Bodies Bodies Bodies,2022,4.5,0,0,0,https://letterboxd.com/ruielv/film/bodies-bodies-bodies/,,bodies-bodies-bodies,film:449442,iRcE
+2023-06-25,Battle Royale,2000,4,0,1,0,https://letterboxd.com/ruielv/film/battle-royale/,,battle-royale,film:49810,25zS
+2023-06-22,Black Mirror: Mazey Day,2023,2,0,0,0,https://letterboxd.com/ruielv/film/black-mirror-mazey-day/,,black-mirror-mazey-day,film:1027829,H7QS
+2023-06-22,Black Mirror: Beyond the Sea,2023,4,0,0,0,https://letterboxd.com/ruielv/film/black-mirror-beyond-the-sea/,,black-mirror-beyond-the-sea,film:1027828,H7QI
+2023-06-22,Black Mirror: Loch Henry,2023,3,0,0,0,https://letterboxd.com/ruielv/film/black-mirror-loch-henry/,,black-mirror-loch-henry,film:1027819,H7Pg
+2023-06-22,Black Mirror: Joan Is Awful,2023,3.5,0,0,0,https://letterboxd.com/ruielv/film/black-mirror-joan-is-awful/,,black-mirror-joan-is-awful,film:1023411,GWmi
+2023-06-17,mother!,2017,4,0,1,0,https://letterboxd.com/ruielv/film/mother-2017/,,mother-2017,film:316311,dgRU
+2023-06-10,Scream,1996,5,0,1,0,https://letterboxd.com/ruielv/film/scream/,,scream,film:49455,24EC
+2023-06-02,Spider-Man: Across the Spider-Verse,2023,5,0,1,0,https://letterboxd.com/ruielv/film/spider-man-across-the-spider-verse/,,spider-man-across-the-spider-verse,film:497631,kSz4
+2023-05-31,Spider-Man: Into the Spider-Verse,2018,5,1,1,1,https://letterboxd.com/ruielv/film/spider-man-into-the-spider-verse/,https://letterboxd.com/ruielv/film/spider-man-into-the-spider-verse/,spider-man-into-the-spider-verse,film:251943,azpY
+2023-05-29,Pink Floyd: The Wall,1982,5,0,1,0,https://letterboxd.com/ruielv/film/pink-floyd-the-wall/,,pink-floyd-the-wall,film:44797,1Sxk
+2023-05-28,Shin Ultraman,2022,3,0,0,1,https://letterboxd.com/ruielv/film/shin-ultraman/,https://letterboxd.com/ruielv/film/shin-ultraman/,shin-ultraman,film:560520,nwas
+2023-05-06,Everything Everywhere All at Once,2022,5,1,1,0,https://letterboxd.com/ruielv/film/everything-everywhere-all-at-once/3/,,everything-everywhere-all-at-once,film:474474,jUk4
+2023-05-05,Guardians of the Galaxy Vol. 3,2023,5,0,1,1,https://letterboxd.com/ruielv/film/guardians-of-the-galaxy-vol-3/,https://letterboxd.com/ruielv/film/guardians-of-the-galaxy-vol-3/,guardians-of-the-galaxy-vol-3,film:379711,fVNI
+2023-04-28,The Super Mario Bros. Movie,2023,3,0,0,1,https://letterboxd.com/ruielv/film/the-super-mario-bros-movie/,https://letterboxd.com/ruielv/film/the-super-mario-bros-movie/,the-super-mario-bros-movie,film:432302,i8C8
+2023-04-23,Bingo: The King of the Mornings,2017,4,0,0,0,https://letterboxd.com/ruielv/film/bingo-the-king-of-the-mornings/,,bingo-the-king-of-the-mornings,film:362368,fcGs
+2023-04-23,John Wick,2014,3.5,0,0,0,https://letterboxd.com/ruielv/film/john-wick/,,john-wick,film:172076,7dEc
+2023-04-22,Joker,2019,4.5,1,1,1,https://letterboxd.com/ruielv/film/joker-2019/,https://letterboxd.com/ruielv/film/joker-2019/,joker-2019,film:406775,h4cS
+2023-04-22,Whiplash,2014,5,1,1,0,https://letterboxd.com/ruielv/film/whiplash-2014/1/,,whiplash-2014,film:171384,7bQA
+2023-04-07,Paris Is Us,2019,2.5,0,0,0,https://letterboxd.com/ruielv/film/paris-is-us/,,paris-is-us,film:434398,ie4c
+2023-04-07,Dungeons & Dragons: Honor Among Thieves,2023,4.5,0,1,1,https://letterboxd.com/ruielv/film/dungeons-dragons-honor-among-thieves/,https://letterboxd.com/ruielv/film/dungeons-dragons-honor-among-thieves/,dungeons-dragons-honor-among-thieves,film:424003,hN1A
+2023-04-06,Fantastic Mr. Fox,2009,4.5,0,1,0,https://letterboxd.com/ruielv/film/fantastic-mr-fox/,,fantastic-mr-fox,film:46344,1WyQ
+2023-04-03,Jojo Rabbit,2019,5,1,1,0,https://letterboxd.com/ruielv/film/jojo-rabbit/,,jojo-rabbit,film:444600,iEBG
+2023-03-09,The Whale,2022,5,0,1,0,https://letterboxd.com/ruielv/film/the-whale-2022/,,the-whale-2022,film:703478,tw4c
+2023-03-08,The Banshees of Inisherin,2022,5,0,0,1,https://letterboxd.com/ruielv/film/the-banshees-of-inisherin/,https://letterboxd.com/ruielv/film/the-banshees-of-inisherin/,the-banshees-of-inisherin,film:598882,p7XS
+2023-02-25,Ant-Man and the Wasp: Quantumania,2023,2.5,0,0,1,https://letterboxd.com/ruielv/film/ant-man-and-the-wasp-quantumania/,https://letterboxd.com/ruielv/film/ant-man-and-the-wasp-quantumania/,ant-man-and-the-wasp-quantumania,film:566237,nL2y
+2023-02-23,Triangle of Sadness,2022,2,1,0,1,https://letterboxd.com/ruielv/film/triangle-of-sadness/1/,https://letterboxd.com/ruielv/film/triangle-of-sadness/1/,triangle-of-sadness,film:427970,hXlq
+2023-02-20,Nausicaä of the Valley of the Wind,1984,4.5,1,1,1,https://letterboxd.com/ruielv/film/nausicaa-of-the-valley-of-the-wind/1/,https://letterboxd.com/ruielv/film/nausicaa-of-the-valley-of-the-wind/1/,nausicaa-of-the-valley-of-the-wind,film:51969,2bc6
+2023-02-03,The Fabelmans,2022,4.5,0,1,0,https://letterboxd.com/ruielv/film/the-fabelmans/,,the-fabelmans,film:721288,ugoM
+2023-01-30,Top Gun: Maverick,2022,4,0,0,0,https://letterboxd.com/ruielv/film/top-gun-maverick/,,top-gun-maverick,film:293465,cjr4
+2023-01-25,Elvis,2022,2,0,0,1,https://letterboxd.com/ruielv/film/elvis-2022/,https://letterboxd.com/ruielv/film/elvis-2022/,elvis-2022,film:542032,mK4w
+2023-01-24,All Quiet on the Western Front,2022,4,0,0,1,https://letterboxd.com/ruielv/film/all-quiet-on-the-western-front-2022/1/,https://letterboxd.com/ruielv/film/all-quiet-on-the-western-front-2022/1/,all-quiet-on-the-western-front-2022,film:16530,H08
+2023-01-21,Borat Subsequent Moviefilm: Delivery of Prodigious Bribe to American Regime for Make Benefit Once Glorious Nation of Kazakhstan,2020,4,0,1,0,https://letterboxd.com/ruielv/film/borat-subsequent-moviefilm-delivery-of-prodigious/,,borat-subsequent-moviefilm-delivery-of-prodigious,film:662656,rNS0
+2023-01-20,The Menu,2022,4.5,0,0,0,https://letterboxd.com/ruielv/film/the-menu-2022/,,the-menu-2022,film:521323,lScm
+2023-01-11,Puss in Boots: The Last Wish,2022,5,1,0,0,https://letterboxd.com/ruielv/film/puss-in-boots-the-last-wish/1/,,puss-in-boots-the-last-wish,film:242285,aaie
+2022-12-31,The Tale of The Princess Kaguya,2013,5,1,1,0,https://letterboxd.com/ruielv/film/the-tale-of-the-princess-kaguya/1/,,the-tale-of-the-princess-kaguya,film:112956,4JQI
+2022-12-31,Mulan,1998,4.5,0,0,0,https://letterboxd.com/ruielv/film/mulan/,,mulan,film:46001,1VFw
+2022-12-30,Paprika,2006,3,0,0,1,https://letterboxd.com/ruielv/film/paprika-2006/,https://letterboxd.com/ruielv/film/paprika-2006/,paprika-2006,film:49023,23wW
+2022-12-29,Fantasia,1940,4,0,1,0,https://letterboxd.com/ruielv/film/fantasia/,,fantasia,film:51396,29HG
+2022-12-28,Treasure Planet,2002,3.5,0,0,0,https://letterboxd.com/ruielv/film/treasure-planet/,,treasure-planet,film:47426,1Znm
+2022-12-28,Atlantis: The Lost Empire,2001,4.5,0,1,1,https://letterboxd.com/ruielv/film/atlantis-the-lost-empire/,https://letterboxd.com/ruielv/film/atlantis-the-lost-empire/,atlantis-the-lost-empire,film:45820,1Vck
+2022-12-27,The Hunchback of Notre Dame,1996,4.5,1,0,0,https://letterboxd.com/ruielv/film/the-hunchback-of-notre-dame-1996/,,the-hunchback-of-notre-dame-1996,film:46127,1VZQ
+2022-12-27,Neon Genesis Evangelion: The End of Evangelion,1997,5,1,1,0,https://letterboxd.com/ruielv/film/neon-genesis-evangelion-the-end-of-evangelion/,,neon-genesis-evangelion-the-end-of-evangelion,film:40311,1GRM
+2022-12-26,Die Hard,1988,4.5,0,0,0,https://letterboxd.com/ruielv/film/die-hard/,,die-hard,film:51556,2a7u
+2022-12-26,The Muppet Christmas Carol,1992,4.5,0,1,1,https://letterboxd.com/ruielv/film/the-muppet-christmas-carol/,https://letterboxd.com/ruielv/film/the-muppet-christmas-carol/,the-muppet-christmas-carol,film:46231,1WgC
+2022-12-26,Tokyo Godfathers,2003,4.5,1,1,1,https://letterboxd.com/ruielv/film/tokyo-godfathers/1/,https://letterboxd.com/ruielv/film/tokyo-godfathers/1/,tokyo-godfathers,film:43921,1Qg2
+2022-12-24,Klaus,2019,5,0,1,0,https://letterboxd.com/ruielv/film/klaus/,,klaus,film:438751,ipoi
+2022-12-24,Ghostbusters,1984,2,0,0,1,https://letterboxd.com/ruielv/film/ghostbusters/1/,https://letterboxd.com/ruielv/film/ghostbusters/1/,ghostbusters,film:6166,g2w
+2022-12-23,Glass Onion,2022,5,0,0,0,https://letterboxd.com/ruielv/film/glass-onion/,,glass-onion,film:586723,oCkK
+2022-12-21,Loving Vincent,2017,5,0,1,0,https://letterboxd.com/ruielv/film/loving-vincent/,,loving-vincent,film:269358,biIQ
+2022-12-21,The Nightmare Before Christmas,1993,4.5,0,0,0,https://letterboxd.com/ruielv/film/the-nightmare-before-christmas/,,the-nightmare-before-christmas,film:47119,1YzQ
+2022-12-18,Back to the Future Part III,1990,3.5,0,0,0,https://letterboxd.com/ruielv/film/back-to-the-future-part-iii/,,back-to-the-future-part-iii,film:51856,2aTS
+2022-12-18,Back to the Future Part II,1989,4.5,0,0,0,https://letterboxd.com/ruielv/film/back-to-the-future-part-ii/,,back-to-the-future-part-ii,film:51886,2aYI
+2022-12-18,Back to the Future,1985,5,0,1,0,https://letterboxd.com/ruielv/film/back-to-the-future/,,back-to-the-future,film:51945,2b8e
+2022-12-17,Avatar: The Way of Water,2022,4.5,0,0,0,https://letterboxd.com/ruielv/film/avatar-the-way-of-water/,,avatar-the-way-of-water,film:63058,2E2E
+2022-12-15,Avatar,2009,4,1,0,1,https://letterboxd.com/ruielv/film/avatar/,https://letterboxd.com/ruielv/film/avatar/,avatar,film:39304,1Efm
+2022-12-14,Bones and All,2022,4,0,0,1,https://letterboxd.com/ruielv/film/bones-and-all/,https://letterboxd.com/ruielv/film/bones-and-all/,bones-and-all,film:709299,tLd4
+2022-12-10,Guillermo del Toro's Pinocchio,2022,4.5,0,0,0,https://letterboxd.com/ruielv/film/guillermo-del-toros-pinocchio/,,guillermo-del-toros-pinocchio,film:484263,kjMW
+2022-12-08,Black Adam,2022,3,0,0,0,https://letterboxd.com/ruielv/film/black-adam/,,black-adam,film:369179,fup0
+2022-12-04,Entergalactic,2022,3.5,0,0,0,https://letterboxd.com/ruielv/film/entergalactic/,,entergalactic,film:925555,CPN4
+2022-11-28,The Guardians of the Galaxy Holiday Special,2022,4,0,0,0,https://letterboxd.com/ruielv/film/the-guardians-of-the-galaxy-holiday-special/,,the-guardians-of-the-galaxy-holiday-special,film:693890,t77K
+2022-11-28,Us,2019,5,0,0,0,https://letterboxd.com/ruielv/film/us-2019/,,us-2019,film:390520,gnV6
+2022-11-20,Sorry to Bother You,2018,4.5,0,1,0,https://letterboxd.com/ruielv/film/sorry-to-bother-you/,,sorry-to-bother-you,film:358271,f21E
+2022-11-12,Black Panther: Wakanda Forever,2022,4,0,0,1,https://letterboxd.com/ruielv/film/black-panther-wakanda-forever/,https://letterboxd.com/ruielv/film/black-panther-wakanda-forever/,black-panther-wakanda-forever,film:435460,igPu
+2022-11-08,Pearl,2022,4.5,0,0,0,https://letterboxd.com/ruielv/film/pearl-2022/,,pearl-2022,film:853822,zPbe
+2022-11-05,X,2022,4,0,0,0,https://letterboxd.com/ruielv/film/x-2022/,,x-2022,film:680358,sxVa
+2022-10-22,The Rocky Horror Picture Show,1975,4,1,1,0,https://letterboxd.com/ruielv/film/the-rocky-horror-picture-show/,,the-rocky-horror-picture-show,film:27698,1a3q
+2022-10-05,Encanto,2021,4.5,1,0,0,https://letterboxd.com/ruielv/film/encanto/1/,,encanto,film:496592,kPRu
+2022-09-14,Nope,2022,4,0,0,0,https://letterboxd.com/ruielv/film/nope/,,nope,film:682547,sDCe
+2022-09-07,The Lord of the Rings: The Two Towers,2002,5,1,0,0,https://letterboxd.com/ruielv/film/the-lord-of-the-rings-the-two-towers/1/,,the-lord-of-the-rings-the-two-towers,film:51929,2b5E
+2022-09-04,Everything Everywhere All at Once,2022,5,1,1,0,https://letterboxd.com/ruielv/film/everything-everywhere-all-at-once/2/,,everything-everywhere-all-at-once,film:474474,jUk4
+2022-08-27,The Lord of the Rings: The Fellowship of the Ring,2001,5,1,1,1,https://letterboxd.com/ruielv/film/the-lord-of-the-rings-the-fellowship-of-the-ring/2/,https://letterboxd.com/ruielv/film/the-lord-of-the-rings-the-fellowship-of-the-ring/2/,the-lord-of-the-rings-the-fellowship-of-the-ring,film:51930,2b5O
+2022-08-15,Scott Pilgrim vs. the World,2010,5,1,1,0,https://letterboxd.com/ruielv/film/scott-pilgrim-vs-the-world/,,scott-pilgrim-vs-the-world,film:37833,1Aq6
+2022-08-14,Life of Brian,1979,3,0,0,0,https://letterboxd.com/ruielv/film/life-of-brian/,,life-of-brian,film:51537,2a4q
+2022-08-14,Nausicaä of the Valley of the Wind,1984,5,0,1,0,https://letterboxd.com/ruielv/film/nausicaa-of-the-valley-of-the-wind/,,nausicaa-of-the-valley-of-the-wind,film:51969,2bc6
+2022-08-12,Rocketman,2019,4,0,1,0,https://letterboxd.com/ruielv/film/rocketman-2019/,,rocketman-2019,film:434482,iehK
+2022-08-09,Bullet Train,2022,4,0,0,0,https://letterboxd.com/ruielv/film/bullet-train/,,bullet-train,film:641961,qW26
+2022-07-31,Army of Darkness,1992,3.5,0,0,0,https://letterboxd.com/ruielv/film/army-of-darkness/,,army-of-darkness,film:51386,29G4
+2022-07-30,Monty Python and the Holy Grail,1975,4,0,0,0,https://letterboxd.com/ruielv/film/monty-python-and-the-holy-grail/,,monty-python-and-the-holy-grail,film:51390,29GI
+2022-07-29,Evil Dead II,1987,4.5,0,1,0,https://letterboxd.com/ruielv/film/evil-dead-ii/,,evil-dead-ii,film:51387,29Ge
+2022-07-29,The Evil Dead,1981,4,0,0,0,https://letterboxd.com/ruielv/film/the-evil-dead/,,the-evil-dead,film:51388,29Go
+2022-07-26,Se7en,1995,4.5,0,0,0,https://letterboxd.com/ruielv/film/se7en/,,se7en,film:51345,29zs
+2022-07-25,The Northman,2022,4.5,0,0,0,https://letterboxd.com/ruielv/film/the-northman/,,the-northman,film:565852,nK2s
+2022-07-22,Monica's Gang in an Adventure in Time,2007,,1,1,0,https://letterboxd.com/ruielv/film/monicas-gang-in-an-adventure-in-time/,,monicas-gang-in-an-adventure-in-time,film:14634,C4k
+2022-07-21,La La Land,2016,4.5,0,0,1,https://letterboxd.com/ruielv/film/la-la-land/,https://letterboxd.com/ruielv/film/la-la-land/,la-la-land,film:240344,a5fa
+2022-07-21,Whiplash,2014,5,0,1,1,https://letterboxd.com/ruielv/film/whiplash-2014/,https://letterboxd.com/ruielv/film/whiplash-2014/,whiplash-2014,film:171384,7bQA
+2022-07-20,Get Out,2017,4,0,0,0,https://letterboxd.com/ruielv/film/get-out-2017/,,get-out-2017,film:353117,eOCm
+2022-07-20,Thor: Love and Thunder,2022,1.5,0,0,0,https://letterboxd.com/ruielv/film/thor-love-and-thunder/,,thor-love-and-thunder,film:543002,mMAY
+2022-07-12,Everything Everywhere All at Once,2022,5,1,1,0,https://letterboxd.com/ruielv/film/everything-everywhere-all-at-once/1/,,everything-everywhere-all-at-once,film:474474,jUk4
+2022-06-19,Star Wars: The Last Jedi,2017,4.5,0,0,0,https://letterboxd.com/ruielv/film/star-wars-the-last-jedi/,,star-wars-the-last-jedi,film:131987,5xme
+2022-06-17,Lightyear,2022,3.5,0,0,0,https://letterboxd.com/ruielv/film/lightyear-2022/,,lightyear-2022,film:641574,qV1G
+2022-06-14,Over the Garden Wall,2014,5,0,1,0,https://letterboxd.com/ruielv/film/over-the-garden-wall-2014/,,over-the-garden-wall-2014,film:343911,eqFw
+2022-05-31,Speed Racer,2008,4.5,1,1,0,https://letterboxd.com/ruielv/film/speed-racer/1/,,speed-racer,film:48018,20UQ
+2022-05-22,Chip 'n Dale: Rescue Rangers,2022,3.5,0,0,0,https://letterboxd.com/ruielv/film/chip-n-dale-rescue-rangers/,,chip-n-dale-rescue-rangers,film:354541,eSk2
+2022-05-20,Everything Everywhere All at Once,2022,5,0,1,0,https://letterboxd.com/ruielv/film/everything-everywhere-all-at-once/,,everything-everywhere-all-at-once,film:474474,jUk4
+2022-05-08,Heathers,1989,5,0,1,0,https://letterboxd.com/ruielv/film/heathers/,,heathers,film:50177,26x4
+2022-05-04,Doctor Strange in the Multiverse of Madness,2022,4,0,0,0,https://letterboxd.com/ruielv/film/doctor-strange-in-the-multiverse-of-madness/,,doctor-strange-in-the-multiverse-of-madness,film:385511,gaTc
+2022-04-29,Jujutsu Kaisen 0,2021,4.5,0,0,0,https://letterboxd.com/ruielv/film/jujutsu-kaisen-0/,,jujutsu-kaisen-0,film:727160,uvFS
+2022-04-28,Hamilton,2020,5,1,1,0,https://letterboxd.com/ruielv/film/hamilton-2020/,,hamilton-2020,film:485309,kmvE
+2022-04-22,The Tale of The Princess Kaguya,2013,5,0,1,0,https://letterboxd.com/ruielv/film/the-tale-of-the-princess-kaguya/,,the-tale-of-the-princess-kaguya,film:112956,4JQI
+2022-04-18,Birdman or (The Unexpected Virtue of Ignorance),2014,4,0,0,0,https://letterboxd.com/ruielv/film/birdman-or-the-unexpected-virtue-of-ignorance/,,birdman-or-the-unexpected-virtue-of-ignorance,film:139795,5RFA
+2022-04-12,Ex Machina,2015,4.5,0,0,0,https://letterboxd.com/ruielv/film/ex-machina-2015/,,ex-machina-2015,film:187986,7T2k
+2022-04-09,Sonic the Hedgehog 2,2022,3.5,0,1,1,https://letterboxd.com/ruielv/film/sonic-the-hedgehog-2/,https://letterboxd.com/ruielv/film/sonic-the-hedgehog-2/,sonic-the-hedgehog-2,film:600103,pb8O
+2022-04-09,Sonic the Hedgehog,2020,3,0,0,0,https://letterboxd.com/ruielv/film/sonic-the-hedgehog/,,sonic-the-hedgehog,film:386608,gdK8
+2022-04-07,Amélie,2001,5,0,0,0,https://letterboxd.com/ruielv/film/amelie/,,amelie,film:51858,2aUc
+2022-04-03,The Grand Budapest Hotel,2014,4,0,0,0,https://letterboxd.com/ruielv/film/the-grand-budapest-hotel/,,the-grand-budapest-hotel,film:95113,3ZqO
+2022-04-01,CODA,2021,5,0,1,0,https://letterboxd.com/ruielv/film/coda-2021/,,coda-2021,film:695473,tbf4
+2022-03-26,The Godfather,1972,4.5,0,0,0,https://letterboxd.com/ruielv/film/the-godfather/,,the-godfather,film:51818,2aNK
+2022-03-13,Shin Godzilla,2016,5,0,1,0,https://letterboxd.com/ruielv/film/shin-godzilla/,,shin-godzilla,film:241920,a9lm
+2022-03-11,Monica and Friends: Lessons,2021,4.5,0,1,0,https://letterboxd.com/ruielv/film/monica-and-friends-lessons/,,monica-and-friends-lessons,film:587860,oFi8
+2022-03-11,Evangelion: 3.0+1.0 Thrice Upon a Time,2021,5,1,1,0,https://letterboxd.com/ruielv/film/evangelion-3010-thrice-upon-a-time/1/,,evangelion-3010-thrice-upon-a-time,film:208877,8LnQ
+2022-03-11,Turning Red,2022,4.5,0,0,0,https://letterboxd.com/ruielv/film/turning-red/,,turning-red,film:438727,ipkq
+2022-03-06,The Dark and the Wicked,2020,3.5,0,0,0,https://letterboxd.com/ruielv/film/the-dark-and-the-wicked/,,the-dark-and-the-wicked,film:604967,pnNk
+2022-03-06,Malignant,2021,4,0,0,0,https://letterboxd.com/ruielv/film/malignant-2021/,,malignant-2021,film:546348,mViE
+2022-03-01,The Batman,2022,4.5,0,1,0,https://letterboxd.com/ruielv/film/the-batman/,,the-batman,film:348914,eDGs
+2022-02-26,Little Shop of Horrors,1986,4.5,0,0,0,https://letterboxd.com/ruielv/film/little-shop-of-horrors/,,little-shop-of-horrors,film:45907,1Vqm
+2022-02-23,Hereditary,2018,4.5,0,0,0,https://letterboxd.com/ruielv/film/hereditary/,,hereditary,film:424348,hNVe
+2022-02-20,Texas Chainsaw Massacre,2022,1.5,0,0,0,https://letterboxd.com/ruielv/film/texas-chainsaw-massacre/,,texas-chainsaw-massacre,film:558956,ns6c
+2022-02-19,Midsommar,2019,4.5,0,1,1,https://letterboxd.com/ruielv/film/midsommar/,https://letterboxd.com/ruielv/film/midsommar/,midsommar,film:459564,jhxe
+2022-02-12,Spirited Away,2001,4.5,0,0,0,https://letterboxd.com/ruielv/film/spirited-away/,,spirited-away,film:51921,2b4m
+2022-02-11,Lady Bird,2017,4.5,0,0,0,https://letterboxd.com/ruielv/film/lady-bird/,,lady-bird,film:326279,dGNE
+2022-02-09,Nightmare Alley,2021,4,0,0,0,https://letterboxd.com/ruielv/film/nightmare-alley-2021/,,nightmare-alley-2021,film:524592,m0HC
+2022-02-08,The Witch,2015,5,0,0,0,https://letterboxd.com/ruielv/film/the-witch-2015/,,the-witch-2015,film:237177,9X0m
+2022-02-02,Perfect Blue,1997,5,0,0,0,https://letterboxd.com/ruielv/film/perfect-blue/,,perfect-blue,film:46175,1W7A
+2022-02-01,Eternal Sunshine of the Spotless Mind,2004,4.5,0,0,0,https://letterboxd.com/ruielv/film/eternal-sunshine-of-the-spotless-mind/,,eternal-sunshine-of-the-spotless-mind,film:2683,6YK
+2022-01-31,"Crouching Tiger, Hidden Dragon",2000,4,0,0,0,https://letterboxd.com/ruielv/film/crouching-tiger-hidden-dragon/,,crouching-tiger-hidden-dragon,film:51905,2b1M
+2022-01-29,Castle in the Sky,1986,4,0,0,0,https://letterboxd.com/ruielv/film/castle-in-the-sky/,,castle-in-the-sky,film:46157,1W4G
+2022-01-25,Fight Club,1999,5,0,1,0,https://letterboxd.com/ruielv/film/fight-club/,,fight-club,film:51568,2a9q
+2022-01-23,American Psycho,2000,4.5,0,0,0,https://letterboxd.com/ruielv/film/american-psycho/,,american-psycho,film:51097,28Vs
+2022-01-22,Nightcrawler,2014,4.5,0,0,0,https://letterboxd.com/ruielv/film/nightcrawler/,,nightcrawler,film:169907,780m
+2022-01-21,Her,2013,5,0,1,0,https://letterboxd.com/ruielv/film/her/,,her,film:114564,4O24
+2022-01-19,The King of Comedy,1982,4,0,0,0,https://letterboxd.com/ruielv/film/the-king-of-comedy/,,the-king-of-comedy,film:51794,2aJS
+2022-01-17,Taxi Driver,1976,5,0,1,0,https://letterboxd.com/ruielv/film/taxi-driver/,,taxi-driver,film:51947,2b8y
+2022-01-08,The Karate Kid,1984,3.5,0,0,0,https://letterboxd.com/ruielv/film/the-karate-kid/,,the-karate-kid,film:50718,27Wk
+2022-01-07,Drive,2011,3.5,0,0,0,https://letterboxd.com/ruielv/film/drive-2011/,,drive-2011,film:277,IG
+2022-01-05,Jodorowsky's Dune,2013,5,0,0,0,https://letterboxd.com/ruielv/film/jodorowskys-dune/,,jodorowskys-dune,film:137932,5MP6
+2022-01-02,(500) Days of Summer,2009,4.5,0,0,1,https://letterboxd.com/ruielv/film/500-days-of-summer/,https://letterboxd.com/ruielv/film/500-days-of-summer/,500-days-of-summer,film:39350,1EmM
+2021-12-30,Marighella,2019,4,0,0,0,https://letterboxd.com/ruielv/film/marighella-2021/,,marighella-2021,film:430476,i3RC
+2021-12-30,Monica and Friends: Bonds,2019,3.5,0,0,0,https://letterboxd.com/ruielv/film/monica-and-friends-bonds/,,monica-and-friends-bonds,film:391407,gqea
+2021-12-29,City of God,2002,4,0,0,0,https://letterboxd.com/ruielv/film/city-of-god/,,city-of-god,film:51523,2a2a
+2021-12-28,Elite Squad: The Enemy Within,2010,4,0,0,0,https://letterboxd.com/ruielv/film/elite-squad-the-enemy-within/,,elite-squad-the-enemy-within,film:17503,Jx4
+2021-12-27,Don't Look Up,2021,2.5,0,0,0,https://letterboxd.com/ruielv/film/dont-look-up-2021/,,dont-look-up-2021,film:572255,o0Hc
+2021-12-25,Tokyo Godfathers,2003,4,0,1,0,https://letterboxd.com/ruielv/film/tokyo-godfathers/,,tokyo-godfathers,film:43921,1Qg2
+2021-12-24,Encanto,2021,4.5,0,0,0,https://letterboxd.com/ruielv/film/encanto/,,encanto,film:496592,kPRu
+2021-12-20,Elite Squad,2007,4,0,0,0,https://letterboxd.com/ruielv/film/elite-squad/,,elite-squad,film:48042,20YI
+2021-12-20,"tick, tick... BOOM!",2021,4.5,0,0,0,https://letterboxd.com/ruielv/film/tick-tick-boom-2021/,,tick-tick-boom-2021,film:466291,jz2e
+2021-12-15,Spider-Man: No Way Home,2021,4,0,0,0,https://letterboxd.com/ruielv/film/spider-man-no-way-home/,,spider-man-no-way-home,film:560787,nwRw
+2021-11-16,Dune,2021,5,1,1,0,https://letterboxd.com/ruielv/film/dune-2021/1/,,dune-2021,film:371378,fA7G
+2021-10-25,Dune,2021,5,0,1,0,https://letterboxd.com/ruielv/film/dune-2021/,,dune-2021,film:371378,fA7G
+2021-10-20,The Green Knight,2021,4,0,1,0,https://letterboxd.com/ruielv/film/the-green-knight/,,the-green-knight,film:488399,kuy2
+2021-10-08,Mamma Mia!,2008,4.5,0,1,1,https://letterboxd.com/ruielv/film/mamma-mia/,https://letterboxd.com/ruielv/film/mamma-mia/,mamma-mia,film:45120,1Tnq
+2021-09-24,Dear Evan Hansen,2021,3,0,0,0,https://letterboxd.com/ruielv/film/dear-evan-hansen/,,dear-evan-hansen,film:496193,kOP8
+2021-09-18,The Lighthouse,2019,5,0,0,1,https://letterboxd.com/ruielv/film/the-lighthouse-2019/,https://letterboxd.com/ruielv/film/the-lighthouse-2019/,the-lighthouse-2019,film:433863,icFU
+2021-09-11,Promare,2019,4.5,0,0,1,https://letterboxd.com/ruielv/film/promare/,https://letterboxd.com/ruielv/film/promare/,promare,film:482297,keFQ
+2021-09-06,Promising Young Woman,2020,4,0,0,0,https://letterboxd.com/ruielv/film/promising-young-woman/,,promising-young-woman,film:510047,loRE
+2021-09-05,Shang-Chi and the Legend of the Ten Rings,2021,3.5,0,0,0,https://letterboxd.com/ruielv/film/shang-chi-and-the-legend-of-the-ten-rings/,,shang-chi-and-the-legend-of-the-ten-rings,film:494969,kLDI
+2021-08-29,Black Swan,2010,4.5,0,1,0,https://letterboxd.com/ruielv/film/black-swan/,,black-swan,film:20956,Sw0
+2021-08-13,Evangelion: 3.0+1.0 Thrice Upon a Time,2021,5,0,1,1,https://letterboxd.com/ruielv/film/evangelion-3010-thrice-upon-a-time/,https://letterboxd.com/ruielv/film/evangelion-3010-thrice-upon-a-time/,evangelion-3010-thrice-upon-a-time,film:208877,8LnQ
+2021-08-13,Evangelion: 3.0 You Can (Not) Redo,2012,4,1,0,0,https://letterboxd.com/ruielv/film/evangelion-30-you-can-not-redo/,,evangelion-30-you-can-not-redo,film:62091,2BwG
+2021-08-13,Evangelion: 2.0 You Can (Not) Advance,2009,4.5,1,0,0,https://letterboxd.com/ruielv/film/evangelion-20-you-can-not-advance/,,evangelion-20-you-can-not-advance,film:37661,1zYm
+2021-08-12,Evangelion: 1.0 You Are (Not) Alone,2007,4,0,0,0,https://letterboxd.com/ruielv/film/evangelion-10-you-are-not-alone/,,evangelion-10-you-are-not-alone,film:42571,1MKi
+2021-08-12,The Lord of the Rings: The Return of the King,2003,5,0,0,0,https://letterboxd.com/ruielv/film/the-lord-of-the-rings-the-return-of-the-king/,,the-lord-of-the-rings-the-return-of-the-king,film:51928,2b5u
+2021-08-11,The Lord of the Rings: The Two Towers,2002,5,0,0,0,https://letterboxd.com/ruielv/film/the-lord-of-the-rings-the-two-towers/,,the-lord-of-the-rings-the-two-towers,film:51929,2b5E
+2021-08-10,The Lord of the Rings: The Fellowship of the Ring,2001,5,0,1,0,https://letterboxd.com/ruielv/film/the-lord-of-the-rings-the-fellowship-of-the-ring/,,the-lord-of-the-rings-the-fellowship-of-the-ring,film:51930,2b5O
+2021-08-06,Star Wars: Episode III – Revenge of the Sith,2005,4,0,0,0,https://letterboxd.com/ruielv/film/star-wars-episode-iii-revenge-of-the-sith/,,star-wars-episode-iii-revenge-of-the-sith,film:50709,27US
+2021-08-06,The Suicide Squad,2021,4.5,0,0,0,https://letterboxd.com/ruielv/film/the-suicide-squad/,,the-suicide-squad,film:369835,fw6O
+2021-08-03,Star Wars: Episode II – Attack of the Clones,2002,3,0,0,0,https://letterboxd.com/ruielv/film/star-wars-episode-ii-attack-of-the-clones/,,star-wars-episode-ii-attack-of-the-clones,film:50710,27V2
+2021-07-31,Star Wars: Episode I – The Phantom Menace,1999,2.5,0,0,0,https://letterboxd.com/ruielv/film/star-wars-episode-i-the-phantom-menace/,,star-wars-episode-i-the-phantom-menace,film:50711,27Vc
+2021-07-28,Return of the Jedi,1983,3.5,0,0,0,https://letterboxd.com/ruielv/film/return-of-the-jedi/,,return-of-the-jedi,film:50712,27Vm
+2021-07-27,The Empire Strikes Back,1980,4.5,0,0,0,https://letterboxd.com/ruielv/film/the-empire-strikes-back/,,the-empire-strikes-back,film:50713,27Vw
+2021-07-24,Ghost in the Shell,1995,4,0,0,0,https://letterboxd.com/ruielv/film/ghost-in-the-shell/,,ghost-in-the-shell,film:47270,1YYc
+2021-07-19,Black Widow,2021,3.5,0,0,0,https://letterboxd.com/ruielv/film/black-widow-2021/,,black-widow-2021,film:427807,hWV8
+2021-07-15,Puella Magi Madoka Magica the Movie Part III: Rebellion,2013,4.5,0,0,0,https://letterboxd.com/ruielv/film/puella-magi-madoka-magica-the-movie-part-iii-rebellion/,,puella-magi-madoka-magica-the-movie-part-iii-rebellion,film:150890,6kx6
+2021-07-14,Loki,2021,4,0,0,0,https://letterboxd.com/ruielv/film/loki-2021/1/,,loki-2021,film:671815,sbHg
+2021-07-13,Howl's Moving Castle,2004,4,0,1,0,https://letterboxd.com/ruielv/film/howls-moving-castle/,,howls-moving-castle,film:49062,23De
+2021-07-11,The Devil All the Time,2020,3,0,0,1,https://letterboxd.com/ruielv/film/the-devil-all-the-time/,https://letterboxd.com/ruielv/film/the-devil-all-the-time/,the-devil-all-the-time,film:429945,i2tY
+2021-07-10,Baby Driver,2017,4,0,0,0,https://letterboxd.com/ruielv/film/baby-driver/,,baby-driver,film:268950,bhF2
+2021-07-10,Knives Out,2019,5,1,0,0,https://letterboxd.com/ruielv/film/knives-out-2019/,,knives-out-2019,film:475370,jWEA
+2021-07-04,Kiki's Delivery Service,1989,4.5,0,0,0,https://letterboxd.com/ruielv/film/kikis-delivery-service/,,kikis-delivery-service,film:41360,1JAY
+2021-07-02,Mean Girls,2004,3.5,0,0,0,https://letterboxd.com/ruielv/film/mean-girls/,,mean-girls,film:46049,1VNg
+2021-06-27,Blade Runner 2049,2017,5,0,1,0,https://letterboxd.com/ruielv/film/blade-runner-2049/,,blade-runner-2049,film:265439,b8wK
+2021-06-26,Blade Runner,1982,4.5,0,0,0,https://letterboxd.com/ruielv/film/blade-runner/,,blade-runner,film:51972,2bcA
+2021-06-19,In the Heights,2021,3.5,0,0,0,https://letterboxd.com/ruielv/film/in-the-heights/,,in-the-heights,film:399500,gLhu
+2021-06-18,Luca,2021,3.5,0,0,1,https://letterboxd.com/ruielv/film/luca-2021/,https://letterboxd.com/ruielv/film/luca-2021/,luca-2021,film:438722,ipjC
+2021-06-12,Bo Burnham: Inside,2021,5,0,0,0,https://letterboxd.com/ruielv/film/bo-burnham-inside/,,bo-burnham-inside,film:739775,v2uy
+2021-06-06,Cruella,2021,3.5,0,0,1,https://letterboxd.com/ruielv/film/cruella/,https://letterboxd.com/ruielv/film/cruella/,cruella,film:266676,bbKg
+2021-04-09,Zack Snyder's Justice League,2021,4,0,0,1,https://letterboxd.com/ruielv/film/zack-snyders-justice-league/,https://letterboxd.com/ruielv/film/zack-snyders-justice-league/,zack-snyders-justice-league,film:709530,tLOk
+2021-01-26,Shutter Island,2010,4,0,1,1,https://letterboxd.com/ruielv/film/shutter-island/,https://letterboxd.com/ruielv/film/shutter-island/,shutter-island,film:45409,1U82

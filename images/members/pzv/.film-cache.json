@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "films": {
+    "https://letterboxd.com/film/logan-2017/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/f3/ub/fq/f5/gGBu0hKw9BGddG8RkRAMX7B6NDB-0-600-0-900-crop.jpg?v=523ca1f161",
+      "runtime": 137,
+      "averageRating": 4.13,
+      "fetchedAt": "2026-11-28T03:38:17.022Z"
+    },
+    "https://letterboxd.com/film/angels-egg/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/1/9/9/0/41990-angel-s-egg-0-600-0-900-crop.jpg?v=98f9bf2def",
+      "runtime": 73,
+      "averageRating": 4.07,
+      "fetchedAt": "2026-11-28T03:38:17.131Z"
+    },
+    "https://letterboxd.com/film/incendies/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/8/6/2/7/18627-incendies-0-600-0-900-crop.jpg?v=428c0056f4",
+      "runtime": 131,
+      "averageRating": 4.46,
+      "fetchedAt": "2026-11-28T03:38:17.362Z"
+    },
+    "https://letterboxd.com/film/dog-day-afternoon/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/1/9/5/51195-dog-day-afternoon-0-600-0-900-crop.jpg?v=dcce1e7cbb",
+      "runtime": 124,
+      "averageRating": 4.31,
+      "fetchedAt": "2026-11-28T03:38:17.514Z"
+    },
+    "https://letterboxd.com/film/train-dreams/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/2/5/3/8/3/1125383-train-dreams-0-600-0-900-crop.jpg?v=55740bb5b4",
+      "runtime": 102,
+      "averageRating": 4.08,
+      "fetchedAt": "2026-11-28T03:38:17.614Z"
+    },
+    "https://letterboxd.com/film/man-with-a-movie-camera/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/5/4/1/1/35411-man-with-a-movie-camera-0-600-0-900-crop.jpg?v=540bede62d",
+      "runtime": 68,
+      "averageRating": 4.25,
+      "fetchedAt": "2026-11-28T03:38:17.699Z"
+    },
+    "https://letterboxd.com/film/the-silence-of-the-lambs/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/7/8/2/51782-the-silence-of-the-lambs-0-600-0-900-crop.jpg?v=18d88bdff4",
+      "runtime": 119,
+      "averageRating": 4.34,
+      "fetchedAt": "2026-11-28T03:38:17.787Z"
+    },
+    "https://letterboxd.com/film/before-sunset/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/9/7/0/51970-before-sunset-0-600-0-900-crop.jpg?v=718e2923ff",
+      "runtime": 80,
+      "averageRating": 4.31,
+      "fetchedAt": "2026-11-28T03:38:17.885Z"
+    },
+    "https://letterboxd.com/film/rear-window/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/5/5/2/51552-rear-window-0-600-0-900-crop.jpg?v=7139bf4d08",
+      "runtime": 113,
+      "averageRating": 4.36,
+      "fetchedAt": "2026-11-28T03:38:18.023Z"
+    },
+    "https://letterboxd.com/film/volver/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/8/3/7/51837-volver-0-600-0-900-crop.jpg?v=95ad67875e",
+      "runtime": 121,
+      "averageRating": 4.11,
+      "fetchedAt": "2026-11-28T03:38:18.113Z"
+    },
+    "https://letterboxd.com/film/moonage-daydream/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/6/1/2/9/4/861294-moonage-daydream-0-600-0-900-crop.jpg?v=94747f28c1",
+      "runtime": 135,
+      "averageRating": 4.06,
+      "fetchedAt": "2026-11-28T03:38:18.286Z"
+    },
+    "https://letterboxd.com/film/back-to-the-future/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/9/4/5/51945-back-to-the-future-0-600-0-900-crop.jpg?v=b818c8ce28",
+      "runtime": 116,
+      "averageRating": 4.22,
+      "fetchedAt": "2026-11-28T03:38:18.536Z"
+    },
+    "https://letterboxd.com/film/rebecca/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/8/3/3/51833-rebecca-0-600-0-900-crop.jpg?v=bde4ae41c9",
+      "runtime": 130,
+      "averageRating": 4.13,
+      "fetchedAt": "2026-11-28T03:38:18.639Z"
+    },
+    "https://letterboxd.com/film/la-jetee/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/4/6/2/51462-la-jetee-0-600-0-900-crop.jpg?v=7fdb737c90",
+      "runtime": 29,
+      "averageRating": 4.31,
+      "fetchedAt": "2026-11-28T03:38:18.792Z"
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "films": {
+    "https://letterboxd.com/film/the-grand-budapest-hotel/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/5/1/1/3/95113-the-grand-budapest-hotel-0-600-0-900-crop.jpg?v=6ac71cf4ba",
+      "runtime": 100,
+      "averageRating": 4.23,
+      "fetchedAt": "2026-11-28T03:38:54.301Z"
+    },
+    "https://letterboxd.com/film/portrait-of-a-lady-on-fire/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/0/8/3/0/460830-portrait-of-a-lady-on-fire-0-600-0-900-crop.jpg?v=79b0f67aa9",
+      "runtime": 121,
+      "averageRating": 4.43,
+      "fetchedAt": "2026-11-28T03:38:54.417Z"
+    },
+    "https://letterboxd.com/film/the-secret-agent-2025/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/0/4/3/4/8/1104348-the-secret-agent-2025-0-600-0-900-crop.jpg?v=3bcd2a3e02",
+      "runtime": 161,
+      "averageRating": 3.8,
+      "fetchedAt": "2026-11-28T03:38:54.521Z"
+    },
+    "https://letterboxd.com/film/cure/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/8/1/9/5/28195-cure-0-600-0-900-crop.jpg?v=74a48c4849",
+      "runtime": 111,
+      "averageRating": 4.28,
+      "fetchedAt": "2026-11-28T03:38:54.679Z"
+    },
+    "https://letterboxd.com/film/little-shop-of-horrors/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/kc/v0/s3/u0/8HCGR4TaFwhlvmsqPPqobKC73F3-0-600-0-900-crop.jpg?v=e816aae25f",
+      "runtime": 94,
+      "averageRating": 3.91,
+      "fetchedAt": "2026-11-28T03:38:54.771Z"
+    },
+    "https://letterboxd.com/film/volver/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/8/3/7/51837-volver-0-600-0-900-crop.jpg?v=95ad67875e",
+      "runtime": 121,
+      "averageRating": 4.11,
+      "fetchedAt": "2026-11-28T03:38:54.873Z"
+    },
+    "https://letterboxd.com/film/my-life-as-a-zucchini/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/2/7/9/0/9/327909-my-life-as-a-zucchini-0-600-0-900-crop.jpg?v=bd9c2b849c",
+      "runtime": 66,
+      "averageRating": 4.19,
+      "fetchedAt": "2026-11-28T03:38:55.039Z"
+    },
+    "https://letterboxd.com/film/scooby-doo/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/35/mj/25/xd/yn1dLaEcvUHIgxmAu6NY5ho6CnJ-0-600-0-900-crop.jpg?v=6f5430d5c9",
+      "runtime": 87,
+      "averageRating": 3.47,
+      "fetchedAt": "2026-11-28T03:38:55.297Z"
+    },
+    "https://letterboxd.com/film/wallace-gromit-vengeance-most-fowl/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/3/4/5/6/1/834561-wallace-gromit-vengeance-most-fowl-0-600-0-900-crop.jpg?v=b5b3c56e5e",
+      "runtime": 79,
+      "averageRating": 3.83,
+      "fetchedAt": "2026-11-28T03:38:55.617Z"
+    },
+    "https://letterboxd.com/film/im-still-here-2024/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/1/6/7/1/901671-im-still-here-2024-0-600-0-900-crop.jpg?v=62be7ea503",
+      "runtime": 138,
+      "averageRating": 4.34,
+      "fetchedAt": "2026-11-28T03:38:55.716Z"
+    },
+    "https://letterboxd.com/film/the-legend-of-pipi/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/1/2/2/9/901229-the-legend-of-pipi-0-600-0-900-crop.jpg?v=2d111af8d7",
+      "runtime": 8,
+      "averageRating": 4.01,
+      "fetchedAt": "2026-11-28T03:38:55.861Z"
+    },
+    "https://letterboxd.com/film/cursed-2014/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/0/5/2/7/9/305279-cursed-0-600-0-900-crop.jpg?v=609333842c",
+      "runtime": 5,
+      "averageRating": 3.34,
+      "fetchedAt": "2026-11-28T03:38:56.438Z"
+    },
+    "https://letterboxd.com/film/isle-of-dogs-2018/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/z2/5l/zn/to/uMcbu3qVseJGH24xUAyIVzmcQV4-0-600-0-900-crop.jpg?v=8bc488a9ff",
+      "runtime": 101,
+      "averageRating": 4.09,
+      "fetchedAt": "2026-11-28T03:38:56.962Z"
+    },
+    "https://letterboxd.com/film/12-angry-men/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/7/0/0/51700-12-angry-men-0-600-0-900-crop.jpg?v=b8aaf291a9",
+      "runtime": 97,
+      "averageRating": 4.63,
+      "fetchedAt": "2026-11-28T03:38:57.120Z"
+    },
+    "https://letterboxd.com/film/lisa-frankenstein/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/9/5/0/0/7/895007-lisa-frankenstein-0-600-0-900-crop.jpg?v=55fbeb4cde",
+      "runtime": 102,
+      "averageRating": 3.53,
+      "fetchedAt": "2026-11-28T03:38:57.336Z"
+    },
+    "https://letterboxd.com/film/oldboy/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/4/5/4/51454-oldboy-0-600-0-900-crop.jpg?v=294dbcadef",
+      "runtime": 120,
+      "averageRating": 4.36,
+      "fetchedAt": "2026-11-28T03:38:57.435Z"
+    },
+    "https://letterboxd.com/film/perfect-blue/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/1/7/5/46175-perfect-blue-0-600-0-900-crop.jpg?v=1ed5878cce",
+      "runtime": 82,
+      "averageRating": 4.37,
+      "fetchedAt": "2026-11-28T03:38:57.533Z"
+    },
+    "https://letterboxd.com/film/palm-springs-2020/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/5/4/6/7/515467-palm-springs-0-600-0-900-crop.jpg?v=d3df94888b",
+      "runtime": 90,
+      "averageRating": 3.76,
+      "fetchedAt": "2026-11-28T03:38:57.683Z"
+    },
+    "https://letterboxd.com/film/addams-family-values/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/ol/eg/eb/q2/zEwEXGDvJ8Ou2s6XbLMPvMTX53S-0-600-0-900-crop.jpg?v=fcc364f39d",
+      "runtime": 94,
+      "averageRating": 3.84,
+      "fetchedAt": "2026-11-28T03:38:57.868Z"
+    },
+    "https://letterboxd.com/film/paranorman/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/3/6/1/8/63618-paranorman-0-600-0-900-crop.jpg?v=4feb69b2ce",
+      "runtime": 93,
+      "averageRating": 3.77,
+      "fetchedAt": "2026-11-28T03:38:58.069Z"
+    },
+    "https://letterboxd.com/film/estomago-a-gastronomic-story/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/4/3/4/8/54348-estomago-a-gastronomic-story-0-600-0-900-crop.jpg?v=1e0622e2a4",
+      "runtime": 113,
+      "averageRating": 4.02,
+      "fetchedAt": "2026-11-28T03:38:58.227Z"
+    }
+  }
+}

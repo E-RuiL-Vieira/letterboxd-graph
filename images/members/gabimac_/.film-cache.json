@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "films": {
+    "https://letterboxd.com/film/the-seventh-seal/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/6/2/0/51620-the-seventh-seal-0-600-0-900-crop.jpg?v=fa1963f0b2",
+      "runtime": 96,
+      "averageRating": 4.31,
+      "fetchedAt": "2026-11-28T03:39:10.518Z"
+    },
+    "https://letterboxd.com/film/i-travel-because-i-have-to-i-come-back-because-i-love-you/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/7/3/8/6/4/73864-i-travel-because-i-have-to-i-come-back-because-i-love-you-0-600-0-900-crop.jpg?v=49f160b8b5",
+      "runtime": 75,
+      "averageRating": 3.82,
+      "fetchedAt": "2026-11-28T03:39:10.690Z"
+    },
+    "https://letterboxd.com/film/rashomon/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/5/7/0/51570-rashomon-0-600-0-900-crop.jpg?v=f8eb7c45da",
+      "runtime": 88,
+      "averageRating": 4.19,
+      "fetchedAt": "2026-11-28T03:39:11.226Z"
+    },
+    "https://letterboxd.com/film/lady-vengeance/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/2/5/7/49257-lady-vengeance-0-600-0-900-crop.jpg?v=08caa7fc94",
+      "runtime": 115,
+      "averageRating": 4.07,
+      "fetchedAt": "2026-11-28T03:39:11.421Z"
+    }
+  }
+}

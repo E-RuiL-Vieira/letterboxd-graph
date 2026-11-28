@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "films": {
+    "https://letterboxd.com/film/braindead-1992/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/87/bo/zt/5w/auD6GTyZXrvkv8ZQIGmpJsHFJxn-0-600-0-900-crop.jpg?v=940b915d8a",
+      "runtime": 103,
+      "averageRating": 3.94,
+      "fetchedAt": "2026-11-28T03:39:49.082Z"
+    },
+    "https://letterboxd.com/film/the-tale-of-the-princess-kaguya/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/2/9/5/6/112956-the-tale-of-the-princess-kaguya-0-600-0-900-crop.jpg?v=2f4295660e",
+      "runtime": 137,
+      "averageRating": 4.26,
+      "fetchedAt": "2026-11-28T03:39:49.627Z"
+    },
+    "https://letterboxd.com/film/bob-spit-we-do-not-like-people/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/7/4/7/3/5/7/747357-bob-spit-we-do-not-like-people-0-600-0-900-crop.jpg?v=109c008798",
+      "runtime": 90,
+      "averageRating": 3.7,
+      "fetchedAt": "2026-11-28T03:39:49.808Z"
+    },
+    "https://letterboxd.com/film/incendies/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/8/6/2/7/18627-incendies-0-600-0-900-crop.jpg?v=428c0056f4",
+      "runtime": 131,
+      "averageRating": 4.46,
+      "fetchedAt": "2026-11-28T03:39:50.334Z"
+    },
+    "https://letterboxd.com/film/central-station/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/4/5/8/51458-central-station-0-600-0-900-crop.jpg?v=953014999a",
+      "runtime": 111,
+      "averageRating": 4.36,
+      "fetchedAt": "2026-11-28T03:39:50.421Z"
+    },
+    "https://letterboxd.com/film/i-travel-because-i-have-to-i-come-back-because-i-love-you/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/7/3/8/6/4/73864-i-travel-because-i-have-to-i-come-back-because-i-love-you-0-600-0-900-crop.jpg?v=49f160b8b5",
+      "runtime": 75,
+      "averageRating": 3.82,
+      "fetchedAt": "2026-11-28T03:39:50.509Z"
+    },
+    "https://letterboxd.com/film/scott-pilgrim-vs-the-world/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/vs/75/02/fx/2B5zjs5E3xerqAyowpw3QcOCyLq-0-600-0-900-crop.jpg?v=3aef2095df",
+      "runtime": 113,
+      "averageRating": 3.89,
+      "fetchedAt": "2026-11-28T03:39:50.691Z"
+    },
+    "https://letterboxd.com/film/conclave/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/7/7/2/5/3/877253-conclave-0-600-0-900-crop.jpg?v=f9cbf50dec",
+      "runtime": 120,
+      "averageRating": 3.92,
+      "fetchedAt": "2026-11-28T03:39:50.795Z"
+    },
+    "https://letterboxd.com/film/twin-peaks-fire-walk-with-me/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/xb/qg/78/zd/tOQekTHJmVCgfUYXTb6dLAu6l8W-0-600-0-900-crop.jpg?v=647348df81",
+      "runtime": 135,
+      "averageRating": 4.36,
+      "fetchedAt": "2026-11-28T03:39:50.963Z"
+    },
+    "https://letterboxd.com/film/city-of-god/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/5/2/3/51523-city-of-god-0-600-0-900-crop.jpg?v=7517ea94ce",
+      "runtime": 129,
+      "averageRating": 4.58,
+      "fetchedAt": "2026-11-28T03:39:51.150Z"
+    },
+    "https://letterboxd.com/film/doppelganger-2012/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/7/5/4/9/2/175492-doppelganger-0-600-0-900-crop.jpg?v=0ed33ada09",
+      "runtime": 27,
+      "averageRating": 3.54,
+      "fetchedAt": "2026-11-28T03:39:51.304Z"
+    },
+    "https://letterboxd.com/film/carandiru/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/7/2/3/47723-carandiru-0-600-0-900-crop.jpg?v=602b088f6f",
+      "runtime": 145,
+      "averageRating": 4.18,
+      "fetchedAt": "2026-11-28T03:39:51.884Z"
+    },
+    "https://letterboxd.com/film/blade-runner/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/85/io/38/dz/vfzE3pjE5G7G7kcZWrA3fnbZo7V-0-600-0-900-crop.jpg?v=0d5de70f0d",
+      "runtime": 118,
+      "averageRating": 4.09,
+      "fetchedAt": "2026-11-28T03:39:52.114Z"
+    },
+    "https://letterboxd.com/film/leave-the-world-behind-2023/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/4/8/8/6/9/648869-leave-the-world-behind-0-600-0-900-crop.jpg?v=927d0da068",
+      "runtime": 140,
+      "averageRating": 2.84,
+      "fetchedAt": "2026-11-28T03:39:52.212Z"
+    },
+    "https://letterboxd.com/film/trick-r-treat/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/dr/w1/yw/kh/oiW2UimyycX7Y0AaGBvvWOerTBr-0-600-0-900-crop.jpg?v=1494f7e2fd",
+      "runtime": 82,
+      "averageRating": 3.39,
+      "fetchedAt": "2026-11-28T03:39:52.300Z"
+    },
+    "https://letterboxd.com/film/anna-and-the-apocalypse/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/9/3/7/0/4/393704-anna-and-the-apocalypse-0-600-0-900-crop.jpg?v=558b7f5607",
+      "runtime": 98,
+      "averageRating": 3.08,
+      "fetchedAt": "2026-11-28T03:39:52.513Z"
+    },
+    "https://letterboxd.com/film/the-brave-little-toaster/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/9/3/4/4/39344-the-brave-little-toaster-0-600-0-900-crop.jpg?v=bf4b352755",
+      "runtime": 90,
+      "averageRating": 3.47,
+      "fetchedAt": "2026-11-28T03:39:52.726Z"
+    },
+    "https://letterboxd.com/film/five-nights-at-freddys/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/3/6/9/4/8/436948-five-nights-at-freddy-s-0-600-0-900-crop.jpg?v=6ff52485a8",
+      "runtime": 110,
+      "averageRating": 2.6,
+      "fetchedAt": "2026-11-28T03:39:53.072Z"
+    },
+    "https://letterboxd.com/film/the-awakening-of-the-beast/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/7/6/5/3/3/76533-awakening-of-the-beast-0-600-0-900-crop.jpg?v=1d8fd8c1b6",
+      "runtime": 93,
+      "averageRating": 3.48,
+      "fetchedAt": "2026-11-28T03:39:53.227Z"
+    },
+    "https://letterboxd.com/film/spider-man-across-the-spider-verse/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/7/6/3/1/497631-spider-man-across-the-spider-verse-0-600-0-900-crop.jpg?v=f2acbf1b8a",
+      "runtime": 140,
+      "averageRating": 4.4,
+      "fetchedAt": "2026-11-28T03:39:53.813Z"
+    },
+    "https://letterboxd.com/film/persepolis/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/28/um/1t/jq/dYvyF1RlNokAd1N7Nek0vDpYsV6-0-600-0-900-crop.jpg?v=fc5d71c744",
+      "runtime": 95,
+      "averageRating": 4.23,
+      "fetchedAt": "2026-11-28T03:39:53.900Z"
+    },
+    "https://letterboxd.com/film/zardoz/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/0/7/4/49074-zardoz-0-600-0-900-crop.jpg?v=6e1461a370",
+      "runtime": 106,
+      "averageRating": 3.27,
+      "fetchedAt": "2026-11-28T03:39:54.053Z"
+    },
+    "https://letterboxd.com/film/neon-genesis-evangelion-the-end-of-evangelion/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/0/3/1/1/40311-neon-genesis-evangelion-the-end-of-evangelion-0-600-0-900-crop.jpg?v=3f8b0ad85b",
+      "runtime": 87,
+      "averageRating": 4.48,
+      "fetchedAt": "2026-11-28T03:39:54.151Z"
+    },
+    "https://letterboxd.com/film/phantom-of-the-paradise/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/4/6/1/5/34615-phantom-of-the-paradise-0-600-0-900-crop.jpg?v=3c231dd1ff",
+      "runtime": 92,
+      "averageRating": 4.16,
+      "fetchedAt": "2026-11-28T03:39:54.309Z"
+    },
+    "https://letterboxd.com/film/life-of-brian/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/ui/oc/sh/aa/wEgm6iVOD4afMlEo1VGi3Yz0cmd-0-600-0-900-crop.jpg?v=84c2b92572",
+      "runtime": 94,
+      "averageRating": 4,
+      "fetchedAt": "2026-11-28T03:39:54.453Z"
+    }
+  }
+}

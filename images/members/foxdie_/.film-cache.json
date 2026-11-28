@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "films": {
+    "https://letterboxd.com/film/cure/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/8/1/9/5/28195-cure-0-600-0-900-crop.jpg?v=74a48c4849",
+      "runtime": 111,
+      "averageRating": 4.28,
+      "fetchedAt": "2026-11-28T03:38:26.916Z"
+    },
+    "https://letterboxd.com/film/3-women/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/3/3/8/3/23383-3-women-0-600-0-900-crop.jpg?v=dfecc1befb",
+      "runtime": 124,
+      "averageRating": 4.14,
+      "fetchedAt": "2026-11-28T03:38:27.098Z"
+    },
+    "https://letterboxd.com/film/analife/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/5/0/5/7/7/250577-analife-0-600-0-900-crop.jpg?v=c296a5a211",
+      "runtime": 83,
+      "averageRating": 3.97,
+      "fetchedAt": "2026-11-28T03:38:27.251Z"
+    },
+    "https://letterboxd.com/film/twenty-years-later/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/7/2/9/6/4/72964-twenty-years-later-0-600-0-900-crop.jpg?v=38fd99c423",
+      "runtime": 119,
+      "averageRating": 4.36,
+      "fetchedAt": "2026-11-28T03:38:27.407Z"
+    },
+    "https://letterboxd.com/film/wax-or-the-discovery-of-television-among-the-bees/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/6/7/6/11676-wax-or-the-discovery-of-television-among-the-bees-0-600-0-900-crop.jpg?v=4b90269e1f",
+      "runtime": 85,
+      "averageRating": 3.92,
+      "fetchedAt": "2026-11-28T03:38:27.627Z"
+    },
+    "https://letterboxd.com/film/the-taste-of-tea/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/2/4/5/9/42459-the-taste-of-tea-0-600-0-900-crop.jpg?v=e6ebb5f211",
+      "runtime": 143,
+      "averageRating": 4.21,
+      "fetchedAt": "2026-11-28T03:38:27.791Z"
+    },
+    "https://letterboxd.com/film/taxi-driver/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/9/4/7/51947-taxi-driver-0-600-0-900-crop.jpg?v=3ae07cca2d",
+      "runtime": 114,
+      "averageRating": 4.1,
+      "fetchedAt": "2026-11-28T03:38:27.962Z"
+    },
+    "https://letterboxd.com/film/tux-and-fanny/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/2/4/4/0/5/524405-tux-and-fanny-0-600-0-900-crop.jpg?v=22d245768c",
+      "runtime": 82,
+      "averageRating": 4,
+      "fetchedAt": "2026-11-28T03:38:28.125Z"
+    },
+    "https://letterboxd.com/film/we-all-loved-each-other-so-much/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/kz/vl/29/8o/we%20all%20loved-0-600-0-900-crop.jpg?v=0a2bc038be",
+      "runtime": 125,
+      "averageRating": 4.27,
+      "fetchedAt": "2026-11-28T03:38:28.356Z"
+    },
+    "https://letterboxd.com/film/night-is-short-walk-on-girl/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/6/3/4/6/0/363460-night-is-short-walk-on-girl-0-600-0-900-crop.jpg?v=ea41691f71",
+      "runtime": 93,
+      "averageRating": 4.21,
+      "fetchedAt": "2026-11-28T03:38:28.443Z"
+    },
+    "https://letterboxd.com/film/twin-peaks-fire-walk-with-me/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/xb/qg/78/zd/tOQekTHJmVCgfUYXTb6dLAu6l8W-0-600-0-900-crop.jpg?v=647348df81",
+      "runtime": 135,
+      "averageRating": 4.36,
+      "fetchedAt": "2026-11-28T03:38:28.537Z"
+    },
+    "https://letterboxd.com/film/fanny-and-alexander-1984/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/2/3/4/2/4/523424-fanny-and-alexander-0-600-0-900-crop.jpg?v=e6f06ee0c9",
+      "runtime": 312,
+      "averageRating": 4.52,
+      "fetchedAt": "2026-11-28T03:38:28.688Z"
+    },
+    "https://letterboxd.com/film/perfect-days-2023/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/7/9/2/2/9/879229-perfect-days-0-600-0-900-crop.jpg?v=4ea80661fd",
+      "runtime": 124,
+      "averageRating": 4.32,
+      "fetchedAt": "2026-11-28T03:38:28.858Z"
+    },
+    "https://letterboxd.com/film/wallace-gromit-the-curse-of-the-were-rabbit/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/5/8/4/51584-wallace-gromit-the-curse-of-the-were-rabbit-0-600-0-900-crop.jpg?v=6ac9f0b386",
+      "runtime": 85,
+      "averageRating": 3.89,
+      "fetchedAt": "2026-11-28T03:38:29.019Z"
+    },
+    "https://letterboxd.com/film/12-angry-men/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/7/0/0/51700-12-angry-men-0-600-0-900-crop.jpg?v=b8aaf291a9",
+      "runtime": 97,
+      "averageRating": 4.63,
+      "fetchedAt": "2026-11-28T03:38:29.196Z"
+    },
+    "https://letterboxd.com/film/oldboy/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/4/5/4/51454-oldboy-0-600-0-900-crop.jpg?v=294dbcadef",
+      "runtime": 120,
+      "averageRating": 4.36,
+      "fetchedAt": "2026-11-28T03:38:29.287Z"
+    },
+    "https://letterboxd.com/film/possibly-in-michigan/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/6/1/2/3/1/261231-possibly-in-michigan-0-600-0-900-crop.jpg?v=38d58b9b53",
+      "runtime": 12,
+      "averageRating": 3.96,
+      "fetchedAt": "2026-11-28T03:38:29.417Z"
+    },
+    "https://letterboxd.com/film/women-on-the-verge-of-a-nervous-breakdown/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/4/6/8/49468-women-on-the-verge-of-a-nervous-breakdown-0-600-0-900-crop.jpg?v=62abc94559",
+      "runtime": 88,
+      "averageRating": 4.12,
+      "fetchedAt": "2026-11-28T03:38:29.672Z"
+    },
+    "https://letterboxd.com/film/food/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/2/7/8/6278-food-0-600-0-900-crop.jpg?v=c8d2fcdb92",
+      "runtime": 16,
+      "averageRating": 4.08,
+      "fetchedAt": "2026-11-28T03:38:29.805Z"
+    },
+    "https://letterboxd.com/film/the-fifth-seal/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/4/1/2/0/64120-the-fifth-seal-0-600-0-900-crop.jpg?v=b07e56a57a",
+      "runtime": 112,
+      "averageRating": 4.33,
+      "fetchedAt": "2026-11-28T03:38:29.973Z"
+    },
+    "https://letterboxd.com/film/z/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/1/3/3/50133-z-0-600-0-900-crop.jpg?v=a8ce74ae82",
+      "runtime": 122,
+      "averageRating": 4.38,
+      "fetchedAt": "2026-11-28T03:38:30.163Z"
+    },
+    "https://letterboxd.com/film/perfect-blue/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/1/7/5/46175-perfect-blue-0-600-0-900-crop.jpg?v=1ed5878cce",
+      "runtime": 82,
+      "averageRating": 4.37,
+      "fetchedAt": "2026-11-28T03:38:30.303Z"
+    },
+    "https://letterboxd.com/film/the-last-theft/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/4/5/7/3/84573-the-last-theft-0-600-0-900-crop.jpg?v=d1ab3bca5d",
+      "runtime": 20,
+      "averageRating": 3.69,
+      "fetchedAt": "2026-11-28T03:38:30.470Z"
+    },
+    "https://letterboxd.com/film/the-wailing/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/2/0/5/5/6/220556-the-wailing-0-600-0-900-crop.jpg?v=4c008fcbc3",
+      "runtime": 156,
+      "averageRating": 3.98,
+      "fetchedAt": "2026-11-28T03:38:30.905Z"
+    },
+    "https://letterboxd.com/film/scenes-from-a-marriage/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/3/3/0/2/103302-scenes-from-a-marriage-0-600-0-900-crop.jpg?v=896f33ee8b",
+      "runtime": 169,
+      "averageRating": 4.36,
+      "fetchedAt": "2026-11-28T03:38:31.076Z"
+    },
+    "https://letterboxd.com/film/ewa-wants-to-sleep/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/7/5/6/0/9/75609-ewa-wants-to-sleep-0-600-0-900-crop.jpg?v=89b25ea8b4",
+      "runtime": 95,
+      "averageRating": 3.6,
+      "fetchedAt": "2026-11-28T03:38:31.259Z"
+    },
+    "https://letterboxd.com/film/cosy-dens/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/2/4/1/3/42413-cosy-dens-0-600-0-900-crop.jpg?v=f610268060",
+      "runtime": 121,
+      "averageRating": 4.16,
+      "fetchedAt": "2026-11-28T03:38:31.872Z"
+    },
+    "https://letterboxd.com/film/come-and-see/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/6/1/9/2/36192-come-and-see-0-600-0-900-crop.jpg?v=741b0269bb",
+      "runtime": 142,
+      "averageRating": 4.61,
+      "fetchedAt": "2026-11-28T03:38:32.400Z"
+    }
+  }
+}

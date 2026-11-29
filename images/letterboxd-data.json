@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-11-28T03:35:11.740Z",
+  "generatedAt": "2026-11-29T04:30:43.601Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 95,
-    "daysActive": 82,
+    "films": 97,
+    "daysActive": 83,
     "streak": 3,
     "streakFilms": 4,
     "rewatches": 10,
@@ -9134,10 +9134,37 @@
       "date": "2026-11-28",
       "week": 99,
       "weekday": 6,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 2,
+      "ratingAvg": 3.5,
+      "films": [
+        {
+          "title": "The Inventor: Out for Blood in Silicon Valley",
+          "year": "2019",
+          "rating": null,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/ruielv/film/the-inventor-out-for-blood-in-silicon-valley/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:494785",
+          "lid": "kLa2",
+          "slug": "the-inventor-out-for-blood-in-silicon-valley"
+        },
+        {
+          "title": "Primetime",
+          "year": "2026",
+          "rating": 3.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/ruielv/film/primetime-2026/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/ruielv/film/primetime-2026/",
+          "filmUid": "film:1262019",
+          "lid": "QX5s",
+          "slug": "primetime-2026"
+        }
+      ],
+      "level": 3,
       "inRange": true,
       "url": "https://letterboxd.com/ruielv/diary/films/for/2026/11/28/"
     },
@@ -11396,42 +11423,90 @@
         }
       ],
       "url": "https://letterboxd.com/ruielv/diary/films/for/2026/11/27/"
+    },
+    {
+      "date": "2026-11-28",
+      "count": 2,
+      "ratingAvg": 3.5,
+      "films": [
+        {
+          "title": "The Inventor: Out for Blood in Silicon Valley",
+          "year": "2019",
+          "rating": null,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/ruielv/film/the-inventor-out-for-blood-in-silicon-valley/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:494785",
+          "lid": "kLa2",
+          "slug": "the-inventor-out-for-blood-in-silicon-valley"
+        },
+        {
+          "title": "Primetime",
+          "year": "2026",
+          "rating": 3.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/ruielv/film/primetime-2026/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/ruielv/film/primetime-2026/",
+          "filmUid": "film:1262019",
+          "lid": "QX5s",
+          "slug": "primetime-2026"
+        }
+      ],
+      "url": "https://letterboxd.com/ruielv/diary/films/for/2026/11/28/"
     }
   ],
   "onThisDay": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "films": [
       {
-        "date": "2022-11-28",
-        "title": "The Guardians of the Galaxy Holiday Special",
-        "year": "2022",
-        "rating": 4,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/ruielv/film/the-guardians-of-the-galaxy-holiday-special/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:693890",
-        "lid": "t77K",
-        "slug": "the-guardians-of-the-galaxy-holiday-special"
-      },
-      {
-        "date": "2022-11-28",
-        "title": "Us",
+        "date": "2025-11-29",
+        "title": "The SpongeBob Musical: Live on Stage!",
         "year": "2019",
-        "rating": 5,
+        "rating": 3.5,
         "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/ruielv/film/us-2019/",
+        "liked": true,
+        "url": "https://letterboxd.com/ruielv/film/the-spongebob-musical-live-on-stage/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:390520",
-        "lid": "gnV6",
-        "slug": "us-2019"
+        "filmUid": "film:577475",
+        "lid": "oeh8",
+        "slug": "the-spongebob-musical-live-on-stage"
       }
     ]
   },
   "recent": [
+    {
+      "date": "2026-11-28",
+      "title": "The Inventor: Out for Blood in Silicon Valley",
+      "year": "2019",
+      "rating": null,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/ruielv/film/the-inventor-out-for-blood-in-silicon-valley/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:494785",
+      "lid": "kLa2",
+      "slug": "the-inventor-out-for-blood-in-silicon-valley"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Primetime",
+      "year": "2026",
+      "rating": 3.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/ruielv/film/primetime-2026/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/ruielv/film/primetime-2026/",
+      "filmUid": "film:1262019",
+      "lid": "QX5s",
+      "slug": "primetime-2026"
+    },
     {
       "date": "2026-11-27",
       "title": "Rebecca",
@@ -11627,37 +11702,37 @@
       "filmUid": "film:41990",
       "lid": "1LeA",
       "slug": "angels-egg"
-    },
-    {
-      "date": "2026-09-19",
-      "title": "Speed Racer",
-      "year": "2008",
-      "rating": 5,
-      "rewatch": true,
-      "liked": true,
-      "url": "https://letterboxd.com/ruielv/film/speed-racer/2/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/ruielv/film/speed-racer/2/",
-      "filmUid": "film:48018",
-      "lid": "20UQ",
-      "slug": "speed-racer"
-    },
-    {
-      "date": "2026-09-18",
-      "title": "Friday the 13th",
-      "year": "1980",
-      "rating": 2,
-      "rewatch": true,
-      "liked": false,
-      "url": "https://letterboxd.com/ruielv/film/friday-the-13th/1/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/ruielv/film/friday-the-13th/1/",
-      "filmUid": "film:49299",
-      "lid": "24fs",
-      "slug": "friday-the-13th"
     }
   ],
   "diary": [
+    {
+      "date": "2026-11-28",
+      "title": "The Inventor: Out for Blood in Silicon Valley",
+      "year": "2019",
+      "rating": null,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/ruielv/film/the-inventor-out-for-blood-in-silicon-valley/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:494785",
+      "lid": "kLa2",
+      "slug": "the-inventor-out-for-blood-in-silicon-valley"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Primetime",
+      "year": "2026",
+      "rating": 3.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/ruielv/film/primetime-2026/",
+      "reviewed": true,
+      "reviewUrl": "https://letterboxd.com/ruielv/film/primetime-2026/",
+      "filmUid": "film:1262019",
+      "lid": "QX5s",
+      "slug": "primetime-2026"
+    },
     {
       "date": "2026-11-27",
       "title": "Rebecca",
@@ -19709,33 +19784,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 39,
-      "distinctFilms": 38,
+      "entries": 41,
+      "distinctFilms": 40,
       "firstEntry": "2026-03-06",
-      "lastEntry": "2026-11-27",
-      "spanDays": 267,
-      "daysActive": 33,
-      "multiFilmDays": 6,
+      "lastEntry": "2026-11-28",
+      "spanDays": 268,
+      "daysActive": 34,
+      "multiFilmDays": 7,
       "rewatches": 6,
       "liked": 19,
-      "rated": 32,
+      "rated": 33,
       "releaseBreakdown": {
-        "sameYear": 7,
-        "older": 32,
+        "sameYear": 8,
+        "older": 33,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 33,
+        "firstWatches": 35,
         "rewatches": 6
       },
       "reviewBreakdown": {
-        "reviewed": 11,
-        "notReviewed": 28
+        "reviewed": 12,
+        "notReviewed": 29
       },
       "averageRating": 3.9,
       "perDay": 0.15,
-      "perWeek": 1,
-      "perMonth": 4.4,
+      "perWeek": 1.1,
+      "perMonth": 4.7,
       "streak": {
         "length": 3,
         "startDate": "2026-03-13",
@@ -19754,8 +19829,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 39,
-          "days": 33
+          "films": 41,
+          "days": 34
         }
       ],
       "perWeekday": [
@@ -19765,7 +19840,7 @@
         2,
         0,
         23,
-        7
+        9
       ],
       "perMonthOfYear": [
         0,
@@ -19778,7 +19853,7 @@
         4,
         5,
         4,
-        8,
+        10,
         0
       ],
       "monthSeries": [
@@ -19816,7 +19891,7 @@
         },
         {
           "month": "2026-11",
-          "count": 8
+          "count": 10
         }
       ],
       "weekSeries": [
@@ -20106,7 +20181,7 @@
           "week": 48,
           "start": "2026-11-23",
           "end": "2026-11-29",
-          "count": 1
+          "count": 3
         },
         {
           "week": 49,
@@ -20154,7 +20229,7 @@
         },
         {
           "rating": 3.5,
-          "count": 6
+          "count": 7
         },
         {
           "rating": 4,
@@ -20215,13 +20290,13 @@
         {
           "decade": 2010,
           "label": "2010s",
-          "count": 5,
+          "count": 6,
           "averageRating": 4.5
         },
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 15,
+          "count": 16,
           "averageRating": 3.5
         }
       ],
@@ -20268,47 +20343,47 @@
           "slug": "speed-racer"
         },
         {
-          "n": 39,
+          "n": 41,
           "kind": "latest",
-          "date": "2026-11-27",
-          "title": "Rebecca",
-          "year": "1940",
-          "rating": 4.5,
-          "url": "https://letterboxd.com/ruielv/film/rebecca/",
-          "reviewed": false,
-          "reviewUrl": null,
-          "filmUid": "film:51833",
-          "lid": "2aQa",
-          "slug": "rebecca"
+          "date": "2026-11-28",
+          "title": "Primetime",
+          "year": "2026",
+          "rating": 3.5,
+          "url": "https://letterboxd.com/ruielv/film/primetime-2026/",
+          "reviewed": true,
+          "reviewUrl": "https://letterboxd.com/ruielv/film/primetime-2026/",
+          "filmUid": "film:1262019",
+          "lid": "QX5s",
+          "slug": "primetime-2026"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 371,
-    "entries": 363,
-    "distinctFilms": 328,
+    "films": 373,
+    "entries": 365,
+    "distinctFilms": 330,
     "firstEntry": "2021-01-26",
-    "lastEntry": "2026-11-27",
-    "spanDays": 2132,
-    "daysActive": 310,
-    "multiFilmDays": 44,
+    "lastEntry": "2026-11-28",
+    "spanDays": 2133,
+    "daysActive": 311,
+    "multiFilmDays": 45,
     "rewatches": 57,
     "liked": 145,
-    "rated": 341,
+    "rated": 342,
     "releaseBreakdown": {
-      "sameYear": 100,
-      "older": 263,
+      "sameYear": 101,
+      "older": 264,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 306,
+      "firstWatches": 308,
       "rewatches": 57
     },
     "reviewBreakdown": {
-      "reviewed": 71,
-      "notReviewed": 292
+      "reviewed": 72,
+      "notReviewed": 293
     },
     "averageRating": 4.1,
     "perDay": 0.17,
@@ -20357,8 +20432,8 @@
       },
       {
         "year": 2026,
-        "films": 39,
-        "days": 33
+        "films": 41,
+        "days": 34
       }
     ],
     "perWeekday": [
@@ -20368,7 +20443,7 @@
       40,
       30,
       100,
-      55
+      57
     ],
     "perMonthOfYear": [
       32,
@@ -20381,7 +20456,7 @@
       32,
       29,
       24,
-      25,
+      27,
       57
     ],
     "monthSeries": [
@@ -20667,7 +20742,7 @@
       },
       {
         "month": "2026-11",
-        "count": 8
+        "count": 10
       }
     ],
     "weekSeries": [],
@@ -20690,7 +20765,7 @@
       },
       {
         "rating": 3.5,
-        "count": 46
+        "count": 47
       },
       {
         "rating": 4,
@@ -20751,13 +20826,13 @@
       {
         "decade": 2010,
         "label": "2010s",
-        "count": 71,
+        "count": 72,
         "averageRating": 4.5
       },
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 149,
+        "count": 150,
         "averageRating": 4
       }
     ],
@@ -21072,18 +21147,18 @@
         "slug": "nosferato-in-brazil"
       },
       {
-        "n": 363,
+        "n": 365,
         "kind": "latest",
-        "date": "2026-11-27",
-        "title": "Rebecca",
-        "year": "1940",
-        "rating": 4.5,
-        "url": "https://letterboxd.com/ruielv/film/rebecca/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:51833",
-        "lid": "2aQa",
-        "slug": "rebecca"
+        "date": "2026-11-28",
+        "title": "Primetime",
+        "year": "2026",
+        "rating": 3.5,
+        "url": "https://letterboxd.com/ruielv/film/primetime-2026/",
+        "reviewed": true,
+        "reviewUrl": "https://letterboxd.com/ruielv/film/primetime-2026/",
+        "filmUid": "film:1262019",
+        "lid": "QX5s",
+        "slug": "primetime-2026"
       }
     ]
   }

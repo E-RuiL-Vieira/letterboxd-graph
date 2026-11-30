@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-11-29T04:30:43.601Z",
+  "generatedAt": "2026-11-30T05:00:47.067Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -11460,23 +11460,8 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-11-29",
-    "films": [
-      {
-        "date": "2025-11-29",
-        "title": "The SpongeBob Musical: Live on Stage!",
-        "year": "2019",
-        "rating": 3.5,
-        "rewatch": false,
-        "liked": true,
-        "url": "https://letterboxd.com/ruielv/film/the-spongebob-musical-live-on-stage/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:577475",
-        "lid": "oeh8",
-        "slug": "the-spongebob-musical-live-on-stage"
-      }
-    ]
+    "date": "2026-11-30",
+    "films": []
   },
   "recent": [
     {

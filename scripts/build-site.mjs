@@ -774,8 +774,10 @@ async function main() {
   copyTree(path.join(ROOT, 'site'), outDir);
   copyTree(imagesDir, path.join(outDir, 'images'));
   const clubOut = path.join(outDir, 'clube-data');
+  const clubEngine = path.join(ROOT, 'src', 'clube', 'statistics.js');
+  if (fs.existsSync(clubEngine)) fs.copyFileSync(clubEngine, path.join(outDir, 'clube-statistics.js'));
   fs.mkdirSync(clubOut, { recursive: true });
-  for (const name of ['statistics.json', 'participation.json']) {
+  for (const name of ['statistics.json', 'participation.json', 'filter-input.json']) {
     const source = path.join(ROOT, 'data', 'clube', name);
     if (fs.existsSync(source)) fs.writeFileSync(path.join(clubOut, name), JSON.stringify(JSON.parse(fs.readFileSync(source, 'utf8'))));
   }

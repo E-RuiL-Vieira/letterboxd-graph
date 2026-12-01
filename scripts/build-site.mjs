@@ -773,6 +773,12 @@ async function main() {
 
   copyTree(path.join(ROOT, 'site'), outDir);
   copyTree(imagesDir, path.join(outDir, 'images'));
+  const clubOut = path.join(outDir, 'clube-data');
+  fs.mkdirSync(clubOut, { recursive: true });
+  for (const name of ['statistics.json', 'participation.json']) {
+    const source = path.join(ROOT, 'data', 'clube', name);
+    if (fs.existsSync(source)) fs.writeFileSync(path.join(clubOut, name), JSON.stringify(JSON.parse(fs.readFileSync(source, 'utf8'))));
+  }
   // The film cache is an implementation detail of the generator — not an asset
   // and not something the site needs to serve. Drop it from the deployed tree.
   for (const cacheFile of ['.film-cache.json']) {

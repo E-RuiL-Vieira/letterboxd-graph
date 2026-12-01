@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "seasons": [
+    {
+      "year": 2025,
+      "sourceUrl": "https://letterboxd.com/gabimac_/list/filmes-clube-do-filme-2025/detail/",
+      "status": "seeded",
+      "checkedAt": null
+    },
+    {
+      "year": 2026,
+      "sourceUrl": "https://letterboxd.com/foxdie_/list/clube-do-filme-wrapped-2026/detail/",
+      "status": "seeded",
+      "checkedAt": null
+    }
+  ]
+}

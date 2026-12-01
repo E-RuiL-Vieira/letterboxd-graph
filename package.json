@@ -13,7 +13,10 @@
     "serve:site": "npm run build:site && python3 -m http.server 8080 --bind 0.0.0.0 --directory _site",
     "test": "npm run test:js && npm run test:py",
     "test:js": "node --test tests/*.test.js",
-    "test:py": "python3 -B -m unittest discover -s tests -v"
+    "test:py": "python3 -B -m unittest discover -s tests -v",
+    "clube:collect-lists": "node scripts/collect-clube-lists.mjs",
+    "clube:analyze": "node scripts/analyze-clube.mjs",
+    "test:clube": "node --test tests/clube-*.test.js"
   },
   "keywords": [
     "letterboxd",

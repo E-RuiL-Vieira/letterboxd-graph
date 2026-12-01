@@ -1,0 +1,4672 @@
+{
+  "schemaVersion": 1,
+  "method": "unique filmUid in diary viewing year; not physical attendance",
+  "rosterPolicy": "current configured roster applied to all seasons",
+  "members": [
+    "pzv",
+    "foxdie_",
+    "ruielv",
+    "unterk",
+    "gabimac_",
+    "Arjuna196",
+    "PrinceOfUnivers",
+    "zade"
+  ],
+  "seasons": [
+    {
+      "year": 2025,
+      "sourceUrl": "https://letterboxd.com/gabimac_/list/filmes-clube-do-filme-2025/detail/",
+      "listStatus": "seeded",
+      "listCollectedAt": null,
+      "asOf": "2026-11-28T03:38:16.830Z",
+      "totalFilms": 51,
+      "totalMembers": 8,
+      "possible": 408,
+      "total": 230,
+      "percentage": 56.372549019607845,
+      "winners": [
+        "gabimac_"
+      ],
+      "perfectMembers": [],
+      "unanimous": [],
+      "unwatched": [
+        "film:27698"
+      ],
+      "ranking": [
+        {
+          "username": "gabimac_",
+          "count": 36,
+          "percentage": 70.58823529411765,
+          "perfect": false,
+          "matched": [
+            "film:51184",
+            "film:444600",
+            "film:51867",
+            "film:24163",
+            "film:363460",
+            "film:50653",
+            "film:51483",
+            "film:51914",
+            "film:47798",
+            "film:51171",
+            "film:46344",
+            "film:327909",
+            "film:145451",
+            "film:51837",
+            "film:44594",
+            "film:48234",
+            "film:38374",
+            "film:51656",
+            "film:241430",
+            "film:51552",
+            "film:42459",
+            "film:48030",
+            "film:868558",
+            "film:51947",
+            "film:73864",
+            "film:253683",
+            "film:49836",
+            "film:15077",
+            "film:15076",
+            "film:51782",
+            "film:134880",
+            "film:51347",
+            "film:46280",
+            "film:1104348",
+            "film:51228",
+            "film:22802"
+          ],
+          "missing": [
+            "film:54348",
+            "film:4549",
+            "film:27698",
+            "film:51618",
+            "film:51717",
+            "film:358271",
+            "film:51620",
+            "film:47469",
+            "film:37088",
+            "film:40480",
+            "film:951277",
+            "film:172537",
+            "film:152108",
+            "film:1102673",
+            "film:44900"
+          ],
+          "missingUid": 0,
+          "invalidDates": 0,
+          "generatedAt": "2026-11-28T03:39:10.413Z",
+          "rank": 1
+        },
+        {
+          "username": "pzv",
+          "count": 34,
+          "percentage": 66.66666666666667,
+          "perfect": false,
+          "matched": [
+            "film:363460",
+            "film:51914",
+            "film:51171",
+            "film:46344",
+            "film:145451",
+            "film:51837",
+            "film:4549",
+            "film:44594",
+            "film:48234",
+            "film:38374",
+            "film:51618",
+            "film:51656",
+            "film:241430",
+            "film:51552",
+            "film:868558",
+            "film:51947",
+            "film:51620",
+            "film:73864",
+            "film:253683",
+            "film:49836",
+            "film:47469",
+            "film:37088",
+            "film:40480",
+            "film:15077",
+            "film:15076",
+            "film:951277",
+            "film:51782",
+            "film:172537",
+            "film:152108",
+            "film:1102673",
+            "film:46280",
+            "film:1104348",
+            "film:51228",
+            "film:22802"
+          ],
+          "missing": [
+            "film:51184",
+            "film:444600",
+            "film:51867",
+            "film:24163",
+            "film:50653",
+            "film:51483",
+            "film:54348",
+            "film:47798",
+            "film:327909",
+            "film:27698",
+            "film:51717",
+            "film:42459",
+            "film:358271",
+            "film:48030",
+            "film:134880",
+            "film:51347",
+            "film:44900"
+          ],
+          "missingUid": 0,
+          "invalidDates": 0,
+          "generatedAt": "2026-11-28T03:38:16.830Z",
+          "rank": 2
+        },
+        {
+          "username": "unterk",
+          "count": 32,
+          "percentage": 62.745098039215684,
+          "perfect": false,
+          "matched": [
+            "film:363460",
+            "film:50653",
+            "film:51483",
+            "film:51914",
+            "film:47798",
+            "film:46344",
+            "film:327909",
+            "film:145451",
+            "film:51837",
+            "film:4549",
+            "film:44594",
+            "film:48234",
+            "film:38374",
+            "film:241430",
+            "film:51552",
+            "film:42459",
+            "film:358271",
+            "film:868558",
+            "film:51947",
+            "film:73864",
+            "film:253683",
+            "film:49836",
+            "film:47469",
+            "film:37088",
+            "film:40480",
+            "film:15077",
+            "film:15076",
+            "film:51782",
+            "film:152108",
+            "film:51347",
+            "film:44900",
+            "film:22802"
+          ],
+          "missing": [
+            "film:51184",
+            "film:444600",
+            "film:51867",
+            "film:24163",
+            "film:54348",
+            "film:51171",
+            "film:27698",
+            "film:51618",
+            "film:51656",
+            "film:51717",
+            "film:48030",
+            "film:51620",
+            "film:951277",
+            "film:172537",
+            "film:1102673",
+            "film:134880",
+            "film:46280",
+            "film:1104348",
+            "film:51228"
+          ],
+          "missingUid": 0,
+          "invalidDates": 0,
+          "generatedAt": "2026-11-28T03:38:54.186Z",
+          "rank": 3
+        },
+        {
+          "username": "ruielv",
+          "count": 28,
+          "percentage": 54.90196078431372,
+          "perfect": false,
+          "matched": [
+            "film:51914",
+            "film:54348",
+            "film:47798",
+            "film:46344",
+            "film:4549",
+            "film:48234",
+            "film:38374",
+            "film:51717",
+            "film:51552",
+            "film:358271",
+            "film:868558",
+            "film:51620",
+            "film:73864",
+            "film:253683",
+            "film:49836",
+            "film:47469",
+            "film:37088",
+            "film:40480",
+            "film:951277",
+            "film:51782",
+            "film:172537",
+            "film:152108",
+            "film:1102673",
+            "film:134880",
+            "film:51347",
+            "film:1104348",
+            "film:51228",
+            "film:22802"
+          ],
+          "missing": [
+            "film:51184",
+            "film:444600",
+            "film:51867",
+            "film:24163",
+            "film:363460",
+            "film:50653",
+            "film:51483",
+            "film:51171",
+            "film:327909",
+            "film:145451",
+            "film:51837",
+            "film:44594",
+            "film:27698",
+            "film:51618",
+            "film:51656",
+            "film:241430",
+            "film:42459",
+            "film:48030",
+            "film:51947",
+            "film:15077",
+            "film:15076",
+            "film:46280",
+            "film:44900"
+          ],
+          "missingUid": 0,
+          "invalidDates": 0,
+          "generatedAt": "2026-11-28T03:38:42.989Z",
+          "rank": 4
+        },
+        {
+          "username": "zade",
+          "count": 28,
+          "percentage": 54.90196078431372,
+          "perfect": false,
+          "matched": [
+            "film:51184",
+            "film:444600",
+            "film:51867",
+            "film:363460",
+            "film:51483",
+            "film:51914",
+            "film:47798",
+            "film:327909",
+            "film:4549",
+            "film:44594",
+            "film:48234",
+            "film:38374",
+            "film:51717",
+            "film:241430",
+            "film:51552",
+            "film:42459",
+            "film:358271",
+            "film:868558",
+            "film:37088",
+            "film:40480",
+            "film:15077",
+            "film:951277",
+            "film:172537",
+            "film:152108",
+            "film:51347",
+            "film:1104348",
+            "film:51228",
+            "film:22802"
+          ],
+          "missing": [
+            "film:24163",
+            "film:50653",
+            "film:54348",
+            "film:51171",
+            "film:46344",
+            "film:145451",
+            "film:51837",
+            "film:27698",
+            "film:51618",
+            "film:51656",
+            "film:48030",
+            "film:51947",
+            "film:51620",
+            "film:73864",
+            "film:253683",
+            "film:49836",
+            "film:47469",
+            "film:15076",
+            "film:51782",
+            "film:1102673",
+            "film:134880",
+            "film:46280",
+            "film:44900"
+          ],
+          "missingUid": 0,
+          "invalidDates": 0,
+          "generatedAt": "2026-11-28T03:40:11.388Z",
+          "rank": 4
+        },
+        {
+          "username": "Arjuna196",
+          "count": 26,
+          "percentage": 50.98039215686274,
+          "perfect": false,
+          "matched": [
+            "film:363460",
+            "film:50653",
+            "film:47798",
+            "film:51171",
+            "film:46344",
+            "film:327909",
+            "film:4549",
+            "film:48234",
+            "film:38374",
+            "film:51656",
+            "film:51717",
+            "film:241430",
+            "film:51552",
+            "film:42459",
+            "film:48030",
+            "film:49836",
+            "film:47469",
+            "film:37088",
+            "film:40480",
+            "film:15077",
+            "film:15076",
+            "film:951277",
+            "film:51782",
+            "film:172537",
+            "film:1102673",
+            "film:1104348"
+          ],
+          "missing": [
+            "film:51184",
+            "film:444600",
+            "film:51867",
+            "film:24163",
+            "film:51483",
+            "film:51914",
+            "film:54348",
+            "film:145451",
+            "film:51837",
+            "film:44594",
+            "film:27698",
+            "film:51618",
+            "film:358271",
+            "film:868558",
+            "film:51947",
+            "film:51620",
+            "film:73864",
+            "film:253683",
+            "film:152108",
+            "film:134880",
+            "film:51347",
+            "film:46280",
+            "film:51228",
+            "film:44900",
+            "film:22802"
+          ],
+          "missingUid": 0,
+          "invalidDates": 0,
+          "generatedAt": "2026-11-28T03:39:33.171Z",
+          "rank": 6
+        },
+        {
+          "username": "foxdie_",
+          "count": 24,
+          "percentage": 47.05882352941177,
+          "perfect": false,
+          "matched": [
+            "film:51867",
+            "film:24163",
+            "film:363460",
+            "film:50653",
+            "film:51914",
+            "film:54348",
+            "film:47798",
+            "film:145451",
+            "film:4549",
+            "film:44594",
+            "film:38374",
+            "film:51656",
+            "film:51717",
+            "film:42459",
+            "film:51947",
+            "film:51620",
+            "film:73864",
+            "film:253683",
+            "film:51782",
+            "film:152108",
+            "film:134880",
+            "film:51347",
+            "film:46280",
+            "film:22802"
+          ],
+          "missing": [
+            "film:51184",
+            "film:444600",
+            "film:51483",
+            "film:51171",
+            "film:46344",
+            "film:327909",
+            "film:51837",
+            "film:48234",
+            "film:27698",
+            "film:51618",
+            "film:241430",
+            "film:51552",
+            "film:358271",
+            "film:48030",
+            "film:868558",
+            "film:49836",
+            "film:47469",
+            "film:37088",
+            "film:40480",
+            "film:15077",
+            "film:15076",
+            "film:951277",
+            "film:172537",
+            "film:1102673",
+            "film:1104348",
+            "film:51228",
+            "film:44900"
+          ],
+          "missingUid": 0,
+          "invalidDates": 0,
+          "generatedAt": "2026-11-28T03:38:26.752Z",
+          "rank": 7
+        },
+        {
+          "username": "PrinceOfUnivers",
+          "count": 22,
+          "percentage": 43.13725490196079,
+          "perfect": false,
+          "matched": [
+            "film:363460",
+            "film:145451",
+            "film:241430",
+            "film:51552",
+            "film:42459",
+            "film:358271",
+            "film:868558",
+            "film:51947",
+            "film:51620",
+            "film:73864",
+            "film:253683",
+            "film:49836",
+            "film:47469",
+            "film:172537",
+            "film:152108",
+            "film:1102673",
+            "film:134880",
+            "film:51347",
+            "film:1104348",
+            "film:51228",
+            "film:44900",
+            "film:22802"
+          ],
+          "missing": [
+            "film:51184",
+            "film:444600",
+            "film:51867",
+            "film:24163",
+            "film:50653",
+            "film:51483",
+            "film:51914",
+            "film:54348",
+            "film:47798",
+            "film:51171",
+            "film:46344",
+            "film:327909",
+            "film:51837",
+            "film:4549",
+            "film:44594",
+            "film:48234",
+            "film:38374",
+            "film:27698",
+            "film:51618",
+            "film:51656",
+            "film:51717",
+            "film:48030",
+            "film:37088",
+            "film:40480",
+            "film:15077",
+            "film:15076",
+            "film:951277",
+            "film:51782",
+            "film:46280"
+          ],
+          "missingUid": 0,
+          "invalidDates": 0,
+          "generatedAt": "2026-11-28T03:39:48.976Z",
+          "rank": 8
+        }
+      ],
+      "byFilm": [
+        {
+          "position": 1,
+          "title": "Eraserhead",
+          "year": 1977,
+          "filmUid": "film:51184",
+          "lid": "299u",
+          "slug": "eraserhead",
+          "url": "https://letterboxd.com/film/eraserhead/",
+          "count": 2,
+          "percentage": 25,
+          "participants": [
+            "gabimac_",
+            "zade"
+          ]
+        },
+        {
+          "position": 2,
+          "title": "Jojo Rabbit",
+          "year": 2019,
+          "filmUid": "film:444600",
+          "lid": "iEBG",
+          "slug": "jojo-rabbit",
+          "url": "https://letterboxd.com/film/jojo-rabbit/",
+          "count": 2,
+          "percentage": 25,
+          "participants": [
+            "gabimac_",
+            "zade"
+          ]
+        },
+        {
+          "position": 3,
+          "title": "A Clockwork Orange",
+          "year": 1971,
+          "filmUid": "film:51867",
+          "lid": "2aVE",
+          "slug": "a-clockwork-orange",
+          "url": "https://letterboxd.com/film/a-clockwork-orange/",
+          "count": 3,
+          "percentage": 37.5,
+          "participants": [
+            "foxdie_",
+            "gabimac_",
+            "zade"
+          ]
+        },
+        {
+          "position": 4,
+          "title": "The Man Who Copied",
+          "year": 2003,
+          "filmUid": "film:24163",
+          "lid": "10Rg",
+          "slug": "the-man-who-copied",
+          "url": "https://letterboxd.com/film/the-man-who-copied/",
+          "count": 2,
+          "percentage": 25,
+          "participants": [
+            "foxdie_",
+            "gabimac_"
+          ]
+        },
+        {
+          "position": 5,
+          "title": "Night Is Short, Walk On Girl",
+          "year": 2017,
+          "filmUid": "film:363460",
+          "lid": "ffwA",
+          "slug": "night-is-short-walk-on-girl",
+          "url": "https://letterboxd.com/film/night-is-short-walk-on-girl/",
+          "count": 7,
+          "percentage": 87.5,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "unterk",
+            "gabimac_",
+            "Arjuna196",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 6,
+          "title": "The Elephant Man",
+          "year": 1980,
+          "filmUid": "film:50653",
+          "lid": "27LQ",
+          "slug": "the-elephant-man",
+          "url": "https://letterboxd.com/film/the-elephant-man/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "foxdie_",
+            "unterk",
+            "gabimac_",
+            "Arjuna196"
+          ]
+        },
+        {
+          "position": 7,
+          "title": "Requiem for a Dream",
+          "year": 2000,
+          "filmUid": "film:51483",
+          "lid": "29VI",
+          "slug": "requiem-for-a-dream",
+          "url": "https://letterboxd.com/film/requiem-for-a-dream/",
+          "count": 3,
+          "percentage": 37.5,
+          "participants": [
+            "unterk",
+            "gabimac_",
+            "zade"
+          ]
+        },
+        {
+          "position": 8,
+          "title": "Groundhog Day",
+          "year": 1993,
+          "filmUid": "film:51914",
+          "lid": "2b3e",
+          "slug": "groundhog-day",
+          "url": "https://letterboxd.com/film/groundhog-day/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "zade"
+          ]
+        },
+        {
+          "position": 9,
+          "title": "Estômago: A Gastronomic Story",
+          "year": 2007,
+          "filmUid": "film:54348",
+          "lid": "2hnO",
+          "slug": "estomago-a-gastronomic-story",
+          "url": "https://letterboxd.com/film/estomago-a-gastronomic-story/",
+          "count": 2,
+          "percentage": 25,
+          "participants": [
+            "foxdie_",
+            "ruielv"
+          ]
+        },
+        {
+          "position": 10,
+          "title": "They Live",
+          "year": 1988,
+          "filmUid": "film:47798",
+          "lid": "20lm",
+          "slug": "they-live",
+          "url": "https://letterboxd.com/film/they-live/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "foxdie_",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "Arjuna196",
+            "zade"
+          ]
+        },
+        {
+          "position": 11,
+          "title": "Mulholland Drive",
+          "year": 2001,
+          "filmUid": "film:51171",
+          "lid": "297o",
+          "slug": "mulholland-drive",
+          "url": "https://letterboxd.com/film/mulholland-drive/",
+          "count": 3,
+          "percentage": 37.5,
+          "participants": [
+            "pzv",
+            "gabimac_",
+            "Arjuna196"
+          ]
+        },
+        {
+          "position": 12,
+          "title": "Fantastic Mr. Fox",
+          "year": 2009,
+          "filmUid": "film:46344",
+          "lid": "1WyQ",
+          "slug": "fantastic-mr-fox",
+          "url": "https://letterboxd.com/film/fantastic-mr-fox/",
+          "count": 5,
+          "percentage": 62.5,
+          "participants": [
+            "pzv",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "Arjuna196"
+          ]
+        },
+        {
+          "position": 13,
+          "title": "My Life as a Zucchini",
+          "year": 2016,
+          "filmUid": "film:327909",
+          "lid": "dL2y",
+          "slug": "my-life-as-a-zucchini",
+          "url": "https://letterboxd.com/film/my-life-as-a-zucchini/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "unterk",
+            "gabimac_",
+            "Arjuna196",
+            "zade"
+          ]
+        },
+        {
+          "position": 14,
+          "title": "They Don't Wear Black Tie",
+          "year": 1981,
+          "filmUid": "film:145451",
+          "lid": "66nQ",
+          "slug": "they-dont-wear-black-tie",
+          "url": "https://letterboxd.com/film/they-dont-wear-black-tie/",
+          "count": 5,
+          "percentage": 62.5,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 15,
+          "title": "Volver",
+          "year": 2006,
+          "filmUid": "film:51837",
+          "lid": "2aQO",
+          "slug": "volver",
+          "url": "https://letterboxd.com/film/volver/",
+          "count": 3,
+          "percentage": 37.5,
+          "participants": [
+            "pzv",
+            "unterk",
+            "gabimac_"
+          ]
+        },
+        {
+          "position": 16,
+          "title": "Melancholia",
+          "year": 2011,
+          "filmUid": "film:4549",
+          "lid": "bPI",
+          "slug": "melancholia",
+          "url": "https://letterboxd.com/film/melancholia/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "unterk",
+            "Arjuna196",
+            "zade"
+          ]
+        },
+        {
+          "position": 17,
+          "title": "Ponyo",
+          "year": 2008,
+          "filmUid": "film:44594",
+          "lid": "1S0A",
+          "slug": "ponyo",
+          "url": "https://letterboxd.com/film/ponyo/",
+          "count": 5,
+          "percentage": 62.5,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "unterk",
+            "gabimac_",
+            "zade"
+          ]
+        },
+        {
+          "position": 18,
+          "title": "Lars and the Real Girl",
+          "year": 2007,
+          "filmUid": "film:48234",
+          "lid": "21tG",
+          "slug": "lars-and-the-real-girl",
+          "url": "https://letterboxd.com/film/lars-and-the-real-girl/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "pzv",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "Arjuna196",
+            "zade"
+          ]
+        },
+        {
+          "position": 19,
+          "title": "Possession",
+          "year": 1981,
+          "filmUid": "film:38374",
+          "lid": "1BPm",
+          "slug": "possession",
+          "url": "https://letterboxd.com/film/possession/",
+          "count": 7,
+          "percentage": 87.5,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "Arjuna196",
+            "zade"
+          ]
+        },
+        {
+          "position": 20,
+          "title": "The Rocky Horror Picture Show",
+          "year": 1975,
+          "filmUid": "film:27698",
+          "lid": "1a3q",
+          "slug": "the-rocky-horror-picture-show",
+          "url": "https://letterboxd.com/film/the-rocky-horror-picture-show/",
+          "count": 0,
+          "percentage": 0,
+          "participants": []
+        },
+        {
+          "position": 21,
+          "title": "Being John Malkovich",
+          "year": 1999,
+          "filmUid": "film:51618",
+          "lid": "2ahu",
+          "slug": "being-john-malkovich",
+          "url": "https://letterboxd.com/film/being-john-malkovich/",
+          "count": 1,
+          "percentage": 12.5,
+          "participants": [
+            "pzv"
+          ]
+        },
+        {
+          "position": 22,
+          "title": "La Dolce Vita",
+          "year": 1960,
+          "filmUid": "film:51656",
+          "lid": "2anC",
+          "slug": "la-dolce-vita",
+          "url": "https://letterboxd.com/film/la-dolce-vita/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "gabimac_",
+            "Arjuna196"
+          ]
+        },
+        {
+          "position": 23,
+          "title": "Eyes Wide Shut",
+          "year": 1999,
+          "filmUid": "film:51717",
+          "lid": "2axs",
+          "slug": "eyes-wide-shut",
+          "url": "https://letterboxd.com/film/eyes-wide-shut/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "foxdie_",
+            "ruielv",
+            "Arjuna196",
+            "zade"
+          ]
+        },
+        {
+          "position": 24,
+          "title": "Spotlight",
+          "year": 2015,
+          "filmUid": "film:241430",
+          "lid": "a84k",
+          "slug": "spotlight",
+          "url": "https://letterboxd.com/film/spotlight/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "pzv",
+            "unterk",
+            "gabimac_",
+            "Arjuna196",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 25,
+          "title": "Rear Window",
+          "year": 1954,
+          "filmUid": "film:51552",
+          "lid": "2a6Q",
+          "slug": "rear-window",
+          "url": "https://letterboxd.com/film/rear-window/",
+          "count": 7,
+          "percentage": 87.5,
+          "participants": [
+            "pzv",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "Arjuna196",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 26,
+          "title": "The Taste of Tea",
+          "year": 2004,
+          "filmUid": "film:42459",
+          "lid": "1Mse",
+          "slug": "the-taste-of-tea",
+          "url": "https://letterboxd.com/film/the-taste-of-tea/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "foxdie_",
+            "unterk",
+            "gabimac_",
+            "Arjuna196",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 27,
+          "title": "Sorry to Bother You",
+          "year": 2018,
+          "filmUid": "film:358271",
+          "lid": "f21E",
+          "slug": "sorry-to-bother-you",
+          "url": "https://letterboxd.com/film/sorry-to-bother-you/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "ruielv",
+            "unterk",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 28,
+          "title": "Tropic Thunder",
+          "year": 2008,
+          "filmUid": "film:48030",
+          "lid": "20WM",
+          "slug": "tropic-thunder",
+          "url": "https://letterboxd.com/film/tropic-thunder/",
+          "count": 2,
+          "percentage": 25,
+          "participants": [
+            "gabimac_",
+            "Arjuna196"
+          ]
+        },
+        {
+          "position": 29,
+          "title": "Aftersun",
+          "year": 2022,
+          "filmUid": "film:868558",
+          "lid": "Arw0",
+          "slug": "aftersun",
+          "url": "https://letterboxd.com/film/aftersun/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "pzv",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 30,
+          "title": "Taxi Driver",
+          "year": 1976,
+          "filmUid": "film:51947",
+          "lid": "2b8y",
+          "slug": "taxi-driver",
+          "url": "https://letterboxd.com/film/taxi-driver/",
+          "count": 5,
+          "percentage": 62.5,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 31,
+          "title": "The Seventh Seal",
+          "year": 1957,
+          "filmUid": "film:51620",
+          "lid": "2ahO",
+          "slug": "the-seventh-seal",
+          "url": "https://letterboxd.com/film/the-seventh-seal/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 32,
+          "title": "I Travel Because I Have to, I Come Back Because I Love You",
+          "year": 2009,
+          "filmUid": "film:73864",
+          "lid": "369y",
+          "slug": "i-travel-because-i-have-to-i-come-back-because-i-love-you",
+          "url": "https://letterboxd.com/film/i-travel-because-i-have-to-i-come-back-because-i-love-you/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 33,
+          "title": "Nosferato in Brazil",
+          "year": 1970,
+          "filmUid": "film:253683",
+          "lid": "aDWC",
+          "slug": "nosferato-in-brazil",
+          "url": "https://letterboxd.com/film/nosferato-in-brazil/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 34,
+          "title": "Frankenstein Punk",
+          "year": 1986,
+          "filmUid": "film:49836",
+          "lid": "25E4",
+          "slug": "frankenstein-punk",
+          "url": "https://letterboxd.com/film/frankenstein-punk/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "pzv",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "Arjuna196",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 35,
+          "title": "Twilight",
+          "year": 2008,
+          "filmUid": "film:47469",
+          "lid": "1Zui",
+          "slug": "twilight-2008",
+          "url": "https://letterboxd.com/film/twilight-2008/",
+          "count": 5,
+          "percentage": 62.5,
+          "participants": [
+            "pzv",
+            "ruielv",
+            "unterk",
+            "Arjuna196",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 36,
+          "title": "The Twilight Saga: Eclipse",
+          "year": 2010,
+          "filmUid": "film:37088",
+          "lid": "1ytW",
+          "slug": "the-twilight-saga-eclipse",
+          "url": "https://letterboxd.com/film/the-twilight-saga-eclipse/",
+          "count": 5,
+          "percentage": 62.5,
+          "participants": [
+            "pzv",
+            "ruielv",
+            "unterk",
+            "Arjuna196",
+            "zade"
+          ]
+        },
+        {
+          "position": 37,
+          "title": "The Twilight Saga: New Moon",
+          "year": 2009,
+          "filmUid": "film:40480",
+          "lid": "1Hj2",
+          "slug": "the-twilight-saga-new-moon",
+          "url": "https://letterboxd.com/film/the-twilight-saga-new-moon/",
+          "count": 5,
+          "percentage": 62.5,
+          "participants": [
+            "pzv",
+            "ruielv",
+            "unterk",
+            "Arjuna196",
+            "zade"
+          ]
+        },
+        {
+          "position": 38,
+          "title": "The Twilight Saga: Breaking Dawn – Part 1",
+          "year": 2011,
+          "filmUid": "film:15077",
+          "lid": "DdM",
+          "slug": "the-twilight-saga-breaking-dawn-part-1",
+          "url": "https://letterboxd.com/film/the-twilight-saga-breaking-dawn-part-1/",
+          "count": 5,
+          "percentage": 62.5,
+          "participants": [
+            "pzv",
+            "unterk",
+            "gabimac_",
+            "Arjuna196",
+            "zade"
+          ]
+        },
+        {
+          "position": 39,
+          "title": "The Twilight Saga: Breaking Dawn – Part 2",
+          "year": 2012,
+          "filmUid": "film:15076",
+          "lid": "DdC",
+          "slug": "the-twilight-saga-breaking-dawn-part-2",
+          "url": "https://letterboxd.com/film/the-twilight-saga-breaking-dawn-part-2/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "pzv",
+            "unterk",
+            "gabimac_",
+            "Arjuna196"
+          ]
+        },
+        {
+          "position": 40,
+          "title": "One Battle After Another",
+          "year": 2025,
+          "filmUid": "film:951277",
+          "lid": "DUHM",
+          "slug": "one-battle-after-another",
+          "url": "https://letterboxd.com/film/one-battle-after-another/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "pzv",
+            "ruielv",
+            "Arjuna196",
+            "zade"
+          ]
+        },
+        {
+          "position": 41,
+          "title": "The Silence of the Lambs",
+          "year": 1991,
+          "filmUid": "film:51782",
+          "lid": "2aHW",
+          "slug": "the-silence-of-the-lambs",
+          "url": "https://letterboxd.com/film/the-silence-of-the-lambs/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "Arjuna196"
+          ]
+        },
+        {
+          "position": 42,
+          "title": "What We Do in the Shadows",
+          "year": 2014,
+          "filmUid": "film:172537",
+          "lid": "7eQy",
+          "slug": "what-we-do-in-the-shadows",
+          "url": "https://letterboxd.com/film/what-we-do-in-the-shadows/",
+          "count": 5,
+          "percentage": 62.5,
+          "participants": [
+            "pzv",
+            "ruielv",
+            "Arjuna196",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 43,
+          "title": "A Wolf at the Door",
+          "year": 2013,
+          "filmUid": "film:152108",
+          "lid": "6nHy",
+          "slug": "a-wolf-at-the-door",
+          "url": "https://letterboxd.com/film/a-wolf-at-the-door/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "unterk",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 44,
+          "title": "Chainsaw Man – The Movie: Reze Arc",
+          "year": 2025,
+          "filmUid": "film:1102673",
+          "lid": "Kgyu",
+          "slug": "chainsaw-man-the-movie-reze-arc",
+          "url": "https://letterboxd.com/film/chainsaw-man-the-movie-reze-arc/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "pzv",
+            "ruielv",
+            "Arjuna196",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 45,
+          "title": "The Red Light Bandit",
+          "year": 1968,
+          "filmUid": "film:134880",
+          "lid": "5ESQ",
+          "slug": "the-red-light-bandit",
+          "url": "https://letterboxd.com/film/the-red-light-bandit/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "foxdie_",
+            "ruielv",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 46,
+          "title": "Rosemary's Baby",
+          "year": 1968,
+          "filmUid": "film:51347",
+          "lid": "29zM",
+          "slug": "rosemarys-baby",
+          "url": "https://letterboxd.com/film/rosemarys-baby/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "foxdie_",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 47,
+          "title": "The Iron Giant",
+          "year": 1999,
+          "filmUid": "film:46280",
+          "lid": "1Wow",
+          "slug": "the-iron-giant",
+          "url": "https://letterboxd.com/film/the-iron-giant/",
+          "count": 3,
+          "percentage": 37.5,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "gabimac_"
+          ]
+        },
+        {
+          "position": 48,
+          "title": "The Secret Agent",
+          "year": 2025,
+          "filmUid": "film:1104348",
+          "lid": "KkUE",
+          "slug": "the-secret-agent-2025",
+          "url": "https://letterboxd.com/film/the-secret-agent-2025/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "pzv",
+            "ruielv",
+            "gabimac_",
+            "Arjuna196",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 49,
+          "title": "Do the Right Thing",
+          "year": 1989,
+          "filmUid": "film:51228",
+          "lid": "29gA",
+          "slug": "do-the-right-thing",
+          "url": "https://letterboxd.com/film/do-the-right-thing/",
+          "count": 5,
+          "percentage": 62.5,
+          "participants": [
+            "pzv",
+            "ruielv",
+            "gabimac_",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 50,
+          "title": "Suspiria",
+          "year": 1977,
+          "filmUid": "film:44900",
+          "lid": "1SNW",
+          "slug": "suspiria",
+          "url": "https://letterboxd.com/film/suspiria/",
+          "count": 2,
+          "percentage": 25,
+          "participants": [
+            "unterk",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 51,
+          "title": "We All Loved Each Other So Much",
+          "year": 1974,
+          "filmUid": "film:22802",
+          "lid": "XjK",
+          "slug": "we-all-loved-each-other-so-much",
+          "url": "https://letterboxd.com/film/we-all-loved-each-other-so-much/",
+          "count": 7,
+          "percentage": 87.5,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        }
+      ],
+      "matrix": {
+        "members": [
+          "pzv",
+          "foxdie_",
+          "ruielv",
+          "unterk",
+          "gabimac_",
+          "Arjuna196",
+          "PrinceOfUnivers",
+          "zade"
+        ],
+        "filmUids": [
+          "film:51184",
+          "film:444600",
+          "film:51867",
+          "film:24163",
+          "film:363460",
+          "film:50653",
+          "film:51483",
+          "film:51914",
+          "film:54348",
+          "film:47798",
+          "film:51171",
+          "film:46344",
+          "film:327909",
+          "film:145451",
+          "film:51837",
+          "film:4549",
+          "film:44594",
+          "film:48234",
+          "film:38374",
+          "film:27698",
+          "film:51618",
+          "film:51656",
+          "film:51717",
+          "film:241430",
+          "film:51552",
+          "film:42459",
+          "film:358271",
+          "film:48030",
+          "film:868558",
+          "film:51947",
+          "film:51620",
+          "film:73864",
+          "film:253683",
+          "film:49836",
+          "film:47469",
+          "film:37088",
+          "film:40480",
+          "film:15077",
+          "film:15076",
+          "film:951277",
+          "film:51782",
+          "film:172537",
+          "film:152108",
+          "film:1102673",
+          "film:134880",
+          "film:51347",
+          "film:46280",
+          "film:1104348",
+          "film:51228",
+          "film:44900",
+          "film:22802"
+        ],
+        "values": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      "monthly": [
+        {
+          "month": "2025-01",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 0
+            },
+            {
+              "username": "foxdie_",
+              "count": 1
+            },
+            {
+              "username": "ruielv",
+              "count": 0
+            },
+            {
+              "username": "unterk",
+              "count": 0
+            },
+            {
+              "username": "gabimac_",
+              "count": 2
+            },
+            {
+              "username": "Arjuna196",
+              "count": 0
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 0
+            },
+            {
+              "username": "zade",
+              "count": 1
+            }
+          ],
+          "total": 4
+        },
+        {
+          "month": "2025-02",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 0
+            },
+            {
+              "username": "foxdie_",
+              "count": 3
+            },
+            {
+              "username": "ruielv",
+              "count": 0
+            },
+            {
+              "username": "unterk",
+              "count": 0
+            },
+            {
+              "username": "gabimac_",
+              "count": 3
+            },
+            {
+              "username": "Arjuna196",
+              "count": 0
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 1
+            },
+            {
+              "username": "zade",
+              "count": 2
+            }
+          ],
+          "total": 9
+        },
+        {
+          "month": "2025-03",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 0
+            },
+            {
+              "username": "foxdie_",
+              "count": 6
+            },
+            {
+              "username": "ruielv",
+              "count": 0
+            },
+            {
+              "username": "unterk",
+              "count": 3
+            },
+            {
+              "username": "gabimac_",
+              "count": 6
+            },
+            {
+              "username": "Arjuna196",
+              "count": 2
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 1
+            },
+            {
+              "username": "zade",
+              "count": 3
+            }
+          ],
+          "total": 21
+        },
+        {
+          "month": "2025-04",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 1
+            },
+            {
+              "username": "foxdie_",
+              "count": 9
+            },
+            {
+              "username": "ruielv",
+              "count": 3
+            },
+            {
+              "username": "unterk",
+              "count": 5
+            },
+            {
+              "username": "gabimac_",
+              "count": 9
+            },
+            {
+              "username": "Arjuna196",
+              "count": 4
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 1
+            },
+            {
+              "username": "zade",
+              "count": 5
+            }
+          ],
+          "total": 37
+        },
+        {
+          "month": "2025-05",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 7
+            },
+            {
+              "username": "foxdie_",
+              "count": 12
+            },
+            {
+              "username": "ruielv",
+              "count": 5
+            },
+            {
+              "username": "unterk",
+              "count": 11
+            },
+            {
+              "username": "gabimac_",
+              "count": 15
+            },
+            {
+              "username": "Arjuna196",
+              "count": 7
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 1
+            },
+            {
+              "username": "zade",
+              "count": 9
+            }
+          ],
+          "total": 67
+        },
+        {
+          "month": "2025-06",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 11
+            },
+            {
+              "username": "foxdie_",
+              "count": 14
+            },
+            {
+              "username": "ruielv",
+              "count": 7
+            },
+            {
+              "username": "unterk",
+              "count": 13
+            },
+            {
+              "username": "gabimac_",
+              "count": 18
+            },
+            {
+              "username": "Arjuna196",
+              "count": 10
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 1
+            },
+            {
+              "username": "zade",
+              "count": 10
+            }
+          ],
+          "total": 84
+        },
+        {
+          "month": "2025-07",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 13
+            },
+            {
+              "username": "foxdie_",
+              "count": 16
+            },
+            {
+              "username": "ruielv",
+              "count": 9
+            },
+            {
+              "username": "unterk",
+              "count": 16
+            },
+            {
+              "username": "gabimac_",
+              "count": 21
+            },
+            {
+              "username": "Arjuna196",
+              "count": 14
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 4
+            },
+            {
+              "username": "zade",
+              "count": 14
+            }
+          ],
+          "total": 107
+        },
+        {
+          "month": "2025-08",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 16
+            },
+            {
+              "username": "foxdie_",
+              "count": 17
+            },
+            {
+              "username": "ruielv",
+              "count": 12
+            },
+            {
+              "username": "unterk",
+              "count": 19
+            },
+            {
+              "username": "gabimac_",
+              "count": 24
+            },
+            {
+              "username": "Arjuna196",
+              "count": 15
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 8
+            },
+            {
+              "username": "zade",
+              "count": 18
+            }
+          ],
+          "total": 129
+        },
+        {
+          "month": "2025-09",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 25
+            },
+            {
+              "username": "foxdie_",
+              "count": 20
+            },
+            {
+              "username": "ruielv",
+              "count": 19
+            },
+            {
+              "username": "unterk",
+              "count": 28
+            },
+            {
+              "username": "gabimac_",
+              "count": 30
+            },
+            {
+              "username": "Arjuna196",
+              "count": 22
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 12
+            },
+            {
+              "username": "zade",
+              "count": 21
+            }
+          ],
+          "total": 177
+        },
+        {
+          "month": "2025-10",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 29
+            },
+            {
+              "username": "foxdie_",
+              "count": 23
+            },
+            {
+              "username": "ruielv",
+              "count": 24
+            },
+            {
+              "username": "unterk",
+              "count": 30
+            },
+            {
+              "username": "gabimac_",
+              "count": 32
+            },
+            {
+              "username": "Arjuna196",
+              "count": 25
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 17
+            },
+            {
+              "username": "zade",
+              "count": 24
+            }
+          ],
+          "total": 204
+        },
+        {
+          "month": "2025-11",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 32
+            },
+            {
+              "username": "foxdie_",
+              "count": 24
+            },
+            {
+              "username": "ruielv",
+              "count": 27
+            },
+            {
+              "username": "unterk",
+              "count": 31
+            },
+            {
+              "username": "gabimac_",
+              "count": 35
+            },
+            {
+              "username": "Arjuna196",
+              "count": 26
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 20
+            },
+            {
+              "username": "zade",
+              "count": 26
+            }
+          ],
+          "total": 221
+        },
+        {
+          "month": "2025-12",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 34
+            },
+            {
+              "username": "foxdie_",
+              "count": 24
+            },
+            {
+              "username": "ruielv",
+              "count": 28
+            },
+            {
+              "username": "unterk",
+              "count": 32
+            },
+            {
+              "username": "gabimac_",
+              "count": 36
+            },
+            {
+              "username": "Arjuna196",
+              "count": 26
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 22
+            },
+            {
+              "username": "zade",
+              "count": 28
+            }
+          ],
+          "total": 230
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "sourceUrl": "https://letterboxd.com/foxdie_/list/clube-do-filme-wrapped-2026/detail/",
+      "listStatus": "seeded",
+      "listCollectedAt": null,
+      "asOf": "2026-11-28T03:38:16.830Z",
+      "totalFilms": 47,
+      "totalMembers": 8,
+      "possible": 376,
+      "total": 200,
+      "percentage": 53.191489361702125,
+      "winners": [
+        "PrinceOfUnivers"
+      ],
+      "perfectMembers": [],
+      "unanimous": [
+        "film:1308587"
+      ],
+      "unwatched": [],
+      "ranking": [
+        {
+          "username": "PrinceOfUnivers",
+          "count": 41,
+          "percentage": 87.23404255319149,
+          "perfect": false,
+          "matched": [
+            "film:19619",
+            "film:51570",
+            "film:43015",
+            "film:51664",
+            "film:47012",
+            "film:330810",
+            "film:307298",
+            "film:49810",
+            "film:213878",
+            "film:51522",
+            "film:11676",
+            "film:85147",
+            "film:51981",
+            "film:45907",
+            "film:404266",
+            "film:59711",
+            "film:460830",
+            "film:45214",
+            "film:51068",
+            "film:51951",
+            "film:51698",
+            "film:73717",
+            "film:42942",
+            "film:18627",
+            "film:30720",
+            "film:51389",
+            "film:51595",
+            "film:112956",
+            "film:49299",
+            "film:48018",
+            "film:35421",
+            "film:41990",
+            "film:309555",
+            "film:23383",
+            "film:8718",
+            "film:8922",
+            "film:310401",
+            "film:1308587",
+            "film:31194",
+            "film:110671",
+            "film:51833"
+          ],
+          "missing": [
+            "film:53574",
+            "film:449442",
+            "film:72964",
+            "film:51155",
+            "film:28195",
+            "film:45273"
+          ],
+          "missingUid": 0,
+          "invalidDates": 0,
+          "generatedAt": "2026-11-28T03:39:48.976Z",
+          "rank": 1
+        },
+        {
+          "username": "pzv",
+          "count": 37,
+          "percentage": 78.72340425531915,
+          "perfect": false,
+          "matched": [
+            "film:51570",
+            "film:43015",
+            "film:51664",
+            "film:47012",
+            "film:330810",
+            "film:49810",
+            "film:51522",
+            "film:11676",
+            "film:85147",
+            "film:51981",
+            "film:51155",
+            "film:45907",
+            "film:404266",
+            "film:59711",
+            "film:45214",
+            "film:51068",
+            "film:51698",
+            "film:73717",
+            "film:42942",
+            "film:18627",
+            "film:30720",
+            "film:51389",
+            "film:51595",
+            "film:112956",
+            "film:49299",
+            "film:48018",
+            "film:35421",
+            "film:41990",
+            "film:309555",
+            "film:23383",
+            "film:8718",
+            "film:8922",
+            "film:1308587",
+            "film:28195",
+            "film:45273",
+            "film:31194",
+            "film:110671"
+          ],
+          "missing": [
+            "film:53574",
+            "film:19619",
+            "film:307298",
+            "film:213878",
+            "film:449442",
+            "film:72964",
+            "film:460830",
+            "film:51951",
+            "film:310401",
+            "film:51833"
+          ],
+          "missingUid": 0,
+          "invalidDates": 0,
+          "generatedAt": "2026-11-28T03:38:16.830Z",
+          "rank": 2
+        },
+        {
+          "username": "gabimac_",
+          "count": 29,
+          "percentage": 61.702127659574465,
+          "perfect": false,
+          "matched": [
+            "film:53574",
+            "film:19619",
+            "film:51570",
+            "film:51664",
+            "film:47012",
+            "film:307298",
+            "film:49810",
+            "film:213878",
+            "film:51522",
+            "film:72964",
+            "film:85147",
+            "film:51981",
+            "film:45907",
+            "film:59711",
+            "film:460830",
+            "film:45214",
+            "film:51068",
+            "film:51951",
+            "film:73717",
+            "film:42942",
+            "film:18627",
+            "film:49299",
+            "film:35421",
+            "film:41990",
+            "film:309555",
+            "film:1308587",
+            "film:28195",
+            "film:45273",
+            "film:51833"
+          ],
+          "missing": [
+            "film:43015",
+            "film:330810",
+            "film:449442",
+            "film:11676",
+            "film:51155",
+            "film:404266",
+            "film:51698",
+            "film:30720",
+            "film:51389",
+            "film:51595",
+            "film:112956",
+            "film:48018",
+            "film:23383",
+            "film:8718",
+            "film:8922",
+            "film:310401",
+            "film:31194",
+            "film:110671"
+          ],
+          "missingUid": 0,
+          "invalidDates": 0,
+          "generatedAt": "2026-11-28T03:39:10.413Z",
+          "rank": 3
+        },
+        {
+          "username": "foxdie_",
+          "count": 24,
+          "percentage": 51.06382978723404,
+          "perfect": false,
+          "matched": [
+            "film:49810",
+            "film:11676",
+            "film:72964",
+            "film:85147",
+            "film:51981",
+            "film:404266",
+            "film:45214",
+            "film:51068",
+            "film:30720",
+            "film:51389",
+            "film:51595",
+            "film:112956",
+            "film:49299",
+            "film:48018",
+            "film:35421",
+            "film:41990",
+            "film:23383",
+            "film:8718",
+            "film:8922",
+            "film:310401",
+            "film:1308587",
+            "film:28195",
+            "film:31194",
+            "film:51833"
+          ],
+          "missing": [
+            "film:53574",
+            "film:19619",
+            "film:51570",
+            "film:43015",
+            "film:51664",
+            "film:47012",
+            "film:330810",
+            "film:307298",
+            "film:213878",
+            "film:449442",
+            "film:51522",
+            "film:51155",
+            "film:45907",
+            "film:59711",
+            "film:460830",
+            "film:51951",
+            "film:51698",
+            "film:73717",
+            "film:42942",
+            "film:18627",
+            "film:309555",
+            "film:45273",
+            "film:110671"
+          ],
+          "missingUid": 0,
+          "invalidDates": 0,
+          "generatedAt": "2026-11-28T03:38:26.752Z",
+          "rank": 4
+        },
+        {
+          "username": "unterk",
+          "count": 24,
+          "percentage": 51.06382978723404,
+          "perfect": false,
+          "matched": [
+            "film:307298",
+            "film:49810",
+            "film:213878",
+            "film:449442",
+            "film:51981",
+            "film:51155",
+            "film:45907",
+            "film:404266",
+            "film:59711",
+            "film:460830",
+            "film:45214",
+            "film:51068",
+            "film:51951",
+            "film:73717",
+            "film:42942",
+            "film:18627",
+            "film:49299",
+            "film:309555",
+            "film:8922",
+            "film:1308587",
+            "film:28195",
+            "film:45273",
+            "film:31194",
+            "film:110671"
+          ],
+          "missing": [
+            "film:53574",
+            "film:19619",
+            "film:51570",
+            "film:43015",
+            "film:51664",
+            "film:47012",
+            "film:330810",
+            "film:51522",
+            "film:11676",
+            "film:72964",
+            "film:85147",
+            "film:51698",
+            "film:30720",
+            "film:51389",
+            "film:51595",
+            "film:112956",
+            "film:48018",
+            "film:35421",
+            "film:41990",
+            "film:23383",
+            "film:8718",
+            "film:310401",
+            "film:51833"
+          ],
+          "missingUid": 0,
+          "invalidDates": 0,
+          "generatedAt": "2026-11-28T03:38:54.186Z",
+          "rank": 4
+        },
+        {
+          "username": "ruielv",
+          "count": 23,
+          "percentage": 48.93617021276596,
+          "perfect": false,
+          "matched": [
+            "film:307298",
+            "film:49810",
+            "film:449442",
+            "film:11676",
+            "film:51981",
+            "film:404266",
+            "film:51068",
+            "film:51951",
+            "film:51698",
+            "film:73717",
+            "film:51595",
+            "film:112956",
+            "film:49299",
+            "film:48018",
+            "film:35421",
+            "film:41990",
+            "film:8922",
+            "film:1308587",
+            "film:28195",
+            "film:45273",
+            "film:31194",
+            "film:110671",
+            "film:51833"
+          ],
+          "missing": [
+            "film:53574",
+            "film:19619",
+            "film:51570",
+            "film:43015",
+            "film:51664",
+            "film:47012",
+            "film:330810",
+            "film:213878",
+            "film:51522",
+            "film:72964",
+            "film:85147",
+            "film:51155",
+            "film:45907",
+            "film:59711",
+            "film:460830",
+            "film:45214",
+            "film:42942",
+            "film:18627",
+            "film:30720",
+            "film:51389",
+            "film:309555",
+            "film:23383",
+            "film:8718",
+            "film:310401"
+          ],
+          "missingUid": 0,
+          "invalidDates": 0,
+          "generatedAt": "2026-11-28T03:38:42.989Z",
+          "rank": 6
+        },
+        {
+          "username": "zade",
+          "count": 18,
+          "percentage": 38.297872340425535,
+          "perfect": false,
+          "matched": [
+            "film:47012",
+            "film:330810",
+            "film:51155",
+            "film:73717",
+            "film:30720",
+            "film:51389",
+            "film:112956",
+            "film:49299",
+            "film:35421",
+            "film:41990",
+            "film:309555",
+            "film:23383",
+            "film:310401",
+            "film:1308587",
+            "film:45273",
+            "film:31194",
+            "film:110671",
+            "film:51833"
+          ],
+          "missing": [
+            "film:53574",
+            "film:19619",
+            "film:51570",
+            "film:43015",
+            "film:51664",
+            "film:307298",
+            "film:49810",
+            "film:213878",
+            "film:449442",
+            "film:51522",
+            "film:11676",
+            "film:72964",
+            "film:85147",
+            "film:51981",
+            "film:45907",
+            "film:404266",
+            "film:59711",
+            "film:460830",
+            "film:45214",
+            "film:51068",
+            "film:51951",
+            "film:51698",
+            "film:42942",
+            "film:18627",
+            "film:51595",
+            "film:48018",
+            "film:8718",
+            "film:8922",
+            "film:28195"
+          ],
+          "missingUid": 0,
+          "invalidDates": 0,
+          "generatedAt": "2026-11-28T03:40:11.388Z",
+          "rank": 7
+        },
+        {
+          "username": "Arjuna196",
+          "count": 4,
+          "percentage": 8.51063829787234,
+          "perfect": false,
+          "matched": [
+            "film:449442",
+            "film:1308587",
+            "film:28195",
+            "film:45273"
+          ],
+          "missing": [
+            "film:53574",
+            "film:19619",
+            "film:51570",
+            "film:43015",
+            "film:51664",
+            "film:47012",
+            "film:330810",
+            "film:307298",
+            "film:49810",
+            "film:213878",
+            "film:51522",
+            "film:11676",
+            "film:72964",
+            "film:85147",
+            "film:51981",
+            "film:51155",
+            "film:45907",
+            "film:404266",
+            "film:59711",
+            "film:460830",
+            "film:45214",
+            "film:51068",
+            "film:51951",
+            "film:51698",
+            "film:73717",
+            "film:42942",
+            "film:18627",
+            "film:30720",
+            "film:51389",
+            "film:51595",
+            "film:112956",
+            "film:49299",
+            "film:48018",
+            "film:35421",
+            "film:41990",
+            "film:309555",
+            "film:23383",
+            "film:8718",
+            "film:8922",
+            "film:310401",
+            "film:31194",
+            "film:110671",
+            "film:51833"
+          ],
+          "missingUid": 0,
+          "invalidDates": 0,
+          "generatedAt": "2026-11-28T03:39:33.171Z",
+          "rank": 8
+        }
+      ],
+      "byFilm": [
+        {
+          "position": 1,
+          "title": "Black God, White Devil",
+          "year": 1964,
+          "filmUid": "film:53574",
+          "lid": "2fmY",
+          "slug": "black-god-white-devil",
+          "url": "https://letterboxd.com/film/black-god-white-devil/",
+          "count": 1,
+          "percentage": 12.5,
+          "participants": [
+            "gabimac_"
+          ]
+        },
+        {
+          "position": 2,
+          "title": "Rubber",
+          "year": 2010,
+          "filmUid": "film:19619",
+          "lid": "P2m",
+          "slug": "rubber",
+          "url": "https://letterboxd.com/film/rubber/",
+          "count": 2,
+          "percentage": 25,
+          "participants": [
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 3,
+          "title": "Rashomon",
+          "year": 1950,
+          "filmUid": "film:51570",
+          "lid": "2a9K",
+          "slug": "rashomon",
+          "url": "https://letterboxd.com/film/rashomon/",
+          "count": 3,
+          "percentage": 37.5,
+          "participants": [
+            "pzv",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 4,
+          "title": "Harakiri",
+          "year": 1962,
+          "filmUid": "film:43015",
+          "lid": "1NTU",
+          "slug": "harakiri",
+          "url": "https://letterboxd.com/film/harakiri/",
+          "count": 2,
+          "percentage": 25,
+          "participants": [
+            "pzv",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 5,
+          "title": "Cube",
+          "year": 1997,
+          "filmUid": "film:51664",
+          "lid": "2aoU",
+          "slug": "cube",
+          "url": "https://letterboxd.com/film/cube/",
+          "count": 3,
+          "percentage": 37.5,
+          "participants": [
+            "pzv",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 6,
+          "title": "Christiane F.",
+          "year": 1981,
+          "filmUid": "film:47012",
+          "lid": "1YiA",
+          "slug": "christiane-f",
+          "url": "https://letterboxd.com/film/christiane-f/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "pzv",
+            "gabimac_",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 7,
+          "title": "Under the Silver Lake",
+          "year": 2018,
+          "filmUid": "film:330810",
+          "lid": "dSAs",
+          "slug": "under-the-silver-lake",
+          "url": "https://letterboxd.com/film/under-the-silver-lake/",
+          "count": 3,
+          "percentage": 37.5,
+          "participants": [
+            "pzv",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 8,
+          "title": "The Disaster Artist",
+          "year": 2017,
+          "filmUid": "film:307298",
+          "lid": "cTqc",
+          "slug": "the-disaster-artist",
+          "url": "https://letterboxd.com/film/the-disaster-artist/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 9,
+          "title": "Battle Royale",
+          "year": 2000,
+          "filmUid": "film:49810",
+          "lid": "25zS",
+          "slug": "battle-royale",
+          "url": "https://letterboxd.com/film/battle-royale/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 10,
+          "title": "Necropolis Symphony",
+          "year": 2014,
+          "filmUid": "film:213878",
+          "lid": "8Yos",
+          "slug": "necropolis-symphony",
+          "url": "https://letterboxd.com/film/necropolis-symphony/",
+          "count": 3,
+          "percentage": 37.5,
+          "participants": [
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 11,
+          "title": "Bodies Bodies Bodies",
+          "year": 2022,
+          "filmUid": "film:449442",
+          "lid": "iRcE",
+          "slug": "bodies-bodies-bodies",
+          "url": "https://letterboxd.com/film/bodies-bodies-bodies/",
+          "count": 3,
+          "percentage": 37.5,
+          "participants": [
+            "ruielv",
+            "unterk",
+            "Arjuna196"
+          ]
+        },
+        {
+          "position": 12,
+          "title": "Sunset Boulevard",
+          "year": 1950,
+          "filmUid": "film:51522",
+          "lid": "2a20",
+          "slug": "sunset-boulevard",
+          "url": "https://letterboxd.com/film/sunset-boulevard/",
+          "count": 3,
+          "percentage": 37.5,
+          "participants": [
+            "pzv",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 13,
+          "title": "Wax, or The Discovery of Television Among the Bees",
+          "year": 1991,
+          "filmUid": "film:11676",
+          "lid": "une",
+          "slug": "wax-or-the-discovery-of-television-among-the-bees",
+          "url": "https://letterboxd.com/film/wax-or-the-discovery-of-television-among-the-bees/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 14,
+          "title": "Twenty Years Later",
+          "year": 1984,
+          "filmUid": "film:72964",
+          "lid": "33Oo",
+          "slug": "twenty-years-later",
+          "url": "https://letterboxd.com/film/twenty-years-later/",
+          "count": 2,
+          "percentage": 25,
+          "participants": [
+            "foxdie_",
+            "gabimac_"
+          ]
+        },
+        {
+          "position": 15,
+          "title": "How Tasty Was My Little Frenchman",
+          "year": 1971,
+          "filmUid": "film:85147",
+          "lid": "3zvo",
+          "slug": "how-tasty-was-my-little-frenchman",
+          "url": "https://letterboxd.com/film/how-tasty-was-my-little-frenchman/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 16,
+          "title": "Brazil",
+          "year": 1985,
+          "filmUid": "film:51981",
+          "lid": "2be2",
+          "slug": "brazil",
+          "url": "https://letterboxd.com/film/brazil/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 17,
+          "title": "The Thing",
+          "year": 1982,
+          "filmUid": "film:51155",
+          "lid": "294O",
+          "slug": "the-thing",
+          "url": "https://letterboxd.com/film/the-thing/",
+          "count": 3,
+          "percentage": 37.5,
+          "participants": [
+            "pzv",
+            "unterk",
+            "zade"
+          ]
+        },
+        {
+          "position": 18,
+          "title": "Little Shop of Horrors",
+          "year": 1986,
+          "filmUid": "film:45907",
+          "lid": "1Vqm",
+          "slug": "little-shop-of-horrors",
+          "url": "https://letterboxd.com/film/little-shop-of-horrors/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "pzv",
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 19,
+          "title": "Uncut Gems",
+          "year": 2019,
+          "filmUid": "film:404266",
+          "lid": "gXGc",
+          "slug": "uncut-gems",
+          "url": "https://letterboxd.com/film/uncut-gems/",
+          "count": 5,
+          "percentage": 62.5,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "unterk",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 20,
+          "title": "The Man from the Future",
+          "year": 2011,
+          "filmUid": "film:59711",
+          "lid": "2vkO",
+          "slug": "the-man-from-the-future",
+          "url": "https://letterboxd.com/film/the-man-from-the-future/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "pzv",
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 21,
+          "title": "Portrait of a Lady on Fire",
+          "year": 2019,
+          "filmUid": "film:460830",
+          "lid": "jkPq",
+          "slug": "portrait-of-a-lady-on-fire",
+          "url": "https://letterboxd.com/film/portrait-of-a-lady-on-fire/",
+          "count": 3,
+          "percentage": 37.5,
+          "participants": [
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 22,
+          "title": "Tropical Malady",
+          "year": 2004,
+          "filmUid": "film:45214",
+          "lid": "1TCA",
+          "slug": "tropical-malady",
+          "url": "https://letterboxd.com/film/tropical-malady/",
+          "count": 5,
+          "percentage": 62.5,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 23,
+          "title": "Y Tu Mamá También",
+          "year": 2001,
+          "filmUid": "film:51068",
+          "lid": "28QM",
+          "slug": "y-tu-mama-tambien",
+          "url": "https://letterboxd.com/film/y-tu-mama-tambien/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 24,
+          "title": "All About My Mother",
+          "year": 1999,
+          "filmUid": "film:51951",
+          "lid": "2b9c",
+          "slug": "all-about-my-mother",
+          "url": "https://letterboxd.com/film/all-about-my-mother/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 25,
+          "title": "A Fistful of Dollars",
+          "year": 1964,
+          "filmUid": "film:51698",
+          "lid": "2auo",
+          "slug": "a-fistful-of-dollars",
+          "url": "https://letterboxd.com/film/a-fistful-of-dollars/",
+          "count": 3,
+          "percentage": 37.5,
+          "participants": [
+            "pzv",
+            "ruielv",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 26,
+          "title": "Sambizanga",
+          "year": 1972,
+          "filmUid": "film:73717",
+          "lid": "35LQ",
+          "slug": "sambizanga",
+          "url": "https://letterboxd.com/film/sambizanga/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "pzv",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 27,
+          "title": "Beau Travail",
+          "year": 1999,
+          "filmUid": "film:42942",
+          "lid": "1NI8",
+          "slug": "beau-travail",
+          "url": "https://letterboxd.com/film/beau-travail/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "pzv",
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 28,
+          "title": "Incendies",
+          "year": 2010,
+          "filmUid": "film:18627",
+          "lid": "Msm",
+          "slug": "incendies",
+          "url": "https://letterboxd.com/film/incendies/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "pzv",
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 29,
+          "title": "I Am Cuba",
+          "year": 1964,
+          "filmUid": "film:30720",
+          "lid": "1hUQ",
+          "slug": "i-am-cuba",
+          "url": "https://letterboxd.com/film/i-am-cuba/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 30,
+          "title": "Braindead",
+          "year": 1992,
+          "filmUid": "film:51389",
+          "lid": "29Gy",
+          "slug": "braindead-1992",
+          "url": "https://letterboxd.com/film/braindead-1992/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 31,
+          "title": "Ed Wood",
+          "year": 1994,
+          "filmUid": "film:51595",
+          "lid": "2adM",
+          "slug": "ed-wood",
+          "url": "https://letterboxd.com/film/ed-wood/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 32,
+          "title": "The Tale of The Princess Kaguya",
+          "year": 2013,
+          "filmUid": "film:112956",
+          "lid": "4JQI",
+          "slug": "the-tale-of-the-princess-kaguya",
+          "url": "https://letterboxd.com/film/the-tale-of-the-princess-kaguya/",
+          "count": 5,
+          "percentage": 62.5,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 33,
+          "title": "Friday the 13th",
+          "year": 1980,
+          "filmUid": "film:49299",
+          "lid": "24fs",
+          "slug": "friday-the-13th",
+          "url": "https://letterboxd.com/film/friday-the-13th/",
+          "count": 7,
+          "percentage": 87.5,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 34,
+          "title": "Speed Racer",
+          "year": 2008,
+          "filmUid": "film:48018",
+          "lid": "20UQ",
+          "slug": "speed-racer",
+          "url": "https://letterboxd.com/film/speed-racer/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 35,
+          "title": "The Color of Pomegranates",
+          "year": 1969,
+          "filmUid": "film:35421",
+          "lid": "1u94",
+          "slug": "the-color-of-pomegranates",
+          "url": "https://letterboxd.com/film/the-color-of-pomegranates/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "gabimac_",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 36,
+          "title": "Angel's Egg",
+          "year": 1985,
+          "filmUid": "film:41990",
+          "lid": "1LeA",
+          "slug": "angels-egg",
+          "url": "https://letterboxd.com/film/angels-egg/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "gabimac_",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 37,
+          "title": "The Love Witch",
+          "year": 2016,
+          "filmUid": "film:309555",
+          "lid": "cZie",
+          "slug": "the-love-witch",
+          "url": "https://letterboxd.com/film/the-love-witch/",
+          "count": 5,
+          "percentage": 62.5,
+          "participants": [
+            "pzv",
+            "unterk",
+            "gabimac_",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 38,
+          "title": "3 Women",
+          "year": 1977,
+          "filmUid": "film:23383",
+          "lid": "YPs",
+          "slug": "3-women",
+          "url": "https://letterboxd.com/film/3-women/",
+          "count": 4,
+          "percentage": 50,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 39,
+          "title": "The House with Laughing Windows",
+          "year": 1976,
+          "filmUid": "film:8718",
+          "lid": "mG8",
+          "slug": "the-house-with-laughing-windows",
+          "url": "https://letterboxd.com/film/the-house-with-laughing-windows/",
+          "count": 3,
+          "percentage": 37.5,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 40,
+          "title": "Viy",
+          "year": 1967,
+          "filmUid": "film:8922",
+          "lid": "nd2",
+          "slug": "viy",
+          "url": "https://letterboxd.com/film/viy/",
+          "count": 5,
+          "percentage": 62.5,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "unterk",
+            "PrinceOfUnivers"
+          ]
+        },
+        {
+          "position": 41,
+          "title": "Under the Shadow",
+          "year": 2016,
+          "filmUid": "film:310401",
+          "lid": "d1uG",
+          "slug": "under-the-shadow",
+          "url": "https://letterboxd.com/film/under-the-shadow/",
+          "count": 3,
+          "percentage": 37.5,
+          "participants": [
+            "foxdie_",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 42,
+          "title": "Hokum",
+          "year": 2026,
+          "filmUid": "film:1308587",
+          "lid": "SUeq",
+          "slug": "hokum",
+          "url": "https://letterboxd.com/film/hokum/",
+          "count": 8,
+          "percentage": 100,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "Arjuna196",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 43,
+          "title": "Cure",
+          "year": 1997,
+          "filmUid": "film:28195",
+          "lid": "1blA",
+          "slug": "cure",
+          "url": "https://letterboxd.com/film/cure/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "Arjuna196"
+          ]
+        },
+        {
+          "position": 44,
+          "title": "Jason X",
+          "year": 2001,
+          "filmUid": "film:45273",
+          "lid": "1TM6",
+          "slug": "jason-x",
+          "url": "https://letterboxd.com/film/jason-x/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "pzv",
+            "ruielv",
+            "unterk",
+            "gabimac_",
+            "Arjuna196",
+            "zade"
+          ]
+        },
+        {
+          "position": 45,
+          "title": "Eyes Without a Face",
+          "year": 1960,
+          "filmUid": "film:31194",
+          "lid": "1j9i",
+          "slug": "eyes-without-a-face",
+          "url": "https://letterboxd.com/film/eyes-without-a-face/",
+          "count": 6,
+          "percentage": 75,
+          "participants": [
+            "pzv",
+            "foxdie_",
+            "ruielv",
+            "unterk",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 46,
+          "title": "Rio, 100 Degrees F°",
+          "year": 1955,
+          "filmUid": "film:110671",
+          "lid": "4DUa",
+          "slug": "rio-100-degrees-f",
+          "url": "https://letterboxd.com/film/rio-100-degrees-f/",
+          "count": 5,
+          "percentage": 62.5,
+          "participants": [
+            "pzv",
+            "ruielv",
+            "unterk",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        },
+        {
+          "position": 47,
+          "title": "Rebecca",
+          "year": 1940,
+          "filmUid": "film:51833",
+          "lid": "2aQa",
+          "slug": "rebecca",
+          "url": "https://letterboxd.com/film/rebecca/",
+          "count": 5,
+          "percentage": 62.5,
+          "participants": [
+            "foxdie_",
+            "ruielv",
+            "gabimac_",
+            "PrinceOfUnivers",
+            "zade"
+          ]
+        }
+      ],
+      "matrix": {
+        "members": [
+          "pzv",
+          "foxdie_",
+          "ruielv",
+          "unterk",
+          "gabimac_",
+          "Arjuna196",
+          "PrinceOfUnivers",
+          "zade"
+        ],
+        "filmUids": [
+          "film:53574",
+          "film:19619",
+          "film:51570",
+          "film:43015",
+          "film:51664",
+          "film:47012",
+          "film:330810",
+          "film:307298",
+          "film:49810",
+          "film:213878",
+          "film:449442",
+          "film:51522",
+          "film:11676",
+          "film:72964",
+          "film:85147",
+          "film:51981",
+          "film:51155",
+          "film:45907",
+          "film:404266",
+          "film:59711",
+          "film:460830",
+          "film:45214",
+          "film:51068",
+          "film:51951",
+          "film:51698",
+          "film:73717",
+          "film:42942",
+          "film:18627",
+          "film:30720",
+          "film:51389",
+          "film:51595",
+          "film:112956",
+          "film:49299",
+          "film:48018",
+          "film:35421",
+          "film:41990",
+          "film:309555",
+          "film:23383",
+          "film:8718",
+          "film:8922",
+          "film:310401",
+          "film:1308587",
+          "film:28195",
+          "film:45273",
+          "film:31194",
+          "film:110671",
+          "film:51833"
+        ],
+        "values": [
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      "monthly": [
+        {
+          "month": "2026-01",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 1
+            },
+            {
+              "username": "foxdie_",
+              "count": 0
+            },
+            {
+              "username": "ruielv",
+              "count": 0
+            },
+            {
+              "username": "unterk",
+              "count": 0
+            },
+            {
+              "username": "gabimac_",
+              "count": 3
+            },
+            {
+              "username": "Arjuna196",
+              "count": 0
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 2
+            },
+            {
+              "username": "zade",
+              "count": 0
+            }
+          ],
+          "total": 6
+        },
+        {
+          "month": "2026-02",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 5
+            },
+            {
+              "username": "foxdie_",
+              "count": 0
+            },
+            {
+              "username": "ruielv",
+              "count": 0
+            },
+            {
+              "username": "unterk",
+              "count": 0
+            },
+            {
+              "username": "gabimac_",
+              "count": 5
+            },
+            {
+              "username": "Arjuna196",
+              "count": 0
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 5
+            },
+            {
+              "username": "zade",
+              "count": 1
+            }
+          ],
+          "total": 16
+        },
+        {
+          "month": "2026-03",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 6
+            },
+            {
+              "username": "foxdie_",
+              "count": 1
+            },
+            {
+              "username": "ruielv",
+              "count": 3
+            },
+            {
+              "username": "unterk",
+              "count": 4
+            },
+            {
+              "username": "gabimac_",
+              "count": 8
+            },
+            {
+              "username": "Arjuna196",
+              "count": 1
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 9
+            },
+            {
+              "username": "zade",
+              "count": 2
+            }
+          ],
+          "total": 34
+        },
+        {
+          "month": "2026-04",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 9
+            },
+            {
+              "username": "foxdie_",
+              "count": 4
+            },
+            {
+              "username": "ruielv",
+              "count": 4
+            },
+            {
+              "username": "unterk",
+              "count": 4
+            },
+            {
+              "username": "gabimac_",
+              "count": 10
+            },
+            {
+              "username": "Arjuna196",
+              "count": 1
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 12
+            },
+            {
+              "username": "zade",
+              "count": 2
+            }
+          ],
+          "total": 46
+        },
+        {
+          "month": "2026-05",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 14
+            },
+            {
+              "username": "foxdie_",
+              "count": 6
+            },
+            {
+              "username": "ruielv",
+              "count": 6
+            },
+            {
+              "username": "unterk",
+              "count": 9
+            },
+            {
+              "username": "gabimac_",
+              "count": 14
+            },
+            {
+              "username": "Arjuna196",
+              "count": 1
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 17
+            },
+            {
+              "username": "zade",
+              "count": 2
+            }
+          ],
+          "total": 69
+        },
+        {
+          "month": "2026-06",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 16
+            },
+            {
+              "username": "foxdie_",
+              "count": 8
+            },
+            {
+              "username": "ruielv",
+              "count": 7
+            },
+            {
+              "username": "unterk",
+              "count": 12
+            },
+            {
+              "username": "gabimac_",
+              "count": 16
+            },
+            {
+              "username": "Arjuna196",
+              "count": 1
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 20
+            },
+            {
+              "username": "zade",
+              "count": 2
+            }
+          ],
+          "total": 82
+        },
+        {
+          "month": "2026-07",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 19
+            },
+            {
+              "username": "foxdie_",
+              "count": 8
+            },
+            {
+              "username": "ruielv",
+              "count": 10
+            },
+            {
+              "username": "unterk",
+              "count": 15
+            },
+            {
+              "username": "gabimac_",
+              "count": 19
+            },
+            {
+              "username": "Arjuna196",
+              "count": 1
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 24
+            },
+            {
+              "username": "zade",
+              "count": 3
+            }
+          ],
+          "total": 99
+        },
+        {
+          "month": "2026-08",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 23
+            },
+            {
+              "username": "foxdie_",
+              "count": 11
+            },
+            {
+              "username": "ruielv",
+              "count": 12
+            },
+            {
+              "username": "unterk",
+              "count": 16
+            },
+            {
+              "username": "gabimac_",
+              "count": 21
+            },
+            {
+              "username": "Arjuna196",
+              "count": 1
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 28
+            },
+            {
+              "username": "zade",
+              "count": 7
+            }
+          ],
+          "total": 119
+        },
+        {
+          "month": "2026-09",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 28
+            },
+            {
+              "username": "foxdie_",
+              "count": 16
+            },
+            {
+              "username": "ruielv",
+              "count": 16
+            },
+            {
+              "username": "unterk",
+              "count": 17
+            },
+            {
+              "username": "gabimac_",
+              "count": 24
+            },
+            {
+              "username": "Arjuna196",
+              "count": 1
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 32
+            },
+            {
+              "username": "zade",
+              "count": 10
+            }
+          ],
+          "total": 144
+        },
+        {
+          "month": "2026-10",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 32
+            },
+            {
+              "username": "foxdie_",
+              "count": 20
+            },
+            {
+              "username": "ruielv",
+              "count": 17
+            },
+            {
+              "username": "unterk",
+              "count": 19
+            },
+            {
+              "username": "gabimac_",
+              "count": 25
+            },
+            {
+              "username": "Arjuna196",
+              "count": 1
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 37
+            },
+            {
+              "username": "zade",
+              "count": 13
+            }
+          ],
+          "total": 164
+        },
+        {
+          "month": "2026-11",
+          "members": [
+            {
+              "username": "pzv",
+              "count": 37
+            },
+            {
+              "username": "foxdie_",
+              "count": 24
+            },
+            {
+              "username": "ruielv",
+              "count": 23
+            },
+            {
+              "username": "unterk",
+              "count": 24
+            },
+            {
+              "username": "gabimac_",
+              "count": 29
+            },
+            {
+              "username": "Arjuna196",
+              "count": 4
+            },
+            {
+              "username": "PrinceOfUnivers",
+              "count": 41
+            },
+            {
+              "username": "zade",
+              "count": 18
+            }
+          ],
+          "total": 200
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "from": 2025,
+      "to": 2026,
+      "members": [
+        {
+          "username": "pzv",
+          "fromCount": 34,
+          "toCount": 37,
+          "countChange": 3,
+          "percentagePointChange": 12.056737588652481,
+          "rankChange": 0
+        },
+        {
+          "username": "foxdie_",
+          "fromCount": 24,
+          "toCount": 24,
+          "countChange": 0,
+          "percentagePointChange": 4.005006257822274,
+          "rankChange": 3
+        },
+        {
+          "username": "ruielv",
+          "fromCount": 28,
+          "toCount": 23,
+          "countChange": -5,
+          "percentagePointChange": -5.965790571547764,
+          "rankChange": -2
+        },
+        {
+          "username": "unterk",
+          "fromCount": 32,
+          "toCount": 24,
+          "countChange": -8,
+          "percentagePointChange": -11.681268251981642,
+          "rankChange": -1
+        },
+        {
+          "username": "gabimac_",
+          "fromCount": 36,
+          "toCount": 29,
+          "countChange": -7,
+          "percentagePointChange": -8.886107634543187,
+          "rankChange": -2
+        },
+        {
+          "username": "Arjuna196",
+          "fromCount": 26,
+          "toCount": 4,
+          "countChange": -22,
+          "percentagePointChange": -42.4697538589904,
+          "rankChange": -2
+        },
+        {
+          "username": "PrinceOfUnivers",
+          "fromCount": 22,
+          "toCount": 41,
+          "countChange": 19,
+          "percentagePointChange": 44.0967876512307,
+          "rankChange": 7
+        },
+        {
+          "username": "zade",
+          "fromCount": 28,
+          "toCount": 18,
+          "countChange": -10,
+          "percentagePointChange": -16.604088443888187,
+          "rankChange": -3
+        }
+      ]
+    }
+  ]
+}

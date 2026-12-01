@@ -1,0 +1,52 @@
+import assert from 'node:assert/strict';
+import {spawn} from 'node:child_process';
+import {mkdir} from 'node:fs/promises';
+import puppeteer from 'puppeteer';
+
+const port=8765;
+const server=spawn('python3',['-m','http.server',String(port),'--bind','127.0.0.1','--directory','_site'],{stdio:'ignore'});
+let browser;
+try {
+  const base='http://127.0.0.1:'+port;
+  for(let i=0;i<50;i++){
+    try{if((await fetch(base+'/clube.html')).ok)break;}catch{}
+    await new Promise(r=>setTimeout(r,200));
+  }
+  browser=await puppeteer.launch({headless:true,args:['--no-sandbox','--disable-setuid-sandbox']});
+  const page=await browser.newPage(),errors=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  page.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url());});
+  await page.setViewport({width:1440,height:1000});
+  await page.goto(base+'/clube.html',{waitUntil:'networkidle0'});
+  await page.waitForFunction(()=>document.querySelector('#status').textContent==='Dados carregados.');
+  const chartIds=['ranking','participation-time','histogram','boxplot','scatter','jaccard','pearson','difference','consensus','categories','diversity-members','diversity-scopes','category-similarity','frequency','diversity-time','category-time'];
+  const inspect=()=>page.evaluate(ids=>({kpis:document.querySelector('#kpis').children.length,charts:ids.map(id=>[id,document.getElementById(id).children.length]),invalid:[...document.querySelectorAll('#dashboard svg *')].some(e=>[...e.attributes].some(a=>['x','y','cx','cy','width','height','points','d'].includes(a.name)&&/NaN|Infinity/.test(a.value))),overflow:document.documentElement.scrollWidth>innerWidth+2}),chartIds);
+  const check=async()=>{const s=await inspect();assert.equal(s.kpis,4);assert.ok(s.charts.every(([,n])=>n>0),JSON.stringify(s.charts));assert.equal(s.invalid,false);assert.equal(s.overflow,false);};
+  await check();
+  assert.ok(await page.$('#scatter svg circle'),'Scatter must contain real data points');
+  await mkdir('preview-screenshots',{recursive:true});
+  await page.screenshot({path:'preview-screenshots/desktop-dark.png',fullPage:true});
+  const seasons=await page.$$eval('#season option',a=>a.map(e=>e.value));
+  for(const season of seasons){
+    await page.select('#season',season);
+    const scopes=await page.$$eval('#scope option',a=>a.map(e=>e.value));
+    for(const scope of scopes){
+      await page.select('#scope',scope);
+      const members=await page.$$eval('#member option',a=>a.map(e=>e.value));
+      for(const member of members){
+        await page.select('#member',member);
+        for(const category of ['directors','productionCountries','genres']){await page.select('#category',category);await check();}
+      }
+    }
+  }
+  await page.select('#season',seasons.at(-1));await page.select('#member','all');
+  await page.click('#theme');
+  assert.equal(await page.$eval('html',e=>e.dataset.theme),'light');
+  await check();
+  await page.screenshot({path:'preview-screenshots/desktop-light.png',fullPage:true});
+  await page.setViewport({width:390,height:844,isMobile:true,deviceScaleFactor:1});
+  await check();
+  await page.screenshot({path:'preview-screenshots/mobile-light.png',fullPage:true});
+  assert.deepEqual(errors,[]);
+  console.log('Dashboard: all available season/scope/member/category combinations, both themes and mobile viewport passed.');
+}finally{try{await browser?.close();}finally{server.kill();}}

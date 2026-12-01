@@ -16,7 +16,9 @@
     "test:py": "python3 -B -m unittest discover -s tests -v",
     "clube:collect-lists": "node scripts/collect-clube-lists.mjs",
     "clube:analyze": "node scripts/analyze-clube.mjs",
-    "test:clube": "node --test tests/clube-*.test.js"
+    "test:clube": "node --test tests/clube-*.test.js",
+    "clube:enrich": "node scripts/enrich-clube.mjs",
+    "clube:tmdb-check": "node scripts/enrich-clube.mjs --check"
   },
   "keywords": [
     "letterboxd",

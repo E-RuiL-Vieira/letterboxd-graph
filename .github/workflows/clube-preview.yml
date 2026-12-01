@@ -11,6 +11,8 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  pages: write
+  id-token: write
 concurrency:
   group: clube-preview-${{ github.ref }}
   cancel-in-progress: true
@@ -50,3 +52,37 @@ jobs:
           path: preview-screenshots/
           retention-days: 14
           if-no-files-found: warn
+
+  publish:
+    needs: preview
+    if: github.ref == 'refs/heads/feat/clube-dashboard'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}clube-preview/
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22.12'
+      - run: npm ci --ignore-scripts
+      - uses: actions/configure-pages@v5
+        id: pages
+      - name: Build unchanged production site
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+        run: node scripts/build-site.mjs
+      - uses: actions/download-artifact@v4
+        with:
+          name: clube-preview
+          path: _site/clube-preview
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
+        id: deployment

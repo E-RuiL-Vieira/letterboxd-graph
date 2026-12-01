@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-01T23:25:04.653Z",
+  "missingUid": 0,
+  "total": 2096,
+  "counts": {
+    "matched": 1809,
+    "ambiguous": 143,
+    "unmatched": 144,
+    "skipped": 0,
+    "error": 0,
+    "stale": 0
+  },
+  "coverage": 0.8630725190839694,
+  "fieldCoverage": {
+    "directors": 1777,
+    "productionCountries": 1802,
+    "genres": 1805,
+    "originalLanguage": 1809,
+    "runtimeMinutes": 1774,
+    "popularity": 1809
+  },
+  "reused": 0,
+  "failed": 0
+}

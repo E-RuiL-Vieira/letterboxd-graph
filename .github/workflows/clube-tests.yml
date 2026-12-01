@@ -1,7 +1,16 @@
 name: Clube tests
 on:
+  push:
+    branches: [feat/clube-dashboard]
+    paths:
+      - 'site/**'
+      - 'scripts/**'
+      - 'src/**'
+      - 'tests/**'
+      - '.github/workflows/clube-tests.yml'
   pull_request:
     paths:
+      - 'site/**'
       - 'src/**'
       - 'scripts/**'
       - 'tests/**'

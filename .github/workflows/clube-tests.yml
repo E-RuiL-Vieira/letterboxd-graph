@@ -25,3 +25,7 @@ jobs:
       - run: python3 -m pip install curl_cffi==0.14.0
       - run: npm test
       - run: npm run clube:analyze
+      - run: node scripts/statistics-clube.mjs
+      - run: node --check site/clube.js
+      - run: npm run build:site
+      - run: test -s _site/clube-data/statistics.json && test -s _site/clube-data/participation.json && test -s _site/clube.html

@@ -1,0 +1,11 @@
+import {readMembers} from './read-clube-members.mjs';
+import {readSeasons,readJson,seasonFile,dataDir,writeJson} from '../src/clube/config.js';
+import {analyzeStatistics} from '../src/clube/statistics.js';
+const members=readMembers();
+const seasons=readSeasons().map(s=>readJson(seasonFile(s.year)));
+const diaries=Object.fromEntries(members.map(u=>[u,readJson(new URL('../images/members/'+u+'/letterboxd-data.json',import.meta.url))]));
+const cache=readJson(new URL('tmdb-cache.json',dataDir));
+if(cache.schemaVersion!==1||!cache.entries)throw new Error('Invalid TMDB cache');
+const result=analyzeStatistics(seasons,members,diaries,cache.entries);
+writeJson(new URL('statistics.json',dataDir),{...result,sourceCacheGeneratedAt:cache.generatedAt,diarySnapshots:Object.fromEntries(members.map(u=>[u,diaries[u].generatedAt]))});
+console.log('Statistics generated for '+members.length+' members and '+seasons.length+' seasons');

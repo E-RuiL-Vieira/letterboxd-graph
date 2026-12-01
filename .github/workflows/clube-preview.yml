@@ -32,7 +32,8 @@ jobs:
         run: |
           mkdir -p clube-preview
           cp _site/clube.html clube-preview/index.html
-          cp _site/clube.html _site/clube.js _site/clube.css _site/styles.css _site/favicon.svg clube-preview/
+          sed -i 's|href="index.html"|href="../"|' clube-preview/index.html
+          cp _site/clube.html _site/clube.js _site/clube-statistics.js _site/clube.css _site/styles.css _site/favicon.svg clube-preview/
           cp -r _site/fonts _site/clube-data clube-preview/
       - uses: actions/upload-artifact@v4
         with:

@@ -842,3 +842,11 @@ Not affiliated with, endorsed by, or connected to Letterboxd. It reads public
 profile pages, so it depends on their markup and can break when that changes. Be
 considerate with `scope: all` on a large diary — it is one request per 50 entries
 against someone else's servers.
+
+## Clube do Filme — integrantes
+
+Edite [`clube-members.txt`](clube-members.txt) na raiz do repositório, com um username do Letterboxd por linha (sem `@` ou URL). Linhas vazias e comentários iniciados por `#` são ignorados. Nomes duplicados ou inválidos, arquivo ausente ou lista vazia interrompem a coleta. Preserve a capitalização dos nomes já cadastrados para manter seus diretórios.
+
+Depois de salvar o arquivo na branch desejada, abra **Actions → Collect Clube do Filme → Run workflow**, selecione essa mesma branch e execute. A coleta lê a lista a cada execução. Remover um integrante da lista impede novas coletas dele, mas não apaga os dados históricos em `images/members/`.
+
+Para verificar a configuração localmente: `node scripts/read-clube-members.mjs`. Para executar os testes específicos: `node --test tests/clube-members.test.js`.

@@ -38,16 +38,10 @@ jobs:
           set -uo pipefail
           mkdir -p images/members
 
-          users=(
-            pzv
-            foxdie_
-            ruielv
-            unterk
-            gabimac_
-            Arjuna196
-            PrinceOfUnivers
-            zade
-          )
+          if ! member_list=$(node scripts/read-clube-members.mjs); then
+            exit 1
+          fi
+          mapfile -t users <<< "$member_list"
 
           failed=()
 
@@ -67,7 +61,7 @@ jobs:
           echo "failed_users=${failed[*]}" >> "$GITHUB_OUTPUT"
 
       - name: Commit datasets
-        if: always()
+        if: always() && steps.collect.outcome == 'success'
         shell: bash
         run: |
           git config user.name 'github-actions[bot]'

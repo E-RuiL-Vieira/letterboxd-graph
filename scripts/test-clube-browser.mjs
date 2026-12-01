@@ -40,6 +40,18 @@ try {
     }
   }
   await page.select('#season',seasons.at(-1));await page.select('#member','all');
+  const before=await page.$eval('#kpis strong',e=>e.textContent);
+  for(const id of ['decade','director','country','genre']){
+    const values=await page.$eval('#'+id+' option',a=>a.map(e=>e.value));
+    assert.ok(values.length>1,'No options for '+id);
+    await page.select('#'+id,values[1]);await check();
+    await page.click('#reset-advanced');await check();
+    assert.equal(await page.$eval('#kpis strong',e=>e.textContent),before);
+  }
+  const decade=await page.$eval('#decade option:nth-child(2)',e=>e.value);
+  const genre=await page.$eval('#genre option:nth-child(2)',e=>e.value);
+  await page.select('#decade',decade);await page.select('#genre',genre);await check();
+  await page.click('#reset-advanced');await check();
   await page.click('#theme');
   assert.equal(await page.$eval('html',e=>e.dataset.theme),'light');
   await check();

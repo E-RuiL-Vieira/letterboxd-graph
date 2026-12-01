@@ -44,7 +44,12 @@ try {
   assert.equal(await page.$eval('html',e=>e.dataset.theme),'light');
   await check();
   await page.screenshot({path:'preview-screenshots/desktop-light.png',fullPage:true});
-  await page.setViewport({width:390,height:844,isMobile:true,deviceScaleFactor:1});
+  await page.setViewport({width:390,height:844,isMobile:true,deviceScaleFactor:1,hasTouch:true});
+  // Changing mobile emulation can reload the document; explicitly navigate and wait for data.
+  await page.goto(base+'/clube.html',{waitUntil:'networkidle0'});
+  await page.waitForFunction(()=>document.querySelector('#status')?.textContent==='Dados carregados.' && document.querySelector('#kpis')?.children.length===4);
+  if(await page.$eval('html',e=>e.dataset.theme)!=='light') await page.click('#theme');
+  assert.equal(await page.$eval('html',e=>e.dataset.theme),'light');
   await check();
   await page.screenshot({path:'preview-screenshots/mobile-light.png',fullPage:true});
   assert.deepEqual(errors,[]);

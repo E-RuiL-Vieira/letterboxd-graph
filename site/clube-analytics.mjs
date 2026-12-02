@@ -127,3 +127,55 @@ export function analyzeDiscoveries(input,season,scope,match=()=>true,selected='a
   }
   return {overall:Object.fromEntries(fields.map(f=>[f,finish(overall[f])])),members:Object.fromEntries(input.members.map(u=>[u,Object.fromEntries(fields.map(f=>[f,finish(byMember[u][f])]))])),monthly:[...monthly].sort(([a],[b])=>a.localeCompare(b)).map(([month,p])=>({month,...Object.fromEntries(fields.map(f=>[f,finish(p[f])]))}))};
 }
+
+// Phase 7.5: compare equally long calendar windows around a configurable reference.
+// Each member contributes one film per period; group aggregates weight members equally.
+const comparisonFields=['directors','productionCountries','genres','decades'];
+const isoDate=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)&&Number.isFinite(Date.parse(v))&&new Date(Date.parse(v)).toISOString().slice(0,10)===v;
+function shiftDays(date,days){return new Date(Date.parse(date)+days*86400000).toISOString().slice(0,10);}
+function comparisonProfile(films,entries,field){
+  const counts=new Map();let covered=0;
+  for(const r of films){
+    const y=year(r),e=entries[r.filmUid];
+    const tags=field==='decades'?(y===null?[]:[{id:String(Math.floor(y/10)*10),name:Math.floor(y/10)*10+'s'}]):e?.status==='matched'?(e.metadata?.[field]??[]):[];
+    const unique=new Map(tags.filter(t=>t.id!=null||t.code!=null).map(t=>[String(t.id??t.code),t]));
+    if(!unique.size)continue;
+    covered++;
+    for(const [id,t] of unique){const old=counts.get(id)??{id,name:t.name??id,weight:0};old.weight+=1/unique.size;counts.set(id,old);}
+  }
+  const categories=[...counts.values()].map(t=>({...t,share:t.weight/covered})).sort((a,b)=>b.share-a.share||a.id.localeCompare(b.id));
+  return {covered,total:films.length,coverage:films.length?covered/films.length:null,diversity:covered?Math.exp(-categories.reduce((s,t)=>s+t.share*Math.log(t.share),0)):null,categories};
+}
+function comparisonSummary(rows,entries){
+  const films=[...latest(rows).values()],ys=films.map(year).filter(v=>v!==null).sort((a,b)=>a-b),ratings=films.filter(rated).map(r=>r.rating);
+  return {viewings:rows.length,films:films.length,rated:ratings.length,meanRating:mean(ratings),yearCount:ys.length,medianYear:ys.length?(ys[Math.floor((ys.length-1)/2)]+ys[Math.ceil((ys.length-1)/2)])/2:null,profiles:Object.fromEntries(comparisonFields.map(f=>[f,comparisonProfile(films,entries,f)]))};
+}
+export function analyzeBeforeAfter(input,{cutoff,days=365,minFilms=20,match=()=>true,selected='all'}={}){
+  const earliest=Math.min(...input.seasons.map(s=>Number(s.year)).filter(y=>Number.isInteger(y)&&y>=1000&&y<=9998));
+  const reference=cutoff??(Number.isFinite(earliest)?String(earliest)+'-01-01':null);
+  if(!isoDate(reference)||!Number.isInteger(days)||days<1||days>3650||!Number.isInteger(minFilms)||minFilms<1)return {valid:false};
+  const start=shiftDays(reference,-days),end=shiftDays(reference,days);
+  const history=selectRows(input,'all','allTime'),names=input.members.filter(u=>selected==='all'||selected===u);
+  const memberRows=group(history,r=>r.username);
+  const members=names.map(username=>{
+    const all=memberRows.get(username)??[],rows=all.filter(match),dates=all.map(r=>r.date).sort();
+    const before=comparisonSummary(rows.filter(r=>r.date>=start&&r.date<reference),input.entries);
+    const after=comparisonSummary(rows.filter(r=>r.date>=reference&&r.date<end),input.entries);
+    return {username,before,after,firstDate:dates[0]??null,lastDate:dates.at(-1)??null,spansWindows:!!dates.length&&dates[0]<=start&&dates.at(-1)>=shiftDays(end,-1)};
+  });
+  const fields=Object.fromEntries(comparisonFields.map(field=>{
+    const eligible=members.filter(m=>m.before.profiles[field].covered>=minFilms&&m.after.profiles[field].covered>=minFilms);
+    const combined=side=>{
+      const counts=new Map();
+      for(const m of eligible)for(const t of m[side].profiles[field].categories){
+        const old=counts.get(t.id)??{id:t.id,name:t.name,share:0};old.share+=t.share/eligible.length;counts.set(t.id,old);
+      }
+      return {diversity:mean(eligible.map(m=>m[side].profiles[field].diversity)),coverage:mean(eligible.map(m=>m[side].profiles[field].coverage)),categories:[...counts.values()]};
+    };
+    const before=combined('before'),after=combined('after'),a=new Map(before.categories.map(t=>[t.id,t])),b=new Map(after.categories.map(t=>[t.id,t]));
+    const categories=[...new Set([...a.keys(),...b.keys()])].map(id=>({id,name:(a.get(id)??b.get(id)).name,before:a.get(id)?.share??0,after:b.get(id)?.share??0})).sort((x,y)=>Math.abs(y.after-y.before)-Math.abs(x.after-x.before)||x.id.localeCompare(y.id));
+    return [field,{eligible:eligible.map(m=>m.username),before,after,categories,shift:eligible.length?categories.reduce((s,t)=>s+Math.abs(t.after-t.before),0)/2:null}];
+  }));
+  const paired=key=>{const e=members.filter(m=>m.before[key==='meanRating'?'rated':'yearCount']>=minFilms&&m.after[key==='meanRating'?'rated':'yearCount']>=minFilms);return {eligible:e.map(m=>m.username),before:mean(e.map(m=>m.before[key])),after:mean(e.map(m=>m.after[key]))};};
+  return {valid:true,reference,start,end,lastBefore:shiftDays(reference,-1),lastAfter:shiftDays(end,-1),days,minFilms,members,fields,ratings:paired('meanRating'),years:paired('medianYear')};
+}

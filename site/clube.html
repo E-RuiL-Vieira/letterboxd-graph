@@ -6,7 +6,7 @@
 <div id="status" role="status" aria-live="polite">Carregando dados…</div>
 <section id="dashboard" hidden>
 <div class="club-filters"><label>Temporada<select id="season"></select></label><label>Escopo<select id="scope"></select></label><label>Integrante<select id="member"></select></label><label>Categoria<select id="category"><option value="directors">Diretores</option><option value="productionCountries">Países</option><option value="genres">Gêneros</option></select></label></div>
-<details class="club-advanced" open><summary>Filtros avançados</summary><div class="club-filters"><label>Década de lançamento<select id="decade"></select></label><label>Diretor<select id="director"></select></label><label>País<select id="country"></select></label><label>Gênero<select id="genre"></select></label></div><button id="reset-advanced" type="button">Limpar filtros</button></details><nav class="club-nav" aria-label="Análises"><a href="#participacao">Participação</a><a href="#notas">Notas</a><a href="#similaridade">Similaridade</a><a href="#diversidade">Diversidade</a><a href="#tempo">Evolução</a><a href="#perfil">Perfis</a><a href="#afinidades">Afinidades</a></nav>
+<details class="club-advanced" open><summary>Filtros avançados</summary><div class="club-filters"><label>Década de lançamento<select id="decade"></select></label><label>Diretor<select id="director"></select></label><label>País<select id="country"></select></label><label>Gênero<select id="genre"></select></label></div><button id="reset-advanced" type="button">Limpar filtros</button></details><nav class="club-nav" aria-label="Análises"><a href="#participacao">Participação</a><a href="#notas">Notas</a><a href="#similaridade">Similaridade</a><a href="#diversidade">Diversidade</a><a href="#tempo">Evolução</a><a href="#perfil">Perfis</a><a href="#afinidades">Afinidades</a><a href="#tmdb">TMDB</a></nav>
 <div id="kpis" class="club-kpis"></div>
 <section id="participacao"><h2>01 / Participação oficial</h2><div class="club-grid"><article><h3>Ranking de participação</h3><div id="ranking"></div></article><article><h3>Evolução acumulada</h3><div id="participation-time"></div></article></div></section>
 <section id="notas"><h2>02 / Notas e preferências</h2><div class="club-grid"><article><h3>Distribuição de notas</h3><div id="histogram"></div></article><article><h3>Notas por década de lançamento</h3><div id="boxplot"></div></article><article class="club-wide"><h3>Ano de lançamento × nota</h3><div id="scatter"></div></article></div></section>
@@ -29,5 +29,11 @@
 <article><h3>Dendrograma do grupo</h3><div id="dendrogram"></div></article>
 <article><h3>Mapa de afinidades (MDS)</h3><div id="mds"></div></article>
 </div></section>
-<footer><p>Fonte: diários Letterboxd e metadados TMDB. Dados descritivos, sujeitos à cobertura dos diários e à identificação dos filmes.</p><p id="provenance"></p></footer>
+<section id="tmdb"><h2>08 / O clube e o público</h2><div class="club-grid">
+<article class="club-wide"><h3>Nota do clube × nota do público TMDB</h3><div id="tmdb-ratings"></div></article>
+<article><h3>Nota × popularidade TMDB</h3><div id="tmdb-popularity"></div></article>
+<article><h3>Nota × duração dos filmes</h3><div id="tmdb-runtime"></div></article>
+<article><h3>Mais valorizados pelo clube</h3><div id="tmdb-positive"></div></article>
+<article><h3>Menos valorizados pelo clube</h3><div id="tmdb-negative"></div></article>
+</div></section><footer><p>Fonte: diários Letterboxd e metadados TMDB. Dados descritivos, sujeitos à cobertura dos diários e à identificação dos filmes.</p><p id="provenance"></p></footer>
 </section></main></body></html>

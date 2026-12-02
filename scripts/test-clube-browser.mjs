@@ -19,7 +19,7 @@ try {
   await page.setViewport({width:1440,height:1000});
   await page.goto(base+'/clube.html',{waitUntil:'networkidle0'});
   await page.waitForFunction(()=>document.querySelector('#status').textContent==='Dados carregados.');
-  const chartIds=['ranking','participation-time','histogram','boxplot','scatter','jaccard','pearson','difference','consensus','categories','diversity-members','diversity-scopes','category-similarity','frequency','diversity-time','category-time','radar','violins','bias','collective-affinity','preference-matrix','exclusive','rewatches','rating-changes','decade-count','spearman','dendrogram','mds','tmdb-ratings','tmdb-popularity','tmdb-runtime','tmdb-positive','tmdb-negative'];
+  const chartIds=['ranking','participation-time','histogram','boxplot','scatter','jaccard','pearson','difference','consensus','categories','diversity-members','diversity-scopes','category-similarity','frequency','diversity-time','category-time','radar','violins','bias','collective-affinity','preference-matrix','exclusive','rewatches','rating-changes','decade-count','spearman','dendrogram','mds','tmdb-ratings','tmdb-popularity','tmdb-runtime','tmdb-positive','tmdb-negative','discovery-time','discovery-rate-time','discovery-ranking','discovery-rate-ranking','discovery-recent'];
   const inspect=()=>page.evaluate(ids=>({kpis:document.querySelector('#kpis').children.length,charts:ids.map(id=>[id,document.getElementById(id).children.length]),invalid:[...document.querySelectorAll('#dashboard svg *')].some(e=>[...e.attributes].some(a=>['x','y','cx','cy','width','height','points','d'].includes(a.name)&&/NaN|Infinity/.test(a.value))),overflow:document.documentElement.scrollWidth>innerWidth+2}),chartIds);
   const check=async()=>{const s=await inspect();assert.equal(s.kpis,4);assert.ok(s.charts.every(([,n])=>n>0),JSON.stringify(s.charts));assert.equal(s.invalid,false);assert.equal(s.overflow,false);};
   await check();
@@ -27,6 +27,8 @@ try {
   assert.ok(await page.$('#dendrogram svg path'),'Dendrogram must contain real branches');
   assert.ok(await page.$('#mds svg circle'),'MDS must contain real members');
   for(const id of ['tmdb-ratings','tmdb-popularity','tmdb-runtime'])assert.ok(await page.$('#'+id+' svg circle'),id+' must contain real films');
+  assert.ok(await page.$('#discovery-time svg circle'),'Discovery time series must contain real observations');
+  assert.ok(await page.$('#discovery-rate-time svg circle'),'Discovery rate series must contain real observations');
   await mkdir('preview-screenshots',{recursive:true});
   await page.screenshot({path:'preview-screenshots/desktop-dark.png',fullPage:true});
   const seasons=await page.$$eval('#season option',a=>a.map(e=>e.value));

@@ -38,6 +38,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22.12'
@@ -54,5 +56,9 @@ jobs:
           git add data/clube/tmdb-cache.json data/clube/tmdb-coverage.json data/clube/tmdb-review.json
           if ! git diff --cached --quiet; then
             git commit -m "Enrich Clube do Filme metadata from TMDB"
-            git push origin "HEAD:${GITHUB_REF_NAME}"
+            for attempt in 1 2 3; do
+              if git push origin "HEAD:${GITHUB_REF_NAME}"; then exit 0; fi
+              git pull --rebase origin "${GITHUB_REF_NAME}"
+            done
+            exit 1
           fi

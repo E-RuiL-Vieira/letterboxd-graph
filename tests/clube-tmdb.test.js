@@ -1,11 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createTmdbClient} from '../src/clube/tmdb-client.js';
-import {collectFilms,selectMatch,resolveFilm,extractMetadata,enrichCatalog,fingerprint,isFresh,validateOverrides,enrichFilm} from '../src/clube/tmdb.js';
+import {collectFilms,selectMatch,resolveFilm,extractMetadata,enrichCatalog,fingerprint,isFresh,validateOverrides,enrichFilm,extractCredits,hasCredits} from '../src/clube/tmdb.js';
 
 const film={filmUid:'film:1',aliases:[{title:'Amélie',year:2001}]};
 const hit={id:7,title:'Amelie',original_title:'Le Fabuleux Destin d’Amélie Poulain',release_date:'2001-04-25',type:'movie'};
-const details={...hit,genres:[{id:35,name:'Comedy'}],production_countries:[{iso_3166_1:'FR',name:'France'}],credits:{crew:[{id:12,name:'Director',job:'Director'},{id:13,name:'Writer',job:'Writer'},{id:12,name:'Director',job:'Director'}]},original_language:'fr',runtime:122,popularity:12,vote_count:123,external_ids:{imdb_id:'tt0211915'}};
+const details={...hit,genres:[{id:35,name:'Comedy'}],production_countries:[{iso_3166_1:'FR',name:'France'}],credits:{cast:[],crew:[{id:12,name:'Director',job:'Director'},{id:13,name:'Writer',job:'Writer'},{id:12,name:'Director',job:'Director'}]},original_language:'fr',runtime:122,popularity:12,vote_count:123,external_ids:{imdb_id:'tt0211915'}};
 const now=()=> '2026-12-01T00:00:00Z';
 test('combines list and diary identities; preserves aliases and ignores missing UID',()=>{
  const x=collectFilms([{films:[{filmUid:'film:1',title:'Amélie',year:2001}]}],[{diary:[{filmUid:'film:1',title:'Amelie',year:'2001'},{filmUid:'film:2',title:'Other',year:'2001'},{title:'Missing'}]}]);
@@ -73,4 +73,22 @@ test('client authenticates via header, retries 429, does not leak token into URL
  }});
  assert.deepEqual(await client('/configuration'),{ok:true});assert.equal(count,2);
  assert.throws(()=>createTmdbClient(''),/missing/);
+});
+
+test('cast and crew deduplicate by TMDB ID, preserve roles, gender codes and empty credits',()=>{
+ const c=extractCredits({id:7,cast:[{id:5,name:'Actor',gender:2,order:4,character:'A'},{id:5,name:'Actor',gender:2,order:1,character:'B'},{id:6,name:'Actress',gender:1,order:2},{id:8,name:'Unknown',gender:0},{id:9,name:'Other',gender:3},{id:10,name:'Missing'},{id:0,name:'Invalid'}],crew:[{id:5,name:'Actor',job:'Producer',department:'Production'},{id:13,name:'Writer',job:'Writer',department:'Writing'},{id:13,name:'Writer',job:'Screenplay',department:'Writing'},{id:13,name:'Writer',job:'Writer',department:'Writing'},{id:14,name:'DP',job:'Director of Photography'},{id:15,name:'Editor',job:'Editor'},{id:16,name:'Composer',job:'Original Music Composer'},{id:17,name:'Sound',job:'Sound Mixer'}]},'movie',7);
+ assert.equal(c.cast.length,5);assert.deepEqual(c.cast[0],{id:5,name:'Actor',gender:2,order:1,characters:['A','B']});assert.equal(c.cast.find(p=>p.id===8).gender,0);assert.equal(c.cast.find(p=>p.id===9).gender,3);assert.equal(c.cast.find(p=>p.id===10).gender,null);
+ assert.equal(c.crew.length,6);assert.deepEqual(c.writers[0].jobs,['Screenplay','Writer']);assert.equal(c.cinematographers[0].id,14);assert.equal(c.editors[0].id,15);assert.equal(c.composers[0].id,16);assert.equal(c.producers[0].id,5);assert.ok(hasCredits(c));
+ assert.ok(hasCredits(extractCredits({cast:[],crew:[]},'tv',9)));assert.equal(extractCredits({cast:[],crew:[]},'tv',9).creditsScope,'series');
+ assert.throws(()=>extractCredits({crew:[]},'movie',7));assert.throws(()=>extractCredits({id:8,cast:[],crew:[]},'movie',7));
+});
+test('legacy matched cache migrates by existing identity only, preserves original metadata and reuses upgraded entries',async()=>{
+ const old={filmUid:film.filmUid,status:'matched',method:'exact_title_year',fingerprint:fingerprint(film),checkedAt:now(),metadata:{tmdbId:7,mediaType:'movie',title:'Amelie',directors:[{id:12,name:'Director'}],runtimeMinutes:122}};
+ assert.equal(isFresh(old,fingerprint(film),now()),false);
+ const calls=[];const previous={'film:1':old};
+ const a=await enrichCatalog([film],previous,{},async(path,params)=>{calls.push(path);assert.equal(params.language,'en-US');return {id:7,cast:[{id:5,name:'Actor',gender:2}],crew:[]};},{now});
+ assert.deepEqual(calls,['/movie/7/credits']);assert.equal(a.report.migrated,1);assert.equal(a.report.creditsFetched,1);assert.equal(a.report.fieldCoverage.cast,1);assert.equal(a.entries['film:1'].metadata.runtimeMinutes,122);assert.deepEqual(a.entries['film:1'].metadata.directors,old.metadata.directors);
+ const b=await enrichCatalog([film],a.entries,{},async()=>{throw Error('must reuse');},{now});assert.equal(b.report.reused,1);
+ const failed=await enrichCatalog([film],previous,{},async()=>({id:8,cast:[],crew:[]}),{now});assert.equal(failed.report.migrationFailed,1);assert.equal(failed.report.creditsMissing,1);assert.deepEqual(failed.entries['film:1'].metadata,old.metadata);assert.equal(failed.entries['film:1'].status,'matched');
+ const skipped=await enrichCatalog([film],previous,{'film:1':{skip:true}},async()=>{throw Error('no request');},{now});assert.equal(skipped.entries['film:1'].status,'skipped');
 });

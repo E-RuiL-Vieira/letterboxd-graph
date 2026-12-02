@@ -39,13 +39,18 @@ Preservar os gráficos atuais e os filtros de temporada, escopo, integrante, dé
 ### Progresso da implementação da fase 7
 
 - 7.1–7.5: implementadas; testes unitários e de navegador aprovados nas execuções anteriores (incluindo 46779275299 para 7.5).
-- 7.6: implementada na branch de desenvolvimento: mapa coroplético Natural Earth 1:110m, ranking de países e ranking de avaliações por categoria; validação final da nova versão ainda pendente.
+- 7.6: implementada na branch de desenvolvimento: mapa coroplético Natural Earth 1:110m, ranking de países e ranking de avaliações por categoria; testes unitários e de navegador aprovados (46779697703 e 46779688553); somente publicação online pendente.
 - Mapa: frequência ponderada de visualizações, dividida entre coproduções; intensidade relativa ao maior percentual, transformação por raiz quadrada; países sem polígono permanecem na distribuição tabular. Geometrias Natural Earth incorporadas localmente (domínio público).
 - Ranking de categorias: média por filme, última avaliação válida por integrante, mínimo de três filmes distintos avaliados por categoria.
 - A publicação online continua bloqueada pela configuração do GitHub Pages; os artefatos de demonstração continuam independentes. Não promover para main antes da validação.
 
 ### Adiados explicitamente
 Rede/grafo de conexões cinematográficas, Sankey, treemap e curva de acumulação de diversidade. Retomar apenas em fase posterior; o dendrograma e o mapa de afinidades não estão adiados.
+
+## Fase 8 — enriquecimento de créditos
+- 8.1 e 8.2: implementação inicial conjunta de elenco e equipe, deduplicados por ID TMDB. Elenco preserva personagens, ordem e código de gênero informado pelo TMDB (sem inferência por nome ou imagem); equipe preserva todos os cargos/departamentos e subconjuntos de roteiro, fotografia, montagem, produção e composição musical.
+- Créditos de TV são da série, não inventário de todos os episódios. Respostas ausentes/inválidas não equivalem a elenco vazio. Cache distingue versão de créditos e mantém a identificação original; migração por endpoint de créditos do ID já resolvido, sem nova pesquisa quando o fingerprint não mudou. Falhas preservam os metadados anteriores e são relatadas. Cobertura por campo e número de migrações são contabilizados.
+- Testes unitários e execução de enriquecimento real via workflow ainda a confirmar. Pôsteres (8.3), auditoria incremental adicional (8.4–8.6) e premiações (9) permanecem em etapas próprias.
 
 ## Fases 9 e 11 — Wrapped + Awards
 Escopo fechado de premiação (29 categorias). Somente as 29 categorias abaixo foram aprovadas: 23 prêmios de integrantes/duplas, 3 de filmes e 3 de elenco/equipe. As demais opções não selecionadas permanecem fora do escopo atual. Nenhuma premiação artística por votação foi acrescentada.

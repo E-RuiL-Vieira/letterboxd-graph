@@ -76,6 +76,56 @@ const arr=v=>Array.isArray(v)?v:[];
 const num=v=>typeof v==='number'&&Number.isFinite(v)?v:null;
 const str=v=>typeof v==='string'&&v.trim()?v:null;
 const uniqueBy=(items,key)=>[...new Map(items.map(x=>[x[key],x])).values()].sort((a,b)=>String(a[key]).localeCompare(String(b[key])));
+// Credits schema v1: one record per TMDB person per cast/crew, not one per role.
+export const CREDITS_VERSION=1;
+const genderCode=v=>Number.isInteger(v)&&v>=0&&v<=3?v:null;
+const orderCode=v=>Number.isSafeInteger(v)&&v>=0?v:null;
+const roleGroups={
+  writers:['Writer','Screenplay','Story','Original Story','Adaptation','Dialogue','Teleplay','Screenstory','Script','Scenario','Co-Writer'],
+  cinematographers:['Director of Photography','Cinematography','Additional Director of Photography'],
+  editors:['Editor','Co-Editor','Film Editor'],
+  producers:['Producer','Executive Producer','Co-Producer','Associate Producer','Line Producer','Supervising Producer'],
+  composers:['Original Music Composer','Composer','Music Composer','Additional Music Composer']
+};
+function creditPeople(records,cast){
+  const people=new Map();
+  for(const p of records){
+    if(!validId(p?.id)||!str(p.name))continue;
+    const old=people.get(p.id)??{id:p.id,name:p.name,gender:genderCode(p.gender),...(cast?{order:null,characters:[]}:{jobs:[]})};
+    if(old.gender===null||old.gender===0){const g=genderCode(p.gender);if(g!==null)old.gender=g;}
+    if(cast){
+      const order=orderCode(p.order);if(order!==null&&(old.order===null||order<old.order))old.order=order;
+      if(str(p.character)&&!old.characters.includes(p.character))old.characters.push(p.character);
+    }else if(str(p.job)){
+      const job={job:p.job,department:str(p.department)};
+      if(!old.jobs.some(j=>j.job===job.job&&j.department===job.department))old.jobs.push(job);
+    }
+    people.set(p.id,old);
+  }
+  const values=[...people.values()];
+  for(const p of values){if(cast)p.characters.sort();else p.jobs.sort((a,b)=>a.job.localeCompare(b.job)||String(a.department??'').localeCompare(String(b.department??'')));}
+  return values.sort((a,b)=>cast?(a.order??Infinity)-(b.order??Infinity)||a.id-b.id:a.id-b.id);
+}
+export function extractCredits(credits,type,id){
+  if(!['movie','tv'].includes(type)||!validId(id)||!credits||!Array.isArray(credits.cast)||!Array.isArray(credits.crew)||(credits.id!==undefined&&credits.id!==id))throw new Error('Incomplete or mismatched TMDB credits');
+  const cast=creditPeople(credits.cast,true),crew=creditPeople(credits.crew,false);
+  const roles=Object.fromEntries(Object.entries(roleGroups).map(([field,jobs])=>[field,crew.filter(p=>p.jobs.some(j=>jobs.includes(j.job))).map(p=>({id:p.id,name:p.name,gender:p.gender,jobs:p.jobs.filter(j=>jobs.includes(j.job)).map(j=>j.job).filter((j,i,a)=>a.indexOf(j)===i)}))]));
+  return {creditsVersion:CREDITS_VERSION,creditsScope:type==='tv'?'series':'movie',cast,crew,...roles};
+}
+export function hasCredits(metadata){
+  return metadata?.creditsVersion===CREDITS_VERSION&&['cast','crew',...Object.keys(roleGroups)].every(f=>Array.isArray(metadata[f]));
+}
+function canMigrate(entry,signature){
+  const m=entry?.metadata;
+  return entry?.status==='matched'&&entry.fingerprint===signature&&m&&validId(m.tmdbId)&&['movie','tv'].includes(m.mediaType)&&!hasCredits(m);
+}
+async function migrateCredits(entry,request,checkedAt){
+  const m=entry.metadata;
+  const credits=await request('/'+m.mediaType+'/'+m.tmdbId+'/credits',{language:'en-US'});
+  if(credits?.id!==m.tmdbId)throw new Error('TMDB credits identity mismatch');
+  const {creditsRefreshError,lastCreditsAttemptAt,...old}=entry;
+  return {...old,creditsCheckedAt:checkedAt,metadata:{...m,...extractCredits(credits,m.mediaType,m.tmdbId)}};
+}
 export function extractMetadata(details,type,id){
   if(details?.id!==id||!['movie','tv'].includes(type))throw new Error('TMDB details identity mismatch');
   if(!Array.isArray(details.genres)||!Array.isArray(details.production_countries)||!Array.isArray(details.credits?.crew))throw new Error('Incomplete TMDB details');
@@ -86,7 +136,7 @@ export function extractMetadata(details,type,id){
     tmdbId:id,mediaType:type,title:str(candidateTitle(details,type)),originalTitle:str(candidateOriginal(details,type)),
     releaseYear:candidateYear(details,type),releaseDate:str(type==='movie'?details.release_date:details.first_air_date),
     originalLanguage:str(details.original_language),spokenLanguages:uniqueBy(arr(details.spoken_languages).filter(p=>str(p.iso_639_1)).map(p=>({code:p.iso_639_1,name:p.english_name??p.name??null})),'code'),
-    directors,creators,genres:uniqueBy(arr(details.genres).filter(p=>validId(p.id)&&str(p.name)).map(p=>({id:p.id,name:p.name})),'id'),
+    ...extractCredits(details.credits,type,id),directors,creators,genres:uniqueBy(arr(details.genres).filter(p=>validId(p.id)&&str(p.name)).map(p=>({id:p.id,name:p.name})),'id'),
     productionCountries:uniqueBy(arr(details.production_countries).filter(p=>str(p.iso_3166_1)).map(p=>({code:p.iso_3166_1,name:p.name??null})),'code'),
     originCountries:[...new Set(arr(details.origin_country).filter(str))].sort(),
     runtimeMinutes:type==='movie'?num(details.runtime):null,
@@ -110,25 +160,28 @@ export async function enrichFilm(film,request,override){
 }
 export function isFresh(entry,signature,now,{matchedDays=90,unresolvedDays=7}={}){
   if(!entry||entry.fingerprint!==signature||!['matched','unmatched','ambiguous','skipped'].includes(entry.status)||entry.stale)return false;
-  if(entry.status==='matched'&&!entry.metadata)return false;
+  if(entry.status==='matched'&&!hasCredits(entry.metadata))return false;
   const age=Date.parse(now)-Date.parse(entry.checkedAt);
   return Number.isFinite(age)&&age>=0&&age<(entry.status==='matched'?matchedDays:unresolvedDays)*86400000;
 }
 export async function enrichCatalog(films,previous,overrides,request,{now=()=>new Date().toISOString(),concurrency=4,force=false,onProgress=()=>{}}={}){
   validateOverrides(overrides);
   if(!Number.isInteger(concurrency)||concurrency<1||concurrency>8)throw new Error('Invalid concurrency');
-  const entries={...previous};let cursor=0,done=0,reused=0,failed=0,fatal=null;
+  const entries={...previous};let cursor=0,done=0,reused=0,failed=0,migrated=0,migrationFailed=0,fatal=null;
   async function worker(){
     while(!fatal&&cursor<films.length){
       const film=films[cursor++], uid=film.filmUid, override=overrides[uid], signature=fingerprint(film,override), checkedAt=now();
       if(!force&&isFresh(previous[uid],signature,checkedAt)){reused++;done++;onProgress(done,films.length);continue;}
+      const migration=!force&&canMigrate(previous[uid],signature);
       try{
-        entries[uid]={filmUid:uid,fingerprint:signature,checkedAt,...await enrichFilm(film,request,override)};
+        if(migration){entries[uid]=await migrateCredits(previous[uid],request,checkedAt);migrated++;}
+        else {const result=await enrichFilm(film,request,override);entries[uid]={filmUid:uid,fingerprint:signature,checkedAt,...result,...(result.status==='matched'?{creditsCheckedAt:checkedAt}:{})};}
       }catch(error){
         if([401,403].includes(error.status)){fatal=error;return;}
         failed++;
         const old=previous[uid];
-        if(old?.status==='matched'&&old.fingerprint===signature&&old.metadata){
+        if(migration){migrationFailed++;entries[uid]={...old,lastCreditsAttemptAt:checkedAt,creditsRefreshError:'request_failed'};}
+        else if(old?.status==='matched'&&old.fingerprint===signature&&old.metadata){
           entries[uid]={...old,stale:true,lastAttemptAt:checkedAt,refreshError:'request_failed'};
         }else{
           entries[uid]={filmUid:uid,fingerprint:signature,checkedAt,status:'error',reason:'request_failed',candidates:[]};
@@ -140,18 +193,20 @@ export async function enrichCatalog(films,previous,overrides,request,{now=()=>ne
   await Promise.all(Array.from({length:Math.min(concurrency,films.length)},()=>worker()));
   if(fatal)throw fatal;
   const counts={matched:0,ambiguous:0,unmatched:0,skipped:0,error:0,stale:0};
-  const fields={directors:0,productionCountries:0,genres:0,originalLanguage:0,runtimeMinutes:0,popularity:0};
+  const fields={directors:0,productionCountries:0,genres:0,originalLanguage:0,runtimeMinutes:0,popularity:0,cast:0,crew:0,writers:0,cinematographers:0,editors:0,producers:0,composers:0};
+  let creditsFetched=0,creditsMissing=0;
   const review=[];
   for(const f of films){
     const e=entries[f.filmUid];counts[e.status]++;
     if(e.stale)counts.stale++;
     if(e.status==='matched'){
+      if(hasCredits(e.metadata))creditsFetched++;else creditsMissing++;
       for(const field of Object.keys(fields)){
         const value=e.metadata[field];
         if(Array.isArray(value)?value.length>0:value!==null&&value!==undefined)fields[field]++;
       }
     }
-    if(e.status!=='matched'||e.stale)review.push({filmUid:f.filmUid,aliases:f.aliases,status:e.status,stale:!!e.stale,reason:e.reason??e.refreshError??null,candidates:e.candidates??[]});
+    if(e.status!=='matched'||e.stale||!hasCredits(e.metadata))review.push({filmUid:f.filmUid,aliases:f.aliases,status:e.status,stale:!!e.stale,reason:e.reason??e.refreshError??e.creditsRefreshError??(e.status==='matched'&&!hasCredits(e.metadata)?'credits_missing':null),candidates:e.candidates??[]});
   }
-  return {entries:Object.fromEntries(Object.entries(entries).sort(([a],[b])=>a.localeCompare(b))),report:{total:films.length,counts,coverage:films.length?counts.matched/films.length:null,fieldCoverage:fields,reused,failed,review}};
+  return {entries:Object.fromEntries(Object.entries(entries).sort(([a],[b])=>a.localeCompare(b))),report:{total:films.length,counts,coverage:films.length?counts.matched/films.length:null,fieldCoverage:fields,creditsFetched,creditsMissing,migrated,migrationFailed,reused,failed,review}};
 }

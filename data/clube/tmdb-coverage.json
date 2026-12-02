@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T23:25:04.653Z",
+  "generatedAt": "2026-12-02T00:44:53.121Z",
   "missingUid": 0,
   "total": 2096,
   "counts": {
@@ -18,8 +18,19 @@
     "genres": 1805,
     "originalLanguage": 1809,
     "runtimeMinutes": 1774,
-    "popularity": 1809
+    "popularity": 1809,
+    "cast": 1780,
+    "crew": 1804,
+    "writers": 1757,
+    "cinematographers": 1648,
+    "editors": 1709,
+    "producers": 1741,
+    "composers": 1524
   },
-  "reused": 0,
+  "creditsFetched": 1809,
+  "creditsMissing": 0,
+  "migrated": 1809,
+  "migrationFailed": 0,
+  "reused": 287,
   "failed": 0
 }

@@ -179,3 +179,24 @@ export function analyzeBeforeAfter(input,{cutoff,days=365,minFilms=20,match=()=>
   const paired=key=>{const e=members.filter(m=>m.before[key==='meanRating'?'rated':'yearCount']>=minFilms&&m.after[key==='meanRating'?'rated':'yearCount']>=minFilms);return {eligible:e.map(m=>m.username),before:mean(e.map(m=>m.before[key])),after:mean(e.map(m=>m.after[key]))};};
   return {valid:true,reference,start,end,lastBefore:shiftDays(reference,-1),lastAfter:shiftDays(end,-1),days,minFilms,members,fields,ratings:paired('meanRating'),years:paired('medianYear')};
 }
+
+// Phase 7.6: category ratings from one latest valid rating per member and film.
+// Average per film first, then weight distinct films equally within each category.
+export function analyzeCategoryRatings(rows,entries,field,{minFilms=3}={}){
+  const unique=[...group(rows,r=>r.username).values()].flatMap(rs=>[...latest(rs).values()]).filter(rated);
+  const films=group(unique,r=>r.filmUid),categories=new Map();
+  for(const [id,rs] of films){
+    const e=entries[id];if(e?.status!=='matched')continue;
+    const tags=new Map((e.metadata?.[field]??[]).filter(t=>t.id!=null||t.code!=null).map(t=>[String(t.id??t.code),t]));
+    for(const [key,t] of tags){
+      const old=categories.get(key)??{id:key,name:t.name??key,ratings:[],members:0};
+      old.ratings.push(mean(rs.map(r=>r.rating)));old.members+=rs.length;categories.set(key,old);
+    }
+  }
+  return [...categories.values()].map(t=>({id:t.id,name:t.name,films:t.ratings.length,mean:mean(t.ratings),ratings:t.members})).filter(t=>t.films>=minFilms).sort((a,b)=>b.mean-a.mean||b.films-a.films||a.id.localeCompare(b.id));
+}
+export function geographicProfile(profile,world){
+  const codes=new Set(world.map(c=>c.code).filter(Boolean));
+  const categories=profile.categories.map(c=>({...c,code:String(c.id).toUpperCase(),share:profile.covered?c.weight/profile.covered:null}));
+  return {categories,mapped:categories.filter(c=>codes.has(c.code)),unmapped:categories.filter(c=>!codes.has(c.code)),coverage:profile.coverage,covered:profile.covered,total:profile.total};
+}

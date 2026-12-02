@@ -188,7 +188,13 @@ function renderGeography(scope,selected,field,rows){
   if(a.unmapped.length)$('world-map').append(note('Sem polígono nesta escala, mas incluídos no ranking: '+a.unmapped.map(c=>c.name+' ('+pct(c.share)+')').join(', ')+'.'));
   const ranking=a.categories.sort((x,y)=>y.weight-x.weight||x.name.localeCompare(y.name));
   bars('country-ranking',ranking.slice(0,20).map(c=>({label:c.name,value:c.share,detail:fmt(c.weight,1)+' visualizações ponderadas · '+c.count+' registros'})),pct,1);
-  $('country-ranking').append(note(ranking.length+' países com registros · até 20 mais frequentes. Países sem polígono também aparecem quando elegíveis.'));
+  $('country-ranking').append(note(ranking.length+' países com registros · até 20 mais frequentes.'));
+  if(ranking.length>20){
+    const details=el('details'),summary=el('summary','Ver todos os países'),list=el('div',undefined,'club-scroll'),table=el('table',undefined,'club-table'),body=el('tbody'),head=el('thead'),tr=el('tr');
+    ['País','Participação','Visualizações ponderadas'].forEach(t=>tr.append(el('th',t)));head.append(tr);table.append(head);
+    for(const c of ranking){const row=el('tr');[c.name,pct(c.share),fmt(c.weight,1)].forEach(t=>row.append(el('td',t)));body.append(row);}
+    table.append(body);list.append(table);details.append(summary,list);$('country-ranking').append(details);
+  }
   const r=analyzeCategoryRatings(selected==='all'?rows:rows.filter(r=>r.username===selected),input.entries,field);
   bars('category-ratings',r.slice(0,15).map(c=>({label:c.name,value:c.mean,detail:c.films+' filmes distintos · '+c.ratings+' notas individuais'})),v=>fmt(v)+' ★',5);
   $('category-ratings').append(note(comparisonNames[field]+' · mínimo de três filmes distintos avaliados. Média das notas por filme, com peso igual por filme; uma nota por integrante e filme.'));

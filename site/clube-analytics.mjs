@@ -200,3 +200,23 @@ export function geographicProfile(profile,world){
   const categories=profile.categories.map(c=>({...c,code:String(c.id).toUpperCase(),share:profile.covered?c.weight/profile.covered:null}));
   return {categories,mapped:categories.filter(c=>codes.has(c.code)),unmapped:categories.filter(c=>!codes.has(c.code)),coverage:profile.coverage,covered:profile.covered,total:profile.total};
 }
+
+
+/** Preference ratings: latest valid rating per member and film; frequency: fractional tags per viewing. */
+export const preferenceFields=['genres','productionCountries','directors','decades'];
+export function analyzePreferences(rows,entries,field='genres',minFilms=5){
+ if(!preferenceFields.includes(field))throw Error('Invalid preference field');
+ const tags=r=>{
+  if(field==='decades'){const y=year(r);return y===null?[]:[{id:String(Math.floor(y/10)*10),name:Math.floor(y/10)*10+'s'}];}
+  const e=entries[r.filmUid];return e?.status==='matched'&&!e.stale?[...new Map((e.metadata?.[field]??[]).filter(t=>t.id!=null||t.code!=null).map(t=>[String(t.id??t.code),{id:String(t.id??t.code),name:t.name??String(t.id??t.code)}])).values()]:[];
+ };
+ const frequencies=new Map(),ratings=new Map();let covered=0;
+ for(const r of rows){const ts=tags(r);if(!ts.length)continue;covered++;for(const t of ts){const c=frequencies.get(t.id)??{...t,weight:0};c.weight+=1/ts.length;frequencies.set(t.id,c);}}
+ const unique=[...group(rows,r=>r.username).values()].flatMap(rs=>[...latest(rs).values()]).filter(rated);
+ for(const r of unique)for(const t of tags(r)){const c=ratings.get(t.id)??{...t,ratings:[],films:new Set()};c.ratings.push(r.rating);c.films.add(r.filmUid);ratings.set(t.id,c);}
+ const categories=[...new Set([...frequencies.keys(),...ratings.keys()])].map(id=>{
+  const f=frequencies.get(id),r=ratings.get(id),n=r?.films.size??0;
+  return {id,name:f?.name??r?.name??id,frequency:covered?(f?.weight??0)/covered:null,films:n,ratings:r?.ratings.length??0,mean:n>=minFilms?mean(r.ratings):null};
+ }).sort((a,b)=>(b.frequency??0)-(a.frequency??0)||a.name.localeCompare(b.name));
+ return {total:rows.length,covered,coverage:rows.length?covered/rows.length:null,rated:unique.length,mean:mean(unique.map(r=>r.rating)),categories};
+}

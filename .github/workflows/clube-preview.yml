@@ -27,6 +27,7 @@ jobs:
           node-version: '22.12'
       - run: npm ci --ignore-scripts
       - run: npx puppeteer browsers install chrome
+      - run: npm run test:clube
       - run: node scripts/analyze-clube.mjs
       - run: node scripts/statistics-clube.mjs
       - run: npm run build:site

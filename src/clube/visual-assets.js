@@ -7,7 +7,7 @@ export function planVisualAssets(input,posters,awards,year){
  const season=input.seasons.find(s=>String(s.year)===String(year));
  if(!season)throw Error('Unknown season '+year);
  const awardSeason=awards.seasons.find(s=>String(s.year)===String(year));
- if(!awardSeason||awardSeason.awards.length!==29)throw Error('Missing annual awards');
+ if(!awardSeason||awardSeason.awards.length!==27)throw Error('Missing annual awards');
  if(posters.sourceCacheGeneratedAt!==awards.sourceCacheGeneratedAt)throw Error('Different poster and award snapshots');
  const regular=new Map(),spoilers=new Map(),collections=[],awardCollections=[];
  const add=(list,label,films,target)=>{

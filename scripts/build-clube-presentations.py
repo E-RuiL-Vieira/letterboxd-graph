@@ -31,8 +31,8 @@ assert charts['diarySnapshots']==stats['diarySnapshots']==awards['diarySnapshots
 season=next(s for s in stats['seasons'] if s['year']==YEAR)
 annual=next(s for s in awards['seasons'] if s['year']==YEAR)
 pseason=next(s for s in participation['seasons'] if s['year']==YEAR)
-assert len(annual['awards'])==29 and {a['id'] for a in annual['awards']}=={f'{i:02}' for i in range(1,30)}
-order=sorted(annual['awards'],key=lambda a: (a['id']=='01',a['id']))
+assert [a['id'] for a in annual['awards']]==["02","03","18","04","05","06","07","08","28","29","20","09","10","11","12","13","14","16","17","21","30","31","32","23","24","25","01"]
+order=annual['awards']
 assert order[-1]['id']=='01'
 OUT.mkdir(parents=True,exist_ok=True)
 logo=OUT/'letterboxd-logo.png'
@@ -76,7 +76,7 @@ def fnum(v,d=1):
     return f'{v:,.{d}f}'.replace(',','X').replace('.',',').replace('X','.')
 def display(w):
     if w.get('members') and isinstance(w['members'],list):return ' & '.join(names.get(u,u) for u in w['members'])
-    return names.get(w['label'],w['label'])
+    return names.get(w['username'],w['username'])+' · '+w['genre'] if 'genre' in w else names.get(w['label'],w['label'])
 def wrapped_header(s,title,kicker='WRAPPED 2026',subtitle=None):
     box(s,.55,.42,.15,.15,ORANGE,shape=MSO_SHAPE.OVAL);box(s,.70,.42,.15,.15,GREEN,shape=MSO_SHAPE.OVAL);box(s,.85,.42,.15,.15,BLUE,shape=MSO_SHAPE.OVAL)
     text(s,kicker,1.1,.29,9,.4,14,MUTED,True)
@@ -134,8 +134,18 @@ related={
 }
 # Include all core Wrapped charts and every related plot once. No award winner labels on title slides.
 core=['wrapped-calendar','wrapped-months','wrapped-ratings','wrapped-participation','wrapped-scopes','wrapped-extremes','wrapped-runtime','wrapped-popularity','wrapped-decades','wrapped-genres','wrapped-countries','wrapped-directors','wrapped-dna','wrapped-discoveries','wrapped-jaccard','wrapped-pearson','wrapped-mds','wrapped-tree','wrapped-consensus','wrapped-controversial']
+related.update({'30':'coletivos/preferencias/genres/pref-heatmap.png','31':'coletivos/preferencias/genres/pref-heatmap.png','32':'coletivos/preferencias/genres/pref-scatter.png'})
+related={a['id']:related[a['id']] for a in order}
+formulas={"10":"max J(A,B) = |A ∩ B| / |A ∪ B|","11":"min r(A,B) = cov(A,B) / (sₐ sᵦ)","12":"maxᵤ média(dᵤ,𝒇 | média dos pares ≤ 2,5)","13":"minᵤ média(dᵤ,𝒇 | média dos pares ≥ 4)","14":"maxᵤ (1/n) Σ𝒇 |dᵤ,𝒇|","16":"minᵤ (1/n) Σ𝒇 dᵤ,𝒇","17":"maxᵤ (1/n) Σ𝒇 dᵤ,𝒇","18":"maxᵤ Nᵣₑᵥ / Nᵥᵢₛ","20":"minᵤ mediana(popularidadeᵢ)","21":"minᵤ (1/n) Σ𝒇 |dᵤ,𝒇|","23":"max𝒇 x̄𝒇, para P𝒇 ≤ Q₂₅(P)","24":"max𝒇 (x̄𝒇 − TMDB𝒇 / 2)","25":"min𝒇 (x̄𝒇 − TMDB𝒇 / 2)","28":"minᵤ mediana(tᵢ)","29":"maxᵤ mediana(tᵢ)","30":"maxᵤ,𝓰 (x̄ᵤ,𝓰 − x̄ᵤ)","31":"minᵤ,𝓰 (x̄ᵤ,𝓰 − x̄ᵤ)","32":"maxᵤ,𝓰 pᵤ,𝓰 max(0, x̄ᵤ − x̄ᵤ,𝓰)","02":"maxᵤ Σᵢ tᵤᵢ","03":"maxᵤ |{datas de visualização}|","04":"maxᵤ exp(−Σₖ pₖ ln pₖ)","05":"maxᵤ exp(−Σₖ pₖ ln pₖ)","06":"maxᵤ exp(−Σₖ pₖ ln pₖ)","07":"minᵤ mediana(anoᵢ)","08":"maxᵤ mediana(anoᵢ)","09":"max r(A,B) = cov(A,B) / (sₐ sᵦ)","01":"maxᵤ |Fᵤ ∩ Fclube|"}
+eligibility={"10":"≥ 10 filmes por integrante; interseção não vazia","11":"≥ 10 notas em comum; variância não nula","12":"≥ 5 filmes elegíveis; diferença positiva","13":"≥ 5 filmes elegíveis; diferença negativa","14":"≥ 10 filmes comparáveis","16":"≥ 10 filmes comparáveis; viés negativo","17":"≥ 10 filmes comparáveis; viés positivo","18":"≥ 20 registros; ao menos uma revisualização","20":"≥ 20 filmes; cobertura ≥ 70%","21":"≥ 10 filmes comparáveis","23":"≥ 4 notas do clube; quartil inferior de popularidade","24":"≥ 4 notas do clube; ≥ 100 votos TMDB; diferença positiva","25":"≥ 4 notas do clube; ≥ 100 votos TMDB; diferença negativa","28":"≥ 20 filmes; cobertura ≥ 70%","29":"≥ 20 filmes; cobertura ≥ 70%","30":"≥ 20 filmes avaliados; ≥ 5 no gênero; diferença positiva","31":"≥ 20 filmes avaliados; ≥ 5 no gênero; diferença negativa","32":"≥ 20 filmes avaliados; ≥ 5 no gênero; índice positivo","02":"≥ 20 durações válidas; cobertura ≥ 70%","03":"Pelo menos um registro","04":"≥ 20 filmes; cobertura ≥ 70%","05":"≥ 20 filmes; cobertura ≥ 70%","06":"≥ 20 filmes; cobertura ≥ 70%","07":"≥ 20 filmes; cobertura ≥ 70%","08":"≥ 20 filmes; cobertura ≥ 70%","09":"≥ 10 notas em comum; variância não nula","01":"Filmes distintos registrados no ano da temporada"}
+pref_fields={'genres':'Gêneros','productionCountries':'Países','directors':'Diretores','decades':'Décadas'}
+pref_plots={'pref-ratings':'Preferência por nota média','pref-heatmap':'Notas médias por integrante','pref-frequency':'Frequência por integrante','pref-scatter':'Frequência × preferência'}
 paths=list(dict.fromkeys(['coletivos/wrapped/'+x+'.png' for x in core]+list(related.values())))
 for rel in paths:graphic(wrapped,rel)
+for field, label in pref_fields.items():
+    for plot, title in pref_plots.items():
+        rel=f'coletivos/preferencias/{field}/{plot}.png'
+        if rel not in paths:graphic(wrapped,rel,label+' • '+title)
 poster_grid(wrapped,'coletivos/mais-vistos','Filmes em destaque')
 # Member profiles: all eight, compact annual recap plus each one's most watched films.
 for u in input_data['members']:
@@ -148,8 +158,12 @@ for u in input_data['members']:
         contain(s,CHART/rel,.65+i*7.55,4.62,7.25,3.7)
     footer(s,len(wrapped.slides));manifest['wrapped'].append({'slide':len(wrapped.slides),'title':names[u],'member':u})
     graphic(wrapped,f'individuais/{u}/wrapped/wrapped-dna.png',names[u]+' • DNA cinematográfico','WRAPPED 2026 / PERFIL INDIVIDUAL')
+    for field,label in pref_fields.items():
+        for plot in ('pref-ratings','pref-frequency','pref-scatter'):
+            graphic(wrapped,f'individuais/{u}/preferencias/{field}/{plot}.png',names[u]+' • '+label+' • '+pref_plots[plot],'WRAPPED 2026 / PERFIL INDIVIDUAL')
     poster_grid(wrapped,'individuais/'+u+'/favoritos','Favoritos de '+names[u],'WRAPPED 2026 / PERFIL INDIVIDUAL')
 s=new(wrapped);wrapped_header(s,'O cinema continua.',subtitle='Obrigado por mais um ano de filmes e discussões.');text(s,'2026',.75,2.1,14.5,3.0,120,GREEN,True,PP_ALIGN.CENTER,font=DISPLAY);text(s,'Clube do Filme',.7,5.5,14.6,1.0,42,WHITE,True,PP_ALIGN.CENTER);text(s,'This product uses the TMDB API but is not endorsed or certified by TMDB.',.8,8.0,14.4,.4,13,MUTED,align=PP_ALIGN.CENTER);footer(s,len(wrapped.slides));manifest['wrapped'].append({'slide':len(wrapped.slides),'title':'O cinema continua'})
+text(s,'ABRIR DASHBOARD',4,7.0,8,.55,22,BLUE,True,PP_ALIGN.CENTER).click_action.hyperlink.address='https://rurineco.github.io/letterboxd-graph/clube-preview/'
 # Ceremony visual language: red carpet, golden geometric frame, disco colors, oversized type.
 def gala(p,seed,reveal=False):
     s=new(p,NIGHT)
@@ -195,16 +209,19 @@ def exact_ranking(s,a,x,y,w,h):
 gabi=deck();s=gala(gabi,2026)
 text(s,'GABI\nDE OURO',.75,1.4,14.5,4.05,96,GOLD,True,PP_ALIGN.CENTER,SERIF)
 text(s,'A NOITE DO CLUBE DO FILME',.8,5.65,14.4,.8,34,WHITE,True,PP_ALIGN.CENTER,DISPLAY)
-text(s,'29 categorias • resultados estatísticos de 2026',.8,6.65,14.4,.6,22,'DAB9E7',align=PP_ALIGN.CENTER)
+text(s,'27 categorias • resultados estatísticos de 2026',.8,6.65,14.4,.6,22,'DAB9E7',align=PP_ALIGN.CENTER)
 footer(s,1,True)
 awardpost=film_map(spoilers)
 for index,a in enumerate(order,1):
     s=gala(gabi,index);final=a['id']=='01'
-    text(s,'GRANDE FINAL' if final else f'CATEGORIA {index:02} DE 29',.8,1.28,14.4,.7,22,'F2ADC8',True,PP_ALIGN.CENTER)
-    # Category slide is suspense only; no names, statistics, graph or winner information.
-    text(s,a['name'],1.1,2.1,13.8,3.55,size_for(a['name'],13.8,78,42,2),GOLD,True,PP_ALIGN.CENTER,SERIF)
-    text(s,a['unit'],1.2,5.85,13.6,.9,size_for(a['unit'],13.6,25,18,2),WHITE,False,PP_ALIGN.CENTER)
-    text(s,'E o Gabi de Ouro vai para…',.8,7.05,14.4,.65,30,'EAC4F7',True,PP_ALIGN.CENTER,DISPLAY)
+    text(s,'GRANDE FINAL' if final else f'CATEGORIA {index:02} DE 27',.8,1.28,14.4,.7,22,'F2ADC8',True,PP_ALIGN.CENTER)
+    # Formula and eligibility only, no results on the category title.
+    text(s,a['name'],1.1,2.0,13.8,2.25,size_for(a['name'],13.8,66,36,2),GOLD,True,PP_ALIGN.CENTER,SERIF)
+    box(s,2.15,4.40,11.7,.025,'926036')
+    text(s,'CRITÉRIO ESTATÍSTICO',1.2,4.55,13.6,.4,15,GOLD,True,PP_ALIGN.CENTER)
+    text(s,formulas[a['id']],1.0,5.05,14,1.0,size_for(formulas[a['id']],14,32,21,1),WHITE,False,PP_ALIGN.CENTER,'DejaVu Sans')
+    text(s,a['unit']+' • '+eligibility[a['id']],1.0,6.20,14,.8,17,'DAB9E7',False,PP_ALIGN.CENTER)
+    text(s,'E o Gabi de Ouro vai para…',.8,7.30,14.4,.65,26,'EAC4F7',True,PP_ALIGN.CENTER,DISPLAY)
     footer(s,len(gabi.slides),True);category_slide=len(gabi.slides)
     s=gala(gabi,index+100,reveal=True);ws=a['winners'];winner='  •  '.join(display(w) for w in ws) if ws else 'SEM ELEGÍVEIS'
     text(s,('EMPATE  •  ' if len(ws)>1 else 'VENCEDOR  •  ' if ws else '')+a['name'],.65,1.02,14.7,.62,size_for(a['name'],14.7,24,16,1),GOLD,True,PP_ALIGN.CENTER)
@@ -223,7 +240,7 @@ for index,a in enumerate(order,1):
     contain(s,CHART/rel,8.23,4.68,6.98,3.42)
     footer(s,len(gabi.slides),True)
     manifest['awards'].append({'id':a['id'],'categorySlide':category_slide,'revealSlide':len(gabi.slides),'relatedChart':rel,'winnerCount':len(ws)})
-assert len(gabi.slides)==59 and manifest['awards'][-1]['id']=='01' and manifest['awards'][-1]['revealSlide']==59
+assert len(gabi.slides)==55 and manifest['awards'][-1]['id']=='01' and manifest['awards'][-1]['revealSlide']==55
 # Keep the public recap and spoiler deck independent.
 wfile=OUT/'Wrapped-2026.pptx';gfile=OUT/'Gabi-de-Ouro-2026-SPOILERS.pptx'
 wrapped.save(wfile);gabi.save(gfile)

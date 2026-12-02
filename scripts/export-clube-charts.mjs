@@ -15,6 +15,7 @@ const safe=s=>String(s).replace(/[^a-zA-Z0-9_-]/g,'_');
 const dashboardIds=['ranking','participation-time','histogram','boxplot','scatter','jaccard','pearson','difference','consensus','categories','diversity-members','diversity-scopes','category-similarity','frequency','diversity-time','category-time','radar','violins','bias','collective-affinity','preference-matrix','exclusive','rewatches','rating-changes','decade-count','spearman','dendrogram','mds','tmdb-ratings','tmdb-popularity','tmdb-runtime','tmdb-positive','tmdb-negative','discovery-time','discovery-rate-time','discovery-ranking','discovery-rate-ranking','discovery-recent','world-map','country-ranking','category-ratings','people-ranking','people-coverage','people-table'];
 const categoryIds=['categories','diversity-members','diversity-scopes','category-similarity','diversity-time','category-time','preference-matrix','discovery-time','discovery-rate-time','discovery-ranking','discovery-rate-ranking','discovery-recent','category-ratings'];
 const wrappedIds=['wrapped-kpis','wrapped-calendar','wrapped-months','wrapped-ratings','wrapped-participation','wrapped-scopes','wrapped-extremes','wrapped-runtime','wrapped-popularity','wrapped-decades','wrapped-genres','wrapped-countries','wrapped-directors','wrapped-dna','wrapped-discoveries','wrapped-jaccard','wrapped-pearson','wrapped-mds','wrapped-tree','wrapped-consensus','wrapped-controversial'];
+const prefFields=['genres','productionCountries','directors','decades'],prefIds=['pref-ratings','pref-heatmap','pref-frequency','pref-scatter'];
 const memberIds=['profile-kpis','profile-participation','profile-ratings','profile-monthly','profile-decades','profile-diversity','profile-affinity','profile-correlation','profile-cast','profile-directors'];
 let browser;
 async function capture(page,id,folder,context){
@@ -78,14 +79,17 @@ try{
  for(const field of ['productionCountries','genres']){await page.select('#category',field);for(const id of categoryIds)await capture(page,id,'coletivos/dashboard/'+field,year+' · todos os integrantes · todos os filmes · '+(field==='genres'?'gêneros':'países'));}
  for(const scope of ['club','outside']){await page.select('#scope',scope);for(const id of ['histogram','boxplot','scatter','frequency','decade-count','radar'])await capture(page,id,'coletivos/'+scope,year+' · '+(scope==='club'?'dentro do clube':'fora do clube'));}
  await open(page,'clube-wrapped.html?season='+year);for(const id of wrappedIds)await capture(page,id,'coletivos/wrapped',year+' · retrospectiva coletiva · todos os filmes');
+ for(const field of prefFields){await page.select('#pref-field',field);for(const id of prefIds)await capture(page,id,'coletivos/preferencias/'+field,year+' · '+field+' · coletivo');}
  for(const u of input.members){
    await open(page,'clube-member.html?'+new URLSearchParams({member:u,season:year,scope:'both'}));
    for(const id of memberIds)await capture(page,id,'individuais/'+safe(u),year+' · '+u+' · todos os filmes · gêneros');
    for(const field of ['productionCountries','directors']){await page.select('#category',field);await capture(page,'profile-diversity','individuais/'+safe(u)+'/'+field,year+' · '+u+' · '+(field==='directors'?'diretores':'países'));}
    await open(page,'clube-wrapped.html?'+new URLSearchParams({season:year,member:u}));
+   await capture(page,'wrapped-share-card','individuais/'+safe(u)+'/cartao',year+' · '+u);
+   for(const field of prefFields){await page.select('#pref-field',field);for(const id of ['pref-ratings','pref-frequency','pref-scatter'])await capture(page,id,'individuais/'+safe(u)+'/preferencias/'+field,year+' · '+u+' · '+field);}
    for(const id of ['wrapped-calendar','wrapped-extremes','wrapped-runtime','wrapped-popularity','wrapped-dna','wrapped-discoveries','wrapped-scopes'])await capture(page,id,'individuais/'+safe(u)+'/wrapped',year+' · '+u+' · retrospectiva anual');
  }
- await open(page,'clube-wrapped.html?season='+year);const actual=awards.seasons.find(s=>String(s.year)===year);assert.equal(actual?.awards.length,29);
+ await open(page,'clube-wrapped.html?season='+year);const actual=awards.seasons.find(s=>String(s.year)===year);assert.equal(actual?.awards.length,27);
  for(let i=0;i<actual.awards.length;i++){const a=actual.awards[i];await page.evaluate(index=>{const card=document.querySelectorAll('.club-award-card')[index];card.id='award-export-'+index;card.querySelector('button').click();},i);await capture(page,'award-export-'+i,'gabi-de-ouro/SPOILERS/'+a.id,year+' · Gabi de Ouro · '+a.name);}
  assert.deepEqual(errors,[],'Browser errors');
  manifest.warnings.push('Galerias de pôsteres e imagens remotas ficam na fase 12.3. SVG apenas para gráficos vetoriais existentes; PNG para todos os painéis. Premiações na pasta SPOILERS.');

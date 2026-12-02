@@ -1,40 +1,37 @@
 import {calculateParticipation} from './participation.js';
-import {describe,pearson} from './statistics.js';
-import {selectRows,latest} from '../../site/clube-analytics.mjs';
-import {buildPeopleCatalog,analyzePeople} from '../../site/clube-people.mjs';
+import {pearson} from './statistics.js';
+import {selectRows,latest,analyzePreferences} from '../../site/clube-analytics.mjs';
 
 // Provisional, explicit thresholds; configurable for later validation.
-export const defaultAwardRules=Object.freeze({minFilms:20,minCoverage:.7,minPairRatings:10,minPeerRatings:10,minConditional:5,minFilmRatings:4,minPublicVotes:100,lowRating:2.5,highRating:4,minPersonFilms:3,lowPopularityQuantile:.25});
+export const defaultAwardRules=Object.freeze({minFilms:20,minCoverage:.7,minPairRatings:10,minPeerRatings:10,minConditional:5,minFilmRatings:4,minPublicVotes:100,lowRating:2.5,highRating:4,minGenreFilms:5,lowPopularityQuantile:.25});
 export const awardDefinitions=[
- ['01',"Membro de Ouro",'max','filmes da lista oficial'],
- ['02',"Maior Desocupado",'max','minutos conhecidos'],
- ['03',"Maior Desocupado (em dias)",'max','dias ativos'],
- ['04',"Maior Diversidade de décadas",'max','diversidade efetiva de décadas'],
- ['05',"Maior Diversidade de países",'max','diversidade efetiva de países'],
- ['06',"Maior Diversidade de gêneros",'max','diversidade efetiva de gêneros'],
- ['07',"Fã De Filme Velho",'min','ano mediano'],
- ['08',"Cérebro de TIktok",'max','ano mediano'],
- ['09',"Almas Gêmeas",'max','Pearson'],
- ['10',"Os Inseparáveis",'max','Jaccard'],
- ['11',"Arqui-inimigos",'min','Pearson'],
- ['12',"Advogado do Diabo",'max','diferença média positiva em filmes mal avaliados pelos pares'],
- ['13',"Pior Gosto",'min','diferença média negativa em filmes bem avaliados pelos pares'],
- ['14',"Inimigo do Consenso",'max','diferença absoluta média'],
- ['15',"O Equilibrado",'min','desvio padrão amostral'],
- ['16',"Mau Coração",'min','diferença média negativa'],
- ['17',"Bom Coração",'max','diferença média positiva'],
- ['18',"Maior taxa de revisualizações",'max','proporção de revisualizações'],
- ['19',"Ator Mais Presente",'max','filmes distintos'],
- ['20',"Gosto mais cult",'min','popularidade mediana TMDB'],
- ['21',"Gosto mais próximo",'min','diferença absoluta média'],
- ['22',"Fã",'max','maior proporção ponderada por diretor'],
- ['23',"Cult Classic",'max','nota média do clube em filmes pouco populares'],
- ['24',"Injustiçado pelo Público",'max','diferença positiva clube menos TMDB'],
- ['25',"Superestimado pelo Público",'min','diferença negativa clube menos TMDB'],
- ['26',"Atriz Mais Presente",'max','filmes distintos'],
- ['27',"Profissional mais frequente no repertório",'max','filmes distintos por profissional'],
- ['28',"Menor duração mediana",'min','duração mediana em minutos'],
- ['29',"Maior duração mediana",'max','duração mediana em minutos']
+ ["02","Maior Desocupado","max","minutos conhecidos"],
+ ["03","Maior Desocupado (em dias)","max","dias ativos"],
+ ["18","Maior taxa de revisualizações","max","proporção de revisualizações"],
+ ["04","Maior Diversidade de décadas","max","diversidade efetiva de décadas"],
+ ["05","Maior Diversidade de países","max","diversidade efetiva de países"],
+ ["06","Maior Diversidade de gêneros","max","diversidade efetiva de gêneros"],
+ ["07","Fã de Filme Velho","min","ano mediano"],
+ ["08","Fã de Novidade","max","ano mediano"],
+ ["28","Cérebro de TikTok","min","duração mediana em minutos"],
+ ["29","Fã de Satantango","max","duração mediana em minutos"],
+ ["20","Gosto mais cult","min","popularidade mediana TMDB"],
+ ["09","Almas Gêmeas","max","Pearson"],
+ ["10","Os Inseparáveis","max","Jaccard"],
+ ["11","Arqui-inimigos","min","Pearson"],
+ ["12","Advogado do Diabo","max","diferença média positiva em filmes mal avaliados pelos pares"],
+ ["13","Pior Gosto","min","diferença média negativa em filmes bem avaliados pelos pares"],
+ ["14","Inimigo do Consenso","max","diferença absoluta média"],
+ ["16","Mau Coração","min","diferença média negativa"],
+ ["17","Bom Coração","max","diferença média positiva"],
+ ["21","Em Cima do Muro","min","diferença absoluta média"],
+ ["30","O Nerd","max","preferência relativa por gênero"],
+ ["31","O Hater","min","rejeição relativa por gênero"],
+ ["32","Relação Tóxica","max","frequência × rejeição relativa"],
+ ["23","Cult Classic","max","nota média do clube em filmes pouco populares"],
+ ["24","Injustiçado pelo Público","max","diferença positiva clube menos TMDB"],
+ ["25","Superestimado pelo Público","min","diferença negativa clube menos TMDB"],
+ ["01","Membro de Ouro","max","filmes da lista oficial"]
 ].map(([id,name,direction,unit])=>({id,name,direction,unit}));
 const validRating=x=>Number.isFinite(x)&&x>=.5&&x<=5;
 const year=r=>Number.isInteger(Number(r.year))&&Number(r.year)>0?Number(r.year):null;
@@ -67,7 +64,6 @@ export function calculateAwards(season,members,diaries,entries,options={}){
  const films=group(Object.values(maps).flatMap(m=>[...m.values()]),r=>r.filmUid);
  const p=calculateParticipation(season,members,diaries);
  for(const r of p.ranking)if(r.count>0)put('01',candidate(r.username,r.username,r.count,r.count,p.totalFilms));
- const peopleCatalog=buildPeopleCatalog([...films.keys()],Object.fromEntries(Object.entries(entries).filter(([,e])=>!e.stale)));
  for(const u of members){
   const rs=per[u],us=[...maps[u].values()],ratings=us.filter(r=>validRating(r.rating));
   const add=(id,value,n,total,extra)=>put(id,candidate(u,u,value,n,total,extra));
@@ -76,11 +72,19 @@ export function calculateAwards(season,members,diaries,entries,options={}){
   if(rs.length)add('03',new Set(rs.map(r=>r.date)).size,rs.length,rs.length);
   const years=us.map(year).filter(v=>v!==null);
   if(eligible(years.length,us.length)){add('07',quantile(years,.5),years.length,us.length);add('08',quantile(years,.5),years.length,us.length);}
-  for(const [id,field] of [['04','decades'],['05','productionCountries'],['06','genres'],['22','directors']]){
+  for(const [id,field] of [['04','decades'],['05','productionCountries'],['06','genres']]){
    const d=diversity(us,r=>field==='decades'?(year(r)===null?[]:[Math.floor(year(r)/10)*10]):(metadata(r,entries)[field]??[]).map(t=>t.id??t.code));
-   if(eligible(d.n,d.total))add(id,id==='22'?d.concentration:d.effective,d.n,d.total);
+   if(eligible(d.n,d.total))add(id,d.effective,d.n,d.total);
   }
-  if(ratings.length>=rules.minFilms)add('15',describe(ratings.map(r=>r.rating)).sd,ratings.length,us.length);
+  const prefs=analyzePreferences(rs,entries,'genres',rules.minGenreFilms);
+  if(prefs.rated>=rules.minFilms&&Number.isFinite(prefs.mean)){
+   for(const g of prefs.categories.filter(g=>Number.isFinite(g.mean))){
+    const delta=g.mean-prefs.mean, id=JSON.stringify([u,g.id]), label=u+' · '+g.name;
+    const extra={username:u,genre:g.name,genreId:g.id,genreMean:g.mean,memberMean:prefs.mean,frequency:g.frequency};
+    if(delta>0)put('30',candidate(id,label,delta,g.films,prefs.rated,extra));
+    if(delta<0){put('31',candidate(id,label,delta,g.films,prefs.rated,extra));if(g.frequency>0)put('32',candidate(id,label,g.frequency*(-delta),g.films,prefs.rated,extra));}
+   }
+  }
   const residual=[];
   for(const r of ratings){const other=films.get(r.filmUid).filter(o=>o.username!==u&&validRating(o.rating));if(other.length){const peer=mean(other.map(o=>o.rating));residual.push({peer,delta:r.rating-peer});}}
   if(residual.length>=rules.minPeerRatings){
@@ -118,9 +122,6 @@ export function calculateAwards(season,members,diaries,entries,options={}){
    if(delta>0)put('24',c);if(delta<0)put('25',c);
   }
  }
- for(const [id,role] of [['19','actors'],['26','actresses'],['27','all']]){
-  const r=analyzePeople(rows,peopleCatalog,role);
-  for(const person of r.ranking)if(person.films>=rules.minPersonFilms)put(id,candidate(String(person.id),person.name,person.films,r.covered,r.total,{personId:person.id,viewings:person.viewings,members:person.members}));
- }
+
  return {year:season.year,asOf:p.asOf,memberCount:members.length,viewings:rows.length,distinctFilms:films.size,rules,popularityCutoff:cutoff,awards:awardDefinitions.map(d=>result(d,lists[d.id]))};
 }

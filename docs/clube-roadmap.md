@@ -138,13 +138,21 @@ Retrospectiva e página anual de premiações implementadas no site (commit 7010
 
 Manter a geração automática da apresentação anual, conforme o planejamento anterior. Além dos slides, gerar uma pasta independente com os gráficos da retrospectiva anual, coletivos e individuais quando aplicável, para reutilização manual em outras plataformas (Canva, Google Slides, PowerPoint etc.). A pasta deve ser gerada mesmo sem montar a apresentação automática.
 
+### 12.1 — identidade visual aprovada
+
+Wrapped 2026: identidade editorial Letterboxd, fundo #14181C, verde #00E054, laranja #FF8000, azul #40BCF4; logo oficial para fundo escuro (https://letterboxd.com/about/brand/), link para Letterboxd e aviso de não afiliação. Gabi de Ouro: gala Oscar/Globo de Ouro, tapete vermelho, dourado, festa e balada com brilho e neon; nomes dos vencedores em letras garrafais. Nomes de exibição apenas nas apresentações e seus gráficos: gabimac_/gabimacs_ = Gabi, PrinceOfUnivers = Prince, unterk = Cath, zade = Helô, pzv = Pedro, foxdie_ = Thiago, ruielv = Ruri, Arjuna196 = Arjuna. Não alterar usernames do roster.
+
 ### 12.2 — exportação independente (implementação inicial)
 
 Workflow Clube chart exports, padrão 2026, tema claro ou escuro. Captura os gráficos reais do dashboard, Wrapped e páginas individuais em PNG 2x, SVG autônomo para gráficos vetoriais existentes, pasta coletiva e por integrante, manifesto com fontes, títulos, recortes e textos de cobertura, e pasta separada de premiações SPOILERS. Geração do ZIP pelo artefato de Actions, sem criar slides. Galerias de pôsteres e recursos visuais remotos permanecem para 12.3. Exportação validada (run 46787557399): 284 PNG, 43 SVG, 8 integrantes, 2 painéis vazios; ZIP de 23.473.011 bytes, artifact 15559264200. Testes de navegador da fase 11 aprovados (run 46787557218, job preview); publicação ainda bloqueada.
 
 ### 12.3 — recursos visuais (implementação inicial)
 
-Workflow Clube visual assets, padrão 2026: pôsteres individuais de alta resolução w780 quando disponível, catálogo de arquivos deduplicados, listas coletivas (lista oficial, destaques, extremos, consenso e controvérsia) e individuais (mais vistos, favoritos e extremos), recursos dos três prêmios de filmes em pasta SPOILERS separada. Download somente do CDN TMDB validado, dimensões e origem no manifesto, falhas/ausências registradas sem imagens inventadas. ZIP independente dos gráficos e dos slides; conferir execução e cobertura real. Sem iniciar fases 12.4–12.5.
+Workflow Clube visual assets, padrão 2026: pôsteres individuais de alta resolução w780 quando disponível, catálogo de arquivos deduplicados, listas coletivas (lista oficial, destaques, extremos, consenso e controvérsia) e individuais (mais vistos, favoritos e extremos), recursos dos três prêmios de filmes em pasta SPOILERS separada. Download somente do CDN TMDB validado, dimensões e origem no manifesto, falhas/ausências registradas sem imagens inventadas. ZIP independente dos gráficos e dos slides; validado no run 46788225900: 144/164 pôsteres regulares baixados, 20 ausentes, zero falhas; 3/3 pôsteres de prêmios baixados; artifact 15558634571.
+
+### 12.4 e 12.5 — geração conjunta (implementação inicial)
+
+Workflow Clube presentations 2026 gera dois PPTX 16:9 separados, com o mesmo snapshot de dados/gráficos/recursos visuais. Wrapped: estética Letterboxd, logo oficial, retrospectiva coletiva e perfis dos oito membros, gráficos e pôsteres. Gabi de Ouro: capa e exatamente dois slides por categoria (categoria sem resultado, depois revelação), total 59 slides; Membro de Ouro obrigatoriamente último (ID 01), sem slide posterior. Nas revelações, nome(s) em destaque, ranking do critério exato e gráfico correspondente reutilizado do Wrapped, explicitamente contextual quando mede outra grandeza; preservar empates e sem elegíveis. Resultado separado em artefato SPOILERS. Validar arquivo, quantidade e ordenação; revisão visual e automação final 12.6 pendentes.
 
 Organização técnica:
 - Pasta por temporada, por exemplo `exports/wrapped/2026/graficos/`, com subpastas de gráficos coletivos, individuais (por integrante) e de premiações quando aplicável.

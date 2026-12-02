@@ -5,8 +5,9 @@ import path from 'node:path';
 import puppeteer from 'puppeteer';
 import sharp from 'sharp';
 import assert from 'node:assert/strict';
+const displayNames=JSON.parse(await readFile('data/clube/presentation-names.json','utf8'));
 const args=process.argv.slice(2),year=args.find(a=>/^\d{4}$/.test(a))??'2026',theme=args.includes('--dark')?'dark':'light';
-if(args.some(a=>a!==year&&a!=='--dark'))throw Error('Usage: node scripts/export-clube-charts.mjs [year] [--dark]');
+if(args.some(a=>a!==year&&a!=='--dark'&&a!=='--display-names'))throw Error('Usage: node scripts/export-clube-charts.mjs [year] [--dark]');
 const root=path.resolve('exports/wrapped',year,'graficos'),base='http://127.0.0.1:8766';
 const server=spawn('python3',['-m','http.server','8766','--bind','127.0.0.1','--directory','_site'],{stdio:'ignore'});
 const manifest={schemaVersion:1,season:Number(year),theme,pixelRatio:2,generatedAt:new Date().toISOString(),source:'Letterboxd + TMDB',files:[],warnings:[]};
@@ -19,7 +20,7 @@ let browser;
 async function capture(page,id,folder,context){
  const relative=path.join(folder,safe(id)),file=path.join(root,relative+'.png');
  await mkdir(path.dirname(file),{recursive:true});
- const details=await page.evaluate(({id,context})=>{
+ const details=await page.evaluate(({id,context,aliases})=>{
    const source=document.getElementById(id);if(!source)throw Error('Missing chart '+id);
    const title=source.closest('article')?.querySelector('h3')?.textContent??({'wrapped-kpis':'O ano em números','profile-kpis':'Indicadores individuais','profile-participation':'Participação oficial','wrapped-discoveries':'Descobertas cinematográficas'}[id]??id);
    const stage=document.createElement('section');stage.id='export-stage';stage.className='club-page';stage.style.cssText='position:absolute;left:0;top:0;z-index:999999;width:1200px;max-width:none;margin:0;padding:32px;box-sizing:border-box;background:var(--surface);color:var(--text-light);';
@@ -27,6 +28,8 @@ async function capture(page,id,folder,context){
    const sub=document.createElement('p');sub.textContent=context;sub.style.cssText='font-size:15px;margin:0 0 22px;';
    const clone=source.cloneNode(true);clone.removeAttribute('id');clone.querySelectorAll('[id]').forEach(n=>n.removeAttribute('id'));clone.querySelectorAll('button').forEach(n=>n.remove());clone.querySelectorAll('.club-scroll,.club-calendar-scroll').forEach(n=>n.style.overflow='visible');clone.style.maxWidth='none';
    const footer=document.createElement('p');footer.textContent='Clube do Filme · Fontes: Letterboxd e TMDB';footer.style.cssText='font-size:12px;margin:20px 0 0;';
+   const rename=t=>Object.entries(aliases).reduce((s,[u,n])=>s.split(u).join(n),t);
+   if(Object.keys(aliases).length){const walker=document.createTreeWalker(clone,NodeFilter.SHOW_TEXT);while(walker.nextNode())walker.currentNode.nodeValue=rename(walker.currentNode.nodeValue);sub.textContent=rename(sub.textContent);h.textContent=rename(h.textContent);for(const n of clone.querySelectorAll('[title],[aria-label]'))for(const a of ['title','aria-label'])if(n.hasAttribute(a))n.setAttribute(a,rename(n.getAttribute(a)));}
    stage.append(h,sub,clone,footer);document.body.append(stage);
    stage.style.width=Math.max(1200,clone.scrollWidth+64)+'px';
    const text=clone.innerText??clone.textContent??'',chart=clone.querySelector('svg');let vector=null;
@@ -50,7 +53,7 @@ async function capture(page,id,folder,context){
      }
    }
    return {title,text,vector,empty:/^(Sem dados|Sem amostra|Nenhum filme|Sem créditos|Sem metadados)/i.test(text.trim())};
- },{id,context});
+ },{id,context,aliases:args.includes('--display-names')?displayNames:{}});
  try{
    await page.evaluate(()=>document.fonts.ready);const stage=await page.$('#export-stage');assert.ok(stage);
    await stage.screenshot({path:file,type:'png'});const m=await sharp(file).metadata();assert.ok(m.width>=1200&&m.height>0,'Invalid PNG '+file);
@@ -66,7 +69,7 @@ try{
  await mkdir(root,{recursive:true});
  for(let i=0;i<50;i++){try{if((await fetch(base+'/clube.html')).ok)break;}catch{}await new Promise(r=>setTimeout(r,200));}
  const [stats,awards,input]=await Promise.all(['statistics.json','awards.json','filter-input.json'].map(async f=>JSON.parse(await readFile(path.join('_site/clube-data',f),'utf8'))));
- assert.ok(stats.seasons.some(s=>String(s.year)===year),'Unknown season '+year);manifest.sourceCacheGeneratedAt=stats.sourceCacheGeneratedAt;manifest.diarySnapshots=stats.diarySnapshots;assert.equal(awards.sourceCacheGeneratedAt,stats.sourceCacheGeneratedAt,'Awards/statistics snapshots differ');
+ assert.ok(stats.seasons.some(s=>String(s.year)===year),'Unknown season '+year);manifest.displayNames=args.includes('--display-names')?displayNames:null;manifest.sourceCacheGeneratedAt=stats.sourceCacheGeneratedAt;manifest.diarySnapshots=stats.diarySnapshots;assert.equal(awards.sourceCacheGeneratedAt,stats.sourceCacheGeneratedAt,'Awards/statistics snapshots differ');
  browser=await puppeteer.launch({headless:true,args:['--no-sandbox','--disable-setuid-sandbox']});
  const page=await browser.newPage();await page.setViewport({width:1440,height:1000,deviceScaleFactor:2});
  const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.setRequestInterception(true);page.on('request',r=>r.url().startsWith(base+'/')||r.url().startsWith('data:')?r.continue():r.abort());

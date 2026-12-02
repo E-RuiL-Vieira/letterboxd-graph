@@ -92,3 +92,11 @@ test('legacy matched cache migrates by existing identity only, preserves origina
  const failed=await enrichCatalog([film],previous,{},async()=>({id:8,cast:[],crew:[]}),{now});assert.equal(failed.report.migrationFailed,1);assert.equal(failed.report.creditsMissing,1);assert.deepEqual(failed.entries['film:1'].metadata,old.metadata);assert.equal(failed.entries['film:1'].status,'matched');
  const skipped=await enrichCatalog([film],previous,{'film:1':{skip:true}},async()=>{throw Error('no request');},{now});assert.equal(skipped.entries['film:1'].status,'skipped');
 });
+
+test('expired matched cache refreshes direct identity without search and preserves old extra metadata',async()=>{
+ const m=extractMetadata(details,'movie',7);
+ const old={status:'matched',method:'exact_title_year',match:{id:7,type:'movie'},metadata:{...m,extra:'keep'},fingerprint:fingerprint(film),checkedAt:'2026-01-01T00:00:00Z'};
+ const paths=[];const a=await enrichCatalog([film],{'film:1':old},{},async p=>{paths.push(p);return details;},{now});
+ assert.deepEqual(paths,['/movie/7']);assert.equal(a.report.refreshed,1);assert.equal(a.report.requests,1);assert.equal(a.entries['film:1'].metadata.extra,'keep');
+ const b=await enrichCatalog([film],{'film:1':old},{},async()=>{throw Error('offline');},{now});assert.equal(b.entries['film:1'].stale,true);assert.equal(b.entries['film:1'].metadata.extra,'keep');
+});

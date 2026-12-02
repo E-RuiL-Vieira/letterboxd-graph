@@ -158,6 +158,15 @@ export async function enrichFilm(film,request,override){
   }
   return {...resolution,metadata};
 }
+// Revalidate an existing identity without repeating title searches.
+async function refreshMatched(film,entry,request){
+  const {mediaType:type,tmdbId:id}=entry.metadata;
+  const details=await request('/'+type+'/'+id,{language:'en-US',append_to_response:'credits,external_ids'});
+  const metadata=extractMetadata(details,type,id);
+  if(!metadata.title)throw new Error('Missing TMDB title');
+  if(entry.method==='exact_title_year'&&selectMatch(film,[{...details,type}]).status!=='matched')throw new Error('Existing identity requires review');
+  return {status:'matched',method:entry.method,match:entry.match??{type,id},candidates:entry.candidates??[],metadata:{...entry.metadata,...metadata}};
+}
 export function isFresh(entry,signature,now,{matchedDays=90,unresolvedDays=7}={}){
   if(!entry||entry.fingerprint!==signature||!['matched','unmatched','ambiguous','skipped'].includes(entry.status)||entry.stale)return false;
   if(entry.status==='matched'&&!hasCredits(entry.metadata))return false;
@@ -167,15 +176,17 @@ export function isFresh(entry,signature,now,{matchedDays=90,unresolvedDays=7}={}
 export async function enrichCatalog(films,previous,overrides,request,{now=()=>new Date().toISOString(),concurrency=4,force=false,onProgress=()=>{}}={}){
   validateOverrides(overrides);
   if(!Number.isInteger(concurrency)||concurrency<1||concurrency>8)throw new Error('Invalid concurrency');
-  const entries={...previous};let cursor=0,done=0,reused=0,failed=0,migrated=0,migrationFailed=0,fatal=null;
+  const entries={...previous};let cursor=0,done=0,reused=0,failed=0,migrated=0,migrationFailed=0,refreshed=0,requests=0,fatal=null;
+  const trackedRequest=(...args)=>{requests++;return request(...args);};
   async function worker(){
     while(!fatal&&cursor<films.length){
       const film=films[cursor++], uid=film.filmUid, override=overrides[uid], signature=fingerprint(film,override), checkedAt=now();
       if(!force&&isFresh(previous[uid],signature,checkedAt)){reused++;done++;onProgress(done,films.length);continue;}
-      const migration=!force&&canMigrate(previous[uid],signature);
+      const oldEntry=previous[uid],migration=!force&&canMigrate(oldEntry,signature);
+      const refresh=!force&&!migration&&oldEntry?.status==='matched'&&oldEntry.fingerprint===signature&&validId(oldEntry.metadata?.tmdbId)&&['movie','tv'].includes(oldEntry.metadata?.mediaType)&&(!oldEntry.match||(oldEntry.match.id===oldEntry.metadata.tmdbId&&oldEntry.match.type===oldEntry.metadata.mediaType));
       try{
-        if(migration){entries[uid]=await migrateCredits(previous[uid],request,checkedAt);migrated++;}
-        else {const result=await enrichFilm(film,request,override);entries[uid]={filmUid:uid,fingerprint:signature,checkedAt,...result,...(result.status==='matched'?{creditsCheckedAt:checkedAt}:{})};}
+        if(migration){entries[uid]=await migrateCredits(previous[uid],trackedRequest,checkedAt);migrated++;}
+        else {const result=refresh?await refreshMatched(film,oldEntry,trackedRequest):await enrichFilm(film,trackedRequest,override);if(refresh)refreshed++;entries[uid]={filmUid:uid,fingerprint:signature,checkedAt,...result,...(result.status==='matched'?{creditsCheckedAt:checkedAt}:{})};}
       }catch(error){
         if([401,403].includes(error.status)){fatal=error;return;}
         failed++;
@@ -208,5 +219,5 @@ export async function enrichCatalog(films,previous,overrides,request,{now=()=>ne
     }
     if(e.status!=='matched'||e.stale||!hasCredits(e.metadata))review.push({filmUid:f.filmUid,aliases:f.aliases,status:e.status,stale:!!e.stale,reason:e.reason??e.refreshError??e.creditsRefreshError??(e.status==='matched'&&!hasCredits(e.metadata)?'credits_missing':null),candidates:e.candidates??[]});
   }
-  return {entries:Object.fromEntries(Object.entries(entries).sort(([a],[b])=>a.localeCompare(b))),report:{total:films.length,counts,coverage:films.length?counts.matched/films.length:null,fieldCoverage:fields,creditsFetched,creditsMissing,migrated,migrationFailed,reused,failed,review}};
+  return {entries:Object.fromEntries(Object.entries(entries).sort(([a],[b])=>a.localeCompare(b))),report:{total:films.length,counts,coverage:films.length?counts.matched/films.length:null,fieldCoverage:fields,creditsFetched,creditsMissing,migrated,migrationFailed,refreshed,requests,reused,failed,review}};
 }

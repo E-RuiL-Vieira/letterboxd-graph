@@ -1,5 +1,6 @@
 import {readMembers} from './read-clube-members.mjs';
 import {readSeasons,readJson,seasonFile,dataDir,writeJson} from '../src/clube/config.js';
+import {buildPeopleCatalog} from '../site/clube-people.mjs';
 import {buildPosterCatalog} from '../site/clube-posters.mjs';
 import {analyzeStatistics} from '../src/clube/statistics.js';
 const members=readMembers();
@@ -22,3 +23,9 @@ writeJson(new URL('filter-input.json',dataDir),{members,diaries:minimalDiaries,s
 const posters=buildPosterCatalog([...seasons.flatMap(s=>s.films),...Object.values(minimalDiaries).flatMap(d=>d.diary)],cache.entries,cache.generatedAt,cache.imageConfig);
 writeJson(new URL('poster-catalog.json',dataDir),posters);
 console.log('Poster coverage: '+JSON.stringify({total:posters.total,matched:posters.matched,available:posters.available,missing:posters.missing}));
+
+const people=buildPeopleCatalog(ids,cache.entries,cache.generatedAt);
+writeJson(new URL('people-catalog.json',dataDir),people);
+const audit={schemaVersion:1,sourceCacheGeneratedAt:cache.generatedAt,total:ids.size,matched:people.matched,creditsFetched:people.creditsFetched,posterAvailable:posters.available,fieldCoverage:people.coverage,uniquePeople:Object.keys(people.people).length,cacheBytes:Buffer.byteLength(JSON.stringify(cache)),catalogBytes:Buffer.byteLength(JSON.stringify(people)),genderUnknownOrConflicting:Object.values(people.people).filter(p=>!p.gender).length};
+writeJson(new URL('metadata-audit.json',dataDir),audit);
+console.log('Metadata audit: '+JSON.stringify(audit));

@@ -5,6 +5,8 @@ on:
     paths:
       - 'src/clube/statistics.js'
       - 'site/clube-posters.mjs'
+      - 'site/clube-people.mjs'
+      - 'tests/clube-people.test.js'
       - 'tests/clube-posters.test.js'
       - 'scripts/statistics-clube.mjs'
       - 'tests/clube-statistics.test.js'
@@ -26,13 +28,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22.12'
-      - run: node --test tests/clube-statistics.test.js tests/clube-posters.test.js
+      - run: node --test tests/clube-statistics.test.js tests/clube-posters.test.js tests/clube-people.test.js
       - run: node scripts/statistics-clube.mjs
       - name: Save statistics
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add data/clube/statistics.json data/clube/filter-input.json data/clube/poster-catalog.json
+          git add data/clube/statistics.json data/clube/filter-input.json data/clube/poster-catalog.json data/clube/people-catalog.json data/clube/metadata-audit.json
           if ! git diff --cached --quiet; then
             git commit -m "Generate Clube statistical datasets"
             for attempt in 1 2 3; do

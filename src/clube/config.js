@@ -10,10 +10,14 @@ export function readSeasons(){
   return configs;
 }
 export function seasonFile(year){return new URL('seasons/'+year+'.json',dataDir);}
-export function writeJson(file,value){
+export function writeJson(file,value,{compactEntries=false}={}){
   const path=fileURLToPath(file);
   mkdirSync(dirname(path),{recursive:true});
   const tmp=path+'.tmp';
-  writeFileSync(tmp,JSON.stringify(value,null,2)+'\n');
+  const serialized=compactEntries&&value.entries
+    ? '{\n'+Object.entries(value).map(([k,v])=>JSON.stringify(k)+': '+(k==='entries'?' {\n'+Object.entries(v).map(([id,entry])=>'  '+JSON.stringify(id)+': '+JSON.stringify(entry)).join(',\n')+'\n}':JSON.stringify(v))).join(',\n')+'\n}\n'
+    : JSON.stringify(value,null,2)+'\n';
+  if(compactEntries&&Buffer.byteLength(serialized)>95*1024*1024)throw new Error('TMDB cache exceeds safe GitHub file size; split cache before saving');
+  writeFileSync(tmp,serialized);
   renameSync(tmp,path);
 }

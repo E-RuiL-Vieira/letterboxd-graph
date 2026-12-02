@@ -1,4 +1,5 @@
-import {selectRows,analyzeProfiles,cluster,mds,analyzeExternal,analyzeDiscoveries,analyzeBeforeAfter} from './clube-analytics.mjs';
+import {worldCountries} from './clube-world.mjs';
+import {selectRows,analyzeProfiles,cluster,mds,analyzeExternal,analyzeDiscoveries,analyzeBeforeAfter,analyzeCategoryRatings,geographicProfile} from './clube-analytics.mjs';
 import {analyzeStatistics} from './clube-statistics.js';
 const $=id=>document.getElementById(id);
 const fmt=(x,d=2)=>Number.isFinite(x)?x.toLocaleString('pt-BR',{maximumFractionDigits:d}):'—';
@@ -78,7 +79,7 @@ function renderProfiles(scope,selected,field){
   ranking('collective-affinity','distance',fmt,true);ranking('exclusive','exclusiveShare',pct);ranking('rewatches','rewatchRate',pct);
   const changes=(selected==='all'?names:[selected]).flatMap(n=>p[n].changes),hist=new Map();for(const v of changes)hist.set(v,(hist.get(v)??0)+1);bars('rating-changes',[...hist].sort((a,b)=>a[0]-b[0]).map(([v,count])=>({label:(v>0?'+':'')+fmt(v)+' ★',value:count})));
   const dec=selected==='all'?a.decades:analyzeProfiles(rows.filter(r=>r.username===selected),[selected]).decades;bars('decade-count',dec.map(r=>({label:r.decade+'s',value:r.count})));
-  matrix('spearman',names,a.pairs.values,'spearman',[0,1]);treeChart(a.pairs);mapChart(a.pairs);renderExternal(selected==='all'?rows:rows.filter(r=>r.username===selected),selected);renderDiscoveries(names,selected,field);renderBeforeAfter(selected,field);
+  matrix('spearman',names,a.pairs.values,'spearman',[0,1]);treeChart(a.pairs);mapChart(a.pairs);renderExternal(selected==='all'?rows:rows.filter(r=>r.username===selected),selected);renderDiscoveries(names,selected,field);renderBeforeAfter(selected,field);renderGeography(scope,selected,field,rows);
 }
 
 function externalScatter(id,data,axis,{identity=false,log=false}={}){
@@ -169,4 +170,26 @@ function renderBeforeAfter(selected,field){
   $('comparison-preferences').append(note(comparisonNames[field]+' · '+p.eligible.length+' integrante(s) elegíveis · distância entre distribuições: '+pct(p.shift)+'. Até 12 maiores mudanças; categorias fracionadas nos filmes com múltiplos créditos.'));
   comparisonTable('comparison-ratings',['Métrica','Antes','Depois','Integrantes'],[['Nota média',fmt(a.ratings.before),fmt(a.ratings.after),a.ratings.eligible.length],['Média das medianas do ano de lançamento',fmt(a.years.before,1),fmt(a.years.after,1),a.years.eligible.length]],'Pares com pelo menos '+a.minFilms+' filmes distintos com nota ou ano válido em ambos os períodos, conforme a métrica.');
   comparisonTable('comparison-members',['Integrante','Antes','Depois','Diferença'],a.members.map(m=>{const eligible=p.eligible.includes(m.username),b=m.before.profiles[field].diversity,c=m.after.profiles[field].diversity;return [m.username,eligible?fmt(b):'—',eligible?fmt(c):'—',eligible?(c-b>=0?'+':'')+fmt(c-b):'Amostra insuficiente'];}),comparisonNames[field]+' · diversidade efetiva.');
+}
+
+function renderGeography(scope,selected,field,rows){
+  const d=selected==='all'?scope.overall:scope.members[selected],a=geographicProfile(d.diversity.productionCountries,worldCountries);
+  const byCode=new Map(a.mapped.map(c=>[c.code,c])),max=Math.max(0,...a.mapped.map(c=>c.share??0));
+  const s=svgEl('svg',{viewBox:'0 0 720 290',role:'img','aria-label':'Mapa de países de produção dos filmes',class:'club-world'});
+  const scale=v=>Math.max(.15,Math.sqrt(v/(max||1)));
+  for(const c of worldCountries){
+    const data=byCode.get(c.code),active=Boolean(data&&data.share>0);
+    const p=svgEl('path',{d:c.path,fill:active?'#00b94b':'var(--surface-elevated)','fill-opacity':active?scale(data.share):1,'stroke':'var(--text-primary)','stroke-opacity':.42,'stroke-width':.55,'fill-rule':'evenodd','data-country':c.code??'','data-active':active?'true':'false'});
+    s.append(title(p,(data?.name??c.name)+(data?' · '+pct(data.share)+' · '+fmt(data.weight,1)+' visualizações ponderadas':' · sem registros neste recorte')));
+  }
+  const legend=el('div',undefined,'club-map-legend');
+  for(const [v,t] of [[0,'Sem registros'],[.15,'Baixa'],[.5,'Média'],[1,'Alta']]){const sw=el('span');sw.style.background=v?'#00b94b':'var(--surface-elevated)';sw.style.opacity=v||1;const item=el('span');item.append(sw,el('span',t));legend.append(item);}
+  replace('world-map',s,legend,note('Cobertura: '+a.covered+'/'+a.total+' visualizações ('+pct(a.coverage)+'). Intensidade relativa ao maior percentual do recorte (raiz quadrada). Coproduções dividem o peso entre países.'),note('Limites cartográficos: Natural Earth, escala 1:110 milhões, domínio público. Antártida omitida; fronteiras generalizadas.'));
+  if(a.unmapped.length)$('world-map').append(note('Sem polígono nesta escala, mas incluídos no ranking: '+a.unmapped.map(c=>c.name+' ('+pct(c.share)+')').join(', ')+'.'));
+  const ranking=a.categories.sort((x,y)=>y.weight-x.weight||x.name.localeCompare(y.name));
+  bars('country-ranking',ranking.slice(0,20).map(c=>({label:c.name,value:c.share,detail:fmt(c.weight,1)+' visualizações ponderadas · '+c.count+' registros'})),pct,1);
+  $('country-ranking').append(note(ranking.length+' países com registros · até 20 mais frequentes. Países sem polígono também aparecem quando elegíveis.'));
+  const r=analyzeCategoryRatings(selected==='all'?rows:rows.filter(r=>r.username===selected),input.entries,field);
+  bars('category-ratings',r.slice(0,15).map(c=>({label:c.name,value:c.mean,detail:c.films+' filmes distintos · '+c.ratings+' notas individuais'})),v=>fmt(v)+' ★',5);
+  $('category-ratings').append(note(comparisonNames[field]+' · mínimo de três filmes distintos avaliados. Média das notas por filme, com peso igual por filme; uma nota por integrante e filme.'));
 }

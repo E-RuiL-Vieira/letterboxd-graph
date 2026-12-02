@@ -56,6 +56,8 @@ Rede/grafo de conexões cinematográficas, Sankey, treemap e curva de acumulaç�
 - 8.4: atualização direta de identificações expiradas por ID (90 dias), nova tentativa de ambiguidades e não identificados (7 dias), adiamento de novas tentativas por 24h após falhas, exclusões manuais mantidas até mudança de fingerprint ou --force, --plan sem credencial, contagem de consultas lógicas e timestamp estável quando não há mudança. Cache serializado de forma compacta por entrada, com limite de segurança de 95 MiB. Revisão pendente de validação. A execução anterior já confirmou 2.096 reaproveitamentos e zero consultas por filme.
 - 8.5–8.6: alterações concorrentes na branch já geraram catálogo de profissionais e auditoria inicial (metadata-audit.json); validação específica permanece pendente. Premiações (9) permanecem em etapa própria.
 
+- 8.6: auditoria automática conservadora: nova busca sem filtro de ano e paginação ampliada dos pendentes, mantendo exigência de título e ano exatos e candidato único; casos de diferença de ano ou múltiplas correspondências continuam para revisão. Relatório de identidade, duplicidades e créditos; resultados da execução real pendentes. Não forçar cobertura.
+
 ## Fases 9 e 11 — Wrapped + Awards
 Escopo fechado de premiação (29 categorias). Somente as 29 categorias abaixo foram aprovadas: 23 prêmios de integrantes/duplas, 3 de filmes e 3 de elenco/equipe. As demais opções não selecionadas permanecem fora do escopo atual. Nenhuma premiação artística por votação foi acrescentada.
 

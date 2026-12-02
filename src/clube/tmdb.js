@@ -53,14 +53,14 @@ export function validateOverrides(value){
   }
   return value;
 }
-export async function resolveFilm(film,request,override,{maxPages=3}={}){
+export async function resolveFilm(film,request,override,{maxPages=3,expanded=false}={}){
   if(override?.skip)return {status:'skipped',method:'manual_skip',candidates:[]};
   if(override)return {status:'matched',method:'manual_override',match:{type:override.type,id:override.id},candidates:[]};
   const candidates=[];let truncated=false;
   const aliases=[...new Map(film.aliases.filter(a=>a.title&&a.year).map(a=>[normalizeTitle(a.title)+':'+a.year,a])).values()];
   for(const a of aliases){
     for(const type of ['movie','tv']){
-      const params={query:a.title,language:'en-US',include_adult:true,...(type==='movie'?{year:a.year}:{first_air_date_year:a.year})};
+      const params={query:a.title,language:'en-US',include_adult:true,...(expanded?{}:type==='movie'?{year:a.year}:{first_air_date_year:a.year})};
       for(let page=1;page<=maxPages;page++){
         const result=await request('/search/'+type,{...params,page});
         if(!Array.isArray(result.results)||!Number.isInteger(result.total_pages)||result.total_pages<0)throw new Error('Invalid TMDB search response');
@@ -145,8 +145,8 @@ export function extractMetadata(details,type,id){
     imdbId:str(details.external_ids?.imdb_id??details.imdb_id),posterPath:str(details.poster_path)
   };
 }
-export async function enrichFilm(film,request,override){
-  const resolution=await resolveFilm(film,request,override);
+export async function enrichFilm(film,request,override,options={}){
+  const resolution=await resolveFilm(film,request,override,options);
   if(resolution.status!=='matched')return resolution;
   const {type,id}=resolution.match;
   const details=await request('/'+type+'/'+id,{language:'en-US',append_to_response:'credits,external_ids'});
@@ -192,26 +192,29 @@ export function planCache(films,previous,overrides,now,options={}){
   for(const film of films)actions[cacheAction(previous[film.filmUid],fingerprint(film,overrides[film.filmUid]),now,options)]++;
   return actions;
 }
-export async function enrichCatalog(films,previous,overrides,request,{now=()=>new Date().toISOString(),concurrency=4,force=false,onProgress=()=>{}}={}){
+export async function enrichCatalog(films,previous,overrides,request,{now=()=>new Date().toISOString(),concurrency=4,force=false,audit=false,onProgress=()=>{}}={}){
   validateOverrides(overrides);
   if(!Number.isInteger(concurrency)||concurrency<1||concurrency>8)throw new Error('Invalid concurrency');
-  const entries={...previous};let cursor=0,done=0,reused=0,failed=0,migrated=0,migrationFailed=0,refreshed=0,requests=0,deferred=0,resolved=0,fatal=null;
+  const entries={...previous};let cursor=0,done=0,reused=0,failed=0,migrated=0,migrationFailed=0,refreshed=0,requests=0,deferred=0,resolved=0,auditTried=0,auditRecovered=0,fatal=null;
   const trackedRequest=(...args)=>{requests++;return request(...args);};
   async function worker(){
     while(!fatal&&cursor<films.length){
       const film=films[cursor++], uid=film.filmUid, override=overrides[uid], signature=fingerprint(film,override), checkedAt=now();
-      const oldEntry=previous[uid],action=cacheAction(oldEntry,signature,checkedAt,{force});
+      const oldEntry=previous[uid],auditRetry=audit&&!override&&oldEntry?.fingerprint===signature&&['ambiguous','unmatched'].includes(oldEntry.status)&&oldEntry.auditVersion!==1;
+      const action=auditRetry?'resolve':cacheAction(oldEntry,signature,checkedAt,{force});
+      if(auditRetry)auditTried++;
       if(action==='reuse'||action==='defer'){if(action==='reuse')reused++;else deferred++;done++;onProgress(done,films.length);continue;}
       const migration=action==='migrate',refresh=action==='refresh';
       if(action==='resolve')resolved++;
       try{
         if(migration){entries[uid]=await migrateCredits(previous[uid],trackedRequest,checkedAt);migrated++;}
-        else {const result=refresh?await refreshMatched(film,oldEntry,trackedRequest):await enrichFilm(film,trackedRequest,override);if(refresh)refreshed++;entries[uid]={filmUid:uid,fingerprint:signature,checkedAt,...result,...(result.status==='matched'?{creditsCheckedAt:checkedAt}:{})};}
+        else {const result=refresh?await refreshMatched(film,oldEntry,trackedRequest):await enrichFilm(film,trackedRequest,override,auditRetry?{maxPages:10,expanded:true}:{});if(auditRetry){result.auditVersion=1;result.auditCheckedAt=checkedAt;if(result.status==='matched')auditRecovered++;}if(refresh)refreshed++;entries[uid]={filmUid:uid,fingerprint:signature,checkedAt,...result,...(result.status==='matched'?{creditsCheckedAt:checkedAt}:{})};}
       }catch(error){
         if([401,403].includes(error.status)){fatal=error;return;}
         failed++;
         const old=previous[uid];
         if(migration){migrationFailed++;entries[uid]={...old,lastCreditsAttemptAt:checkedAt,creditsRefreshError:'request_failed'};}
+        else if(auditRetry){entries[uid]={...old,auditLastAttemptAt:checkedAt,auditError:'request_failed'};}
         else if(old?.status==='matched'&&old.fingerprint===signature&&old.metadata){
           entries[uid]={...old,stale:true,lastAttemptAt:checkedAt,refreshError:error.code==='identity_mismatch'?'identity_mismatch':error.status===404?'not_found':'request_failed'};
         }else{
@@ -237,7 +240,7 @@ export async function enrichCatalog(films,previous,overrides,request,{now=()=>ne
         if(Array.isArray(value)?value.length>0:value!==null&&value!==undefined)fields[field]++;
       }
     }
-    if(e.status!=='matched'||e.stale||!hasCredits(e.metadata))review.push({filmUid:f.filmUid,aliases:f.aliases,status:e.status,stale:!!e.stale,reason:e.reason??e.refreshError??e.creditsRefreshError??(e.status==='matched'&&!hasCredits(e.metadata)?'credits_missing':null),candidates:e.candidates??[]});
+    if(e.status!=='matched'||e.stale||!hasCredits(e.metadata))review.push({filmUid:f.filmUid,aliases:f.aliases,status:e.status,stale:!!e.stale,auditError:e.auditError??null,auditCheckedAt:e.auditCheckedAt??null,reason:e.reason??e.refreshError??e.creditsRefreshError??(e.status==='matched'&&!hasCredits(e.metadata)?'credits_missing':null),candidates:e.candidates??[]});
   }
-  return {entries:Object.fromEntries(Object.entries(entries).sort(([a],[b])=>a.localeCompare(b))),report:{total:films.length,counts,coverage:films.length?counts.matched/films.length:null,fieldCoverage:fields,creditsFetched,creditsMissing,migrated,migrationFailed,refreshed,requests,reused,deferred,resolved,failed,review}};
+  return {entries:Object.fromEntries(Object.entries(entries).sort(([a],[b])=>a.localeCompare(b))),report:{total:films.length,counts,coverage:films.length?counts.matched/films.length:null,fieldCoverage:fields,creditsFetched,creditsMissing,migrated,migrationFailed,refreshed,requests,reused,deferred,resolved,auditTried,auditRecovered,failed,review}};
 }

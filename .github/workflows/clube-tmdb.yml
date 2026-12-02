@@ -46,14 +46,14 @@ jobs:
       - name: Enrich metadata
         env:
           TMDB_API_READ_ACCESS_TOKEN: ${{ secrets.TMDB_API_READ_ACCESS_TOKEN }}
-        run: node scripts/enrich-clube.mjs
+        run: node scripts/enrich-clube.mjs --audit
       - name: Save cache and quality report
         shell: bash
         run: |
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add data/clube/tmdb-cache.json data/clube/tmdb-coverage.json data/clube/tmdb-review.json
+          git add data/clube/tmdb-cache.json data/clube/tmdb-coverage.json data/clube/tmdb-review.json data/clube/tmdb-identity-audit.json
           if ! git diff --cached --quiet; then
             git commit -m "Enrich Clube do Filme metadata from TMDB"
             for attempt in 1 2 3; do

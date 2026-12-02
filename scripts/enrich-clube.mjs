@@ -1,3 +1,4 @@
+import {auditIdentity} from '../src/clube/tmdb-audit.js';
 import { posterConfiguration } from '../site/clube-posters.mjs';
 import { readMembers } from './read-clube-members.mjs';
 import { readSeasons, readJson, seasonFile, dataDir, writeJson } from '../src/clube/config.js';
@@ -9,7 +10,7 @@ const readOptional=(file,fallback)=>{
 };
 async function main(){
   const args=process.argv.slice(2);
-  if(args.some(a=>!['--check','--force','--inventory','--plan'].includes(a)))throw new Error('Unknown TMDB option');
+  if(args.some(a=>!['--check','--force','--inventory','--plan','--audit'].includes(a)))throw new Error('Unknown TMDB option');
   if(args.includes('--check')){
     const request=createTmdbClient(process.env.TMDB_API_READ_ACCESS_TOKEN);
     const config=await request('/configuration');
@@ -43,7 +44,7 @@ async function main(){
   console.log('TMDB authentication OK (configuration endpoint)');
   const imageConfig=posterConfiguration(config);
   const {entries,report}=await enrichCatalog(films,cache.entries,overrides,request,{
-    force,onProgress:(done,total)=>{if(done%100===0||done===total)console.log('Processed '+done+'/'+total);}
+    force,audit:args.includes('--audit'),onProgress:(done,total)=>{if(done%100===0||done===total)console.log('Processed '+done+'/'+total);}
   });
   if(report.failed===films.length)throw new Error('Every film request failed; preserving cache');
   const generatedAt=new Date().toISOString();
@@ -54,6 +55,9 @@ async function main(){
   const {review,...summary}=report;
   writeJson(new URL('tmdb-coverage.json',dataDir),{schemaVersion:1,generatedAt,sourceCacheGeneratedAt:cacheGeneratedAt,missingUid,...summary});
   writeJson(new URL('tmdb-review.json',dataDir),{schemaVersion:1,generatedAt,sourceCacheGeneratedAt:cacheGeneratedAt,films:review});
+  const identityAudit=auditIdentity(films,entries);
+  writeJson(new URL('tmdb-identity-audit.json',dataDir),{schemaVersion:1,sourceCacheGeneratedAt:cacheGeneratedAt,...identityAudit});
+  console.log('TMDB identity audit: '+JSON.stringify({pending:identityAudit.pending.length,issues:identityAudit.issues.length,duplicateIdentities:identityAudit.duplicateIdentities.length}));
   console.log('TMDB coverage: '+JSON.stringify(summary));
   if(report.failed)console.warn('::warning::Some TMDB requests failed; inspect tmdb-review.json. Previous valid matches were preserved where possible.');
 }

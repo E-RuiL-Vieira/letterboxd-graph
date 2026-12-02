@@ -115,3 +115,15 @@ test('offline plan distinguishes refresh, resolution and deferred retries',async
  assert.equal(cacheAction(old,fingerprint(film,{skip:true}),now()),'resolve');
  assert.equal(cacheAction(old,sig,now(),{force:true}),'resolve');
 });
+
+test('audit retries unresolved entries despite freshness, expands search and never relaxes exact title/year',async()=>{
+ const old={status:'unmatched',fingerprint:fingerprint(film),checkedAt:now(),reason:'no_exact_title_year',candidates:[]};
+ const paths=[];
+ const a=await enrichCatalog([film],{'film:1':old},{},async(path,params)=>{
+  paths.push(path);if(path.startsWith('/search/')){assert.equal(params.year,undefined);assert.equal(params.first_air_date_year,undefined);return {total_pages:1,results:path.endsWith('/movie')?[hit]:[]};}return details;
+ },{now,audit:true});
+ assert.equal(a.report.auditTried,1);assert.equal(a.report.auditRecovered,1);assert.equal(a.entries['film:1'].status,'matched');
+ const b=await enrichCatalog([film],{'film:1':old},{},async path=>({total_pages:1,results:path.endsWith('/movie')?[{...hit,release_date:'2002-01-01'}]:[]}),{now,audit:true});
+ assert.equal(b.report.auditRecovered,0);assert.equal(b.entries['film:1'].auditVersion,1);
+ const c=await enrichCatalog([film],b.entries,{},async()=>{throw Error('unexpected')},{now,audit:true});assert.equal(c.report.auditTried,0);assert.equal(c.report.reused,1);
+});

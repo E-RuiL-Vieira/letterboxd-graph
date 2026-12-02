@@ -1,26 +1,20 @@
-name: Clube presentations 2026
+name: Clube annual package
 on:
-  push:
-    branches: [feat/clube-dashboard]
-    paths:
-      - 'scripts/build-clube-presentations.py'
-      - 'scripts/export-clube-charts.mjs'
-      - 'scripts/test-clube-browser.mjs'
-      - 'src/clube/awards.js'
-      - 'site/clube-wrapped*'
-      - 'site/clube-analytics.mjs'
-      - 'data/clube/presentation-names.json'
-      - '.github/workflows/clube-presentations.yml'
   workflow_dispatch:
+    inputs:
+      refresh_data:
+        description: 'Atualizar diários, lista oficial e TMDB antes da geração'
+        type: boolean
+        default: true
 permissions:
   contents: read
 concurrency:
-  group: clube-presentations-${{ github.ref }}
+  group: clube-annual-package-${{ github.ref }}
   cancel-in-progress: false
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -31,42 +25,60 @@ jobs:
           python-version: '3.12'
       - run: npm ci --ignore-scripts
       - run: npx puppeteer browsers install chrome
-      - run: python -m pip install python-pptx==1.0.2 matplotlib==3.10.8
-      - run: node --check site/clube-wrapped.js
+      - run: python -m pip install python-pptx==1.0.2 matplotlib==3.10.8 curl_cffi==0.14.0
+      - run: sudo apt-get update && sudo apt-get install -y libreoffice-impress poppler-utils fonts-liberation fonts-dejavu-core
       - run: npm run test:clube
+      - name: Validate annual configuration
+        id: config
+        run: |
+          set -euo pipefail
+          node scripts/annual-config.mjs prepare
+          YEAR=$(node scripts/annual-config.mjs year)
+          echo "year=$YEAR" >> "$GITHUB_OUTPUT"
+          echo "CLUBE_ANNUAL_CONFIG=clube-annual.json" >> "$GITHUB_ENV"
+      - name: Prepare private trophy
+        env:
+          CLUBE_TROPHY_BASE64: ${{ secrets.CLUBE_TROPHY_BASE64 }}
+        run: python scripts/prepare-clube-trophy.py
+      - name: Refresh configured members
+        if: inputs.refresh_data
+        shell: bash
+        run: |
+          set -euo pipefail
+          users=$(node scripts/annual-config.mjs members)
+          while IFS= read -r username; do
+            node src/cli.js "$username" -o "images/members/$username/graph" -s all -c 0 --review-years all
+          done <<< "$users"
+      - name: Refresh official list
+        if: inputs.refresh_data
+        run: node scripts/collect-clube-lists.mjs
+      - name: Refresh TMDB metadata
+        if: inputs.refresh_data
+        env:
+          TMDB_API_READ_ACCESS_TOKEN: ${{ secrets.TMDB_API_READ_ACCESS_TOKEN }}
+        run: node scripts/enrich-clube.mjs
       - run: node scripts/analyze-clube.mjs
       - run: node scripts/statistics-clube.mjs
       - run: npm run build:site
-      - run: node scripts/export-clube-charts.mjs 2026 --dark --display-names
-      - run: node scripts/export-clube-visuals.mjs 2026
-      - name: Official Letterboxd logo for dark backgrounds
+      - name: Export each scope and individual map
+        env:
+          YEAR: ${{ steps.config.outputs.year }}
         run: |
-          mkdir -p exports/wrapped/2026/apresentacoes
-          curl --fail --location --retry 3 --max-time 60 'https://a.ltrbxd.com/logos/letterboxd-logo-h-neg-rgb-1000px.png' -o exports/wrapped/2026/apresentacoes/letterboxd-logo.png
-          python -c "from PIL import Image; Image.open('exports/wrapped/2026/apresentacoes/letterboxd-logo.png').verify()"
-      - name: Generate both editable presentations
-        run: python scripts/build-clube-presentations.py
+          node scripts/export-clube-charts.mjs "$YEAR" --dark --display-names --annual-package
+          node scripts/export-clube-visuals.mjs "$YEAR"
+      - name: Official Letterboxd logo
+        env:
+          YEAR: ${{ steps.config.outputs.year }}
+        run: |
+          mkdir -p "exports/wrapped/$YEAR/apresentacoes"
+          curl --fail --location --retry 3 --max-time 60 'https://a.ltrbxd.com/logos/letterboxd-logo-h-neg-rgb-1000px.png' -o "exports/wrapped/$YEAR/apresentacoes/letterboxd-logo.png"
+      - name: Build the annual package
+        env:
+          YEAR: ${{ steps.config.outputs.year }}
+        run: python scripts/build-clube-presentations.py "$YEAR"
       - uses: actions/upload-artifact@v4
         with:
-          name: Cartoes-individuais-2026
-          path: exports/wrapped/2026/graficos/individuais/*/cartao/*.png
-          if-no-files-found: error
-          retention-days: 90
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Wrapped-2026
-          path: exports/wrapped/2026/apresentacoes/Wrapped-2026.pptx
-          if-no-files-found: error
-          retention-days: 90
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Gabi-de-Ouro-2026-SPOILERS
-          path: exports/wrapped/2026/apresentacoes/Gabi-de-Ouro-2026-SPOILERS.pptx
-          if-no-files-found: error
-          retention-days: 90
-      - uses: actions/upload-artifact@v4
-        with:
-          name: apresentacoes-2026-manifesto-SPOILERS
-          path: exports/wrapped/2026/apresentacoes/manifesto.json
+          name: Clube-do-Filme-${{ steps.config.outputs.year }}-SPOILERS
+          path: exports/wrapped/${{ steps.config.outputs.year }}/entrega/
           if-no-files-found: error
           retention-days: 90

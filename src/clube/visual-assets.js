@@ -26,6 +26,7 @@ export function planVisualAssets(input,posters,awards,year){
  add(collections,'coletivos/consensuais',summary.consensus,regular);
  add(collections,'coletivos/controversos',summary.controversial,regular);
  add(collections,'coletivos/lista-oficial',season.films,regular);
+ add(collections,'coletivos/club/mais-vistos',wrappedSummary(input,posters,year,'club').posters.films,regular);
  for(const u of input.members){
    const a=wrappedSummary(input,posters,year,'both',u),m=memberView(input,posters,u,String(year),'both');
    add(collections,'individuais/'+u+'/mais-vistos',a.posters.films,regular);

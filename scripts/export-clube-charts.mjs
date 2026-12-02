@@ -7,7 +7,7 @@ import sharp from 'sharp';
 import assert from 'node:assert/strict';
 const displayNames=JSON.parse(await readFile('data/clube/presentation-names.json','utf8'));
 const args=process.argv.slice(2),year=args.find(a=>/^\d{4}$/.test(a))??'2026',theme=args.includes('--dark')?'dark':'light';
-if(args.some(a=>a!==year&&a!=='--dark'&&a!=='--display-names'))throw Error('Usage: node scripts/export-clube-charts.mjs [year] [--dark]');
+if(args.some(a=>a!==year&&a!=='--dark'&&a!=='--display-names'&&a!=='--annual-package'))throw Error('Usage: node scripts/export-clube-charts.mjs [year] [--dark]');
 const root=path.resolve('exports/wrapped',year,'graficos'),base='http://127.0.0.1:8766';
 const server=spawn('python3',['-m','http.server','8766','--bind','127.0.0.1','--directory','_site'],{stdio:'ignore'});
 const manifest={schemaVersion:1,season:Number(year),theme,pixelRatio:2,generatedAt:new Date().toISOString(),source:'Letterboxd + TMDB',files:[],warnings:[]};
@@ -77,9 +77,20 @@ try{
  await open(page,'clube.html');await page.select('#season',year);await page.select('#scope','both');await page.select('#category','directors');
  for(const id of dashboardIds)await capture(page,id,'coletivos/dashboard',year+' · todos os integrantes · todos os filmes · diretores');
  for(const field of ['productionCountries','genres']){await page.select('#category',field);for(const id of categoryIds)await capture(page,id,'coletivos/dashboard/'+field,year+' · todos os integrantes · todos os filmes · '+(field==='genres'?'gêneros':'países'));}
+ // The annual package needs independently rendered club-only charts, never reused all-film images.
+ if(args.includes('--annual-package')){await page.select('#scope','club');await page.select('#category','directors');
+ for(const id of dashboardIds.filter(id=>id!=='diversity-scopes'))await capture(page,id,'coletivos/club/dashboard',year+' · todos os integrantes · apenas filmes do clube · diretores');
+ for(const field of ['productionCountries','genres']){await page.select('#category',field);for(const id of categoryIds.filter(id=>id!=='diversity-scopes'))await capture(page,id,'coletivos/club/dashboard/'+field,year+' · filmes do clube · '+field);}
+ await page.select('#scope','both');await page.select('#category','productionCountries');
+ for(const u of input.members){await page.select('#member',u);await capture(page,'world-map','individuais/'+safe(u),year+' · '+u+' · todos os filmes · países');}
+ await page.select('#member','all');}
  for(const scope of ['club','outside']){await page.select('#scope',scope);for(const id of ['histogram','boxplot','scatter','frequency','decade-count','radar'])await capture(page,id,'coletivos/'+scope,year+' · '+(scope==='club'?'dentro do clube':'fora do clube'));}
  await open(page,'clube-wrapped.html?season='+year);for(const id of wrappedIds)await capture(page,id,'coletivos/wrapped',year+' · retrospectiva coletiva · todos os filmes');
  for(const field of prefFields){await page.select('#pref-field',field);for(const id of prefIds)await capture(page,id,'coletivos/preferencias/'+field,year+' · '+field+' · coletivo');}
+ if(args.includes('--annual-package')){
+   await page.select('#scope','club');for(const id of wrappedIds.filter(id=>id!=='wrapped-scopes'))await capture(page,id,'coletivos/club/wrapped',year+' · retrospectiva coletiva · apenas filmes do clube');
+   for(const field of prefFields){await page.select('#pref-field',field);for(const id of prefIds)await capture(page,id,'coletivos/club/preferencias/'+field,year+' · '+field+' · filmes do clube');}
+ }
  for(const u of input.members){
    await open(page,'clube-member.html?'+new URLSearchParams({member:u,season:year,scope:'both'}));
    for(const id of memberIds)await capture(page,id,'individuais/'+safe(u),year+' · '+u+' · todos os filmes · gêneros');
@@ -87,7 +98,7 @@ try{
    await open(page,'clube-wrapped.html?'+new URLSearchParams({season:year,member:u}));
    await capture(page,'wrapped-share-card','individuais/'+safe(u)+'/cartao',year+' · '+u);
    for(const field of prefFields){await page.select('#pref-field',field);for(const id of ['pref-ratings','pref-frequency','pref-scatter'])await capture(page,id,'individuais/'+safe(u)+'/preferencias/'+field,year+' · '+u+' · '+field);}
-   for(const id of ['wrapped-calendar','wrapped-extremes','wrapped-runtime','wrapped-popularity','wrapped-dna','wrapped-discoveries','wrapped-scopes'])await capture(page,id,'individuais/'+safe(u)+'/wrapped',year+' · '+u+' · retrospectiva anual');
+   for(const id of (args.includes('--annual-package')?wrappedIds.filter(id=>!['wrapped-jaccard','wrapped-pearson','wrapped-mds','wrapped-tree','wrapped-consensus','wrapped-controversial'].includes(id)):['wrapped-calendar','wrapped-extremes','wrapped-runtime','wrapped-popularity','wrapped-dna','wrapped-discoveries','wrapped-scopes']))await capture(page,id,'individuais/'+safe(u)+'/wrapped',year+' · '+u+' · retrospectiva anual');
  }
  await open(page,'clube-wrapped.html?season='+year);const actual=awards.seasons.find(s=>String(s.year)===year);assert.equal(actual?.awards.length,24);
  for(let i=0;i<actual.awards.length;i++){const a=actual.awards[i];await page.evaluate(index=>{const card=document.querySelectorAll('.club-award-card')[index];card.id='award-export-'+index;card.querySelector('button').click();},i);await capture(page,'award-export-'+i,'gabi-de-ouro/SPOILERS/'+a.id,year+' · Gabi de Ouro · '+a.name);}

@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
+import {readAnnualConfig} from '../src/clube/annual-config.js';
 
 export function parseMembers(text) {
   const members = [];
@@ -19,8 +20,9 @@ export function parseMembers(text) {
   return members;
 }
 
-export function readMembers(file = new URL('../clube-members.txt', import.meta.url)) {
-  return parseMembers(readFileSync(file, 'utf8'));
+export function readMembers(file) {
+  if(file===undefined&&process.env.CLUBE_ANNUAL_CONFIG)return readAnnualConfig().members.map(m=>m.username);
+  return parseMembers(readFileSync(file??new URL('../clube-members.txt', import.meta.url), 'utf8'));
 }
 
 if (process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url) {

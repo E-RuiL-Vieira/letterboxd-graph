@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T01:00:03.472Z",
+  "generatedAt": "2026-12-02T01:01:53.528Z",
+  "sourceCacheGeneratedAt": "2026-12-02T01:00:03.472Z",
   "missingUid": 0,
   "total": 2096,
   "counts": {
@@ -34,5 +35,7 @@
   "refreshed": 0,
   "requests": 0,
   "reused": 2096,
+  "deferred": 0,
+  "resolved": 0,
   "failed": 0
 }

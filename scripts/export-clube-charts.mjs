@@ -89,7 +89,7 @@ try{
    for(const field of prefFields){await page.select('#pref-field',field);for(const id of ['pref-ratings','pref-frequency','pref-scatter'])await capture(page,id,'individuais/'+safe(u)+'/preferencias/'+field,year+' · '+u+' · '+field);}
    for(const id of ['wrapped-calendar','wrapped-extremes','wrapped-runtime','wrapped-popularity','wrapped-dna','wrapped-discoveries','wrapped-scopes'])await capture(page,id,'individuais/'+safe(u)+'/wrapped',year+' · '+u+' · retrospectiva anual');
  }
- await open(page,'clube-wrapped.html?season='+year);const actual=awards.seasons.find(s=>String(s.year)===year);assert.equal(actual?.awards.length,27);
+ await open(page,'clube-wrapped.html?season='+year);const actual=awards.seasons.find(s=>String(s.year)===year);assert.equal(actual?.awards.length,24);
  for(let i=0;i<actual.awards.length;i++){const a=actual.awards[i];await page.evaluate(index=>{const card=document.querySelectorAll('.club-award-card')[index];card.id='award-export-'+index;card.querySelector('button').click();},i);await capture(page,'award-export-'+i,'gabi-de-ouro/SPOILERS/'+a.id,year+' · Gabi de Ouro · '+a.name);}
  assert.deepEqual(errors,[],'Browser errors');
  manifest.warnings.push('Galerias de pôsteres e imagens remotas ficam na fase 12.3. SVG apenas para gráficos vetoriais existentes; PNG para todos os painéis. Premiações na pasta SPOILERS.');

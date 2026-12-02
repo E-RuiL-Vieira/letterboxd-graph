@@ -28,9 +28,6 @@ export const awardDefinitions=[
  ["30","O Nerd","max","preferência relativa por gênero"],
  ["31","O Hater","min","rejeição relativa por gênero"],
  ["32","Relação Tóxica","max","frequência × rejeição relativa"],
- ["23","Cult Classic","max","nota média do clube em filmes pouco populares"],
- ["24","Injustiçado pelo Público","max","diferença positiva clube menos TMDB"],
- ["25","Superestimado pelo Público","min","diferença negativa clube menos TMDB"],
  ["01","Membro de Ouro","max","filmes da lista oficial"]
 ].map(([id,name,direction,unit])=>({id,name,direction,unit}));
 const validRating=x=>Number.isFinite(x)&&x>=.5&&x<=5;
@@ -111,17 +108,7 @@ export function calculateAwards(season,members,diaries,entries,options={}){
   if(A.size>=rules.minPairRatings&&B.size>=rules.minPairRatings&&common.length>0)put('10',candidate(id,label,common.length/union,common.length,union,{members:[a,b]}));
   if(rated.length>=rules.minPairRatings){const r=pearson(rated.map(k=>A.get(k).rating),rated.map(k=>B.get(k).rating));if(r!==null){const c=candidate(id,label,r,rated.length,common.length,{members:[a,b]});put('09',c);put('11',c);}}
  }
- const popularities=[...films.values()].map(rs=>metadata(rs[0],entries).popularity).filter(v=>Number.isFinite(v)&&v>=0);
- const cutoff=popularities.length>=rules.minFilms?quantile(popularities,rules.lowPopularityQuantile):null;
- for(const [uid,rs] of films){
-  const rated=rs.filter(r=>validRating(r.rating));if(rated.length<rules.minFilmRatings)continue;
-  const score=mean(rated.map(r=>r.rating)),m=metadata(rs[0],entries),label=rs[0].title??uid;
-  if(cutoff!==null&&Number.isFinite(m.popularity)&&m.popularity>=0&&m.popularity<=cutoff)put('23',candidate(uid,label,score,rated.length,members.length,{popularity:m.popularity,popularityCutoff:cutoff}));
-  if(Number.isFinite(m.voteAverage)&&m.voteAverage>=0&&m.voteAverage<=10&&Number.isFinite(m.voteCount)&&m.voteCount>=rules.minPublicVotes){
-   const delta=score-m.voteAverage/2,c=candidate(uid,label,delta,rated.length,members.length,{clubRating:score,publicRating:m.voteAverage/2,publicVotes:m.voteCount});
-   if(delta>0)put('24',c);if(delta<0)put('25',c);
-  }
- }
 
- return {year:season.year,asOf:p.asOf,memberCount:members.length,viewings:rows.length,distinctFilms:films.size,rules,popularityCutoff:cutoff,awards:awardDefinitions.map(d=>result(d,lists[d.id]))};
+
+ return {year:season.year,asOf:p.asOf,memberCount:members.length,viewings:rows.length,distinctFilms:films.size,rules,awards:awardDefinitions.map(d=>result(d,lists[d.id]))};
 }

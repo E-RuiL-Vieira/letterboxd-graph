@@ -99,13 +99,13 @@ try {
   await page.goto(base+'/clube-wrapped.html',{waitUntil:'networkidle0'});
   await page.waitForFunction(()=>{const s=document.querySelector('#status')?.textContent;return s==='Dados carregados.'||s?.startsWith('Não foi possível');}).catch(async e=>{throw Error('Wrapped · '+await page.$eval('#status',s=>s.textContent)+' · '+errors.join('; ')+' · '+e.message);});
   assert.equal(await page.$eval('#status',s=>s.textContent),'Dados carregados.');
-  assert.equal(await page.evaluate(()=>document.querySelectorAll('.club-award-card').length),27);
+  assert.equal(await page.evaluate(()=>document.querySelectorAll('.club-award-card').length),24);
   assert.equal(await page.evaluate(()=>document.querySelectorAll('.club-award-winner').length),0);
   for(const field of ['genres','productionCountries','directors','decades']){await page.select('#pref-field',field);for(const id of ['pref-ratings','pref-heatmap','pref-frequency','pref-scatter'])assert.ok(await page.$('#'+id+' > *'));}
   await page.click('.club-award-card:last-child button');
   assert.ok(await page.$('.club-award-winner'));
   const years=await page.$$eval('#season option',els=>els.map(e=>e.value));
-  for(const y of years){await page.select('#season',y);assert.equal(await page.evaluate(()=>document.querySelectorAll('.club-award-card').length),27);assert.equal(await page.evaluate(()=>document.querySelectorAll('.club-award-winner').length),0);}
+  for(const y of years){await page.select('#season',y);assert.equal(await page.evaluate(()=>document.querySelectorAll('.club-award-card').length),24);assert.equal(await page.evaluate(()=>document.querySelectorAll('.club-award-winner').length),0);}
   await page.select('#member',await page.$eval('#member option:nth-child(2)',e=>e.value));await page.select('#scope','outside');
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false);
   await page.screenshot({path:'preview-screenshots/wrapped-mobile.png',fullPage:true});

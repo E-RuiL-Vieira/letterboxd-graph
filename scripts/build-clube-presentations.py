@@ -2,6 +2,9 @@
 from pathlib import Path
 import json, math, re, sys, random, zipfile
 from PIL import Image
+from matplotlib.mathtext import math_to_image
+from matplotlib.font_manager import FontProperties
+from io import BytesIO
 from pptx import Presentation
 from pptx.util import Inches, Pt
 from pptx.dml.color import RGBColor
@@ -31,7 +34,7 @@ assert charts['diarySnapshots']==stats['diarySnapshots']==awards['diarySnapshots
 season=next(s for s in stats['seasons'] if s['year']==YEAR)
 annual=next(s for s in awards['seasons'] if s['year']==YEAR)
 pseason=next(s for s in participation['seasons'] if s['year']==YEAR)
-assert [a['id'] for a in annual['awards']]==["02","03","18","04","05","06","07","08","28","29","20","09","10","11","12","13","14","16","17","21","30","31","32","23","24","25","01"]
+assert [a['id'] for a in annual['awards']]==["02","03","18","04","05","06","07","08","28","29","20","09","10","11","12","13","14","16","17","21","30","31","32","01"]
 order=annual['awards']
 assert order[-1]['id']=='01'
 OUT.mkdir(parents=True,exist_ok=True)
@@ -136,11 +139,11 @@ related={
 core=['wrapped-calendar','wrapped-months','wrapped-ratings','wrapped-participation','wrapped-scopes','wrapped-extremes','wrapped-runtime','wrapped-popularity','wrapped-decades','wrapped-genres','wrapped-countries','wrapped-directors','wrapped-dna','wrapped-discoveries','wrapped-jaccard','wrapped-pearson','wrapped-mds','wrapped-tree','wrapped-consensus','wrapped-controversial']
 related.update({'30':'coletivos/preferencias/genres/pref-heatmap.png','31':'coletivos/preferencias/genres/pref-heatmap.png','32':'coletivos/preferencias/genres/pref-scatter.png'})
 related={a['id']:related[a['id']] for a in order}
-formulas={"10":"max J(A,B) = |A ∩ B| / |A ∪ B|","11":"min r(A,B) = cov(A,B) / (sₐ sᵦ)","12":"maxᵤ média(dᵤ,𝒇 | média dos pares ≤ 2,5)","13":"minᵤ média(dᵤ,𝒇 | média dos pares ≥ 4)","14":"maxᵤ (1/n) Σ𝒇 |dᵤ,𝒇|","16":"minᵤ (1/n) Σ𝒇 dᵤ,𝒇","17":"maxᵤ (1/n) Σ𝒇 dᵤ,𝒇","18":"maxᵤ Nᵣₑᵥ / Nᵥᵢₛ","20":"minᵤ mediana(popularidadeᵢ)","21":"minᵤ (1/n) Σ𝒇 |dᵤ,𝒇|","23":"max𝒇 x̄𝒇, para P𝒇 ≤ Q₂₅(P)","24":"max𝒇 (x̄𝒇 − TMDB𝒇 / 2)","25":"min𝒇 (x̄𝒇 − TMDB𝒇 / 2)","28":"minᵤ mediana(tᵢ)","29":"maxᵤ mediana(tᵢ)","30":"maxᵤ,𝓰 (x̄ᵤ,𝓰 − x̄ᵤ)","31":"minᵤ,𝓰 (x̄ᵤ,𝓰 − x̄ᵤ)","32":"maxᵤ,𝓰 pᵤ,𝓰 max(0, x̄ᵤ − x̄ᵤ,𝓰)","02":"maxᵤ Σᵢ tᵤᵢ","03":"maxᵤ |{datas de visualização}|","04":"maxᵤ exp(−Σₖ pₖ ln pₖ)","05":"maxᵤ exp(−Σₖ pₖ ln pₖ)","06":"maxᵤ exp(−Σₖ pₖ ln pₖ)","07":"minᵤ mediana(anoᵢ)","08":"maxᵤ mediana(anoᵢ)","09":"max r(A,B) = cov(A,B) / (sₐ sᵦ)","01":"maxᵤ |Fᵤ ∩ Fclube|"}
+formulas={"10":"\\max_{A,B}\\ \\frac{|A\\cap B|}{|A\\cup B|}","11":"\\min_{A,B}\\ \\frac{\\sum_i(a_i-\\bar a)(b_i-\\bar b)}{\\sqrt{\\sum_i(a_i-\\bar a)^2\\sum_i(b_i-\\bar b)^2}}","12":"\\max_u\\ \\mathrm{media}(d_{u,f}\\mid\\bar{x}_{-u,f}\\leq2.5)","13":"\\min_u\\ \\mathrm{media}(d_{u,f}\\mid\\bar{x}_{-u,f}\\geq4)","14":"\\max_u\\frac{1}{n}\\sum_f|d_{u,f}|","16":"\\min_u\\frac{1}{n}\\sum_fd_{u,f}","17":"\\max_u\\frac{1}{n}\\sum_fd_{u,f}","18":"\\max_u\\frac{N_{\\mathrm{rev},u}}{N_{\\mathrm{vis},u}}","20":"\\min_u\\ \\mathrm{mediana}(P_{u,i})","21":"\\min_u\\frac{1}{n}\\sum_f|d_{u,f}|","28":"\\min_u\\ \\mathrm{mediana}(t_{u,i})","29":"\\max_u\\ \\mathrm{mediana}(t_{u,i})","30":"\\max_{u,g}(\\bar{x}_{u,g}-\\bar{x}_u)","31":"\\min_{u,g}(\\bar{x}_{u,g}-\\bar{x}_u)","32":"\\max_{u,g}p_{u,g}\\max(0,\\bar{x}_u-\\bar{x}_{u,g})","02":"\\max_u\\sum_i t_{u,i}","03":"\\max_u|\\{\\mathrm{datas}_{u,i}\\}|","04":"\\max_u\\exp(-\\sum_k p_{u,k}\\ln p_{u,k})","05":"\\max_u\\exp(-\\sum_k p_{u,k}\\ln p_{u,k})","06":"\\max_u\\exp(-\\sum_k p_{u,k}\\ln p_{u,k})","07":"\\min_u\\ \\mathrm{mediana}(a_{u,i})","08":"\\max_u\\ \\mathrm{mediana}(a_{u,i})","09":"\\max_{A,B}\\ \\frac{\\sum_i(a_i-\\bar a)(b_i-\\bar b)}{\\sqrt{\\sum_i(a_i-\\bar a)^2\\sum_i(b_i-\\bar b)^2}}","01":"\\max_u|F_u\\cap F_{\\mathrm{clube}}|"}
 eligibility={"10":"≥ 10 filmes por integrante; interseção não vazia","11":"≥ 10 notas em comum; variância não nula","12":"≥ 5 filmes elegíveis; diferença positiva","13":"≥ 5 filmes elegíveis; diferença negativa","14":"≥ 10 filmes comparáveis","16":"≥ 10 filmes comparáveis; viés negativo","17":"≥ 10 filmes comparáveis; viés positivo","18":"≥ 20 registros; ao menos uma revisualização","20":"≥ 20 filmes; cobertura ≥ 70%","21":"≥ 10 filmes comparáveis","23":"≥ 4 notas do clube; quartil inferior de popularidade","24":"≥ 4 notas do clube; ≥ 100 votos TMDB; diferença positiva","25":"≥ 4 notas do clube; ≥ 100 votos TMDB; diferença negativa","28":"≥ 20 filmes; cobertura ≥ 70%","29":"≥ 20 filmes; cobertura ≥ 70%","30":"≥ 20 filmes avaliados; ≥ 5 no gênero; diferença positiva","31":"≥ 20 filmes avaliados; ≥ 5 no gênero; diferença negativa","32":"≥ 20 filmes avaliados; ≥ 5 no gênero; índice positivo","02":"≥ 20 durações válidas; cobertura ≥ 70%","03":"Pelo menos um registro","04":"≥ 20 filmes; cobertura ≥ 70%","05":"≥ 20 filmes; cobertura ≥ 70%","06":"≥ 20 filmes; cobertura ≥ 70%","07":"≥ 20 filmes; cobertura ≥ 70%","08":"≥ 20 filmes; cobertura ≥ 70%","09":"≥ 10 notas em comum; variância não nula","01":"Filmes distintos registrados no ano da temporada"}
 pref_fields={'genres':'Gêneros','productionCountries':'Países','directors':'Diretores','decades':'Décadas'}
 pref_plots={'pref-ratings':'Preferência por nota média','pref-heatmap':'Notas médias por integrante','pref-frequency':'Frequência por integrante','pref-scatter':'Frequência × preferência'}
-paths=list(dict.fromkeys(['coletivos/wrapped/'+x+'.png' for x in core]+list(related.values())))
+paths=list(dict.fromkeys(['coletivos/wrapped/'+x+'.png' for x in core]+list(related.values())+['coletivos/dashboard/tmdb-positive.png','coletivos/dashboard/tmdb-negative.png','coletivos/dashboard/tmdb-popularity.png']))
 for rel in paths:graphic(wrapped,rel)
 for field, label in pref_fields.items():
     for plot, title in pref_plots.items():
@@ -164,98 +167,92 @@ for u in input_data['members']:
     poster_grid(wrapped,'individuais/'+u+'/favoritos','Favoritos de '+names[u],'WRAPPED 2026 / PERFIL INDIVIDUAL')
 s=new(wrapped);wrapped_header(s,'O cinema continua.',subtitle='Obrigado por mais um ano de filmes e discussões.');text(s,'2026',.75,2.1,14.5,3.0,120,GREEN,True,PP_ALIGN.CENTER,font=DISPLAY);text(s,'Clube do Filme',.7,5.5,14.6,1.0,42,WHITE,True,PP_ALIGN.CENTER);text(s,'This product uses the TMDB API but is not endorsed or certified by TMDB.',.8,8.0,14.4,.4,13,MUTED,align=PP_ALIGN.CENTER);footer(s,len(wrapped.slides));manifest['wrapped'].append({'slide':len(wrapped.slides),'title':'O cinema continua'})
 text(s,'ABRIR DASHBOARD',4,7.0,8,.55,22,BLUE,True,PP_ALIGN.CENTER).click_action.hyperlink.address='https://rurineco.github.io/letterboxd-graph/clube-preview/'
-# Ceremony visual language: red carpet, golden geometric frame, disco colors, oversized type.
-def gala(p,seed,reveal=False):
+# Gabi de Ouro: approved v2 visual system. Exactly four distinct slides per award.
+FONT='Arial'; DISPLAY='Play'; SERIF='Georgia'
+GOLD='F4C66A'; RED='A5284F'
+genres_pt={"Mystery":"Mistério","Horror":"Terror","Animation":"Animação","Family":"Família","History":"História","Comedy":"Comédia","Thriller":"Suspense","Science Fiction":"Ficção científica","Action":"Ação","Adventure":"Aventura","Fantasy":"Fantasia","Crime":"Crime","Music":"Música","Documentary":"Documentário","War":"Guerra","Western":"Faroeste","TV Movie":"Filme para TV"}
+def genre_name(g):return genres_pt.get(g,g)
+def display_award(w):
+    if 'genre' in w:return names.get(w['username'],w['username'])+' · '+genre_name(w['genre'])
+    return display(w)
+def gala(p,seed,reveal=False,context=None,title=None):
     s=new(p,NIGHT)
-    # Deep plum and wine bands, red carpet, gold frame; keep center free for information.
     box(s,0,0,16,.17,GOLD);box(s,0,8.82,16,.18,RED)
     box(s,0,.17,.18,8.65,'77213E');box(s,15.82,.17,.18,8.65,'77213E')
-    for i in range(8):
-        x=.32+i*.11;box(s,x,.38,.025,8.15,'926036');box(s,15.65-i*.11,.38,.025,8.15,'926036')
-    rnd=random.Random(seed)
-    for i in range(44 if reveal else 24):
-        x=rnd.uniform(.34,15.59);y=rnd.choice([rnd.uniform(.23,.75),rnd.uniform(8.16,8.62)])
-        color=[GOLD,'CB7D4D',PURPLE,RED,'4CB4D7'][i%5];z=rnd.uniform(.035,.13)
-        box(s,x,y,z,z,color,shape=MSO_SHAPE.DIAMOND,rot=i*19)
-    text(s,'GABI DE OURO  •  2026',.65,.32,14.7,.46,18,GOLD,True,PP_ALIGN.CENTER,font=DISPLAY)
+    for i in range(5 if context else 8):
+        x=.32+i*(.12 if context else .11);box(s,x,.38,.025,8.15,'926036');box(s,15.65-i*(.12 if context else .11),.38,.025,8.15,'926036')
+    if not context:
+        rnd=random.Random(seed)
+        for i in range(44 if reveal else 24):
+            x=rnd.uniform(.34,15.59);y=rnd.choice([rnd.uniform(.23,.75),rnd.uniform(8.16,8.62)])
+            color=[GOLD,'CB7D4D',PURPLE,RED,'4CB4D7'][i%5];z=rnd.uniform(.035,.13)
+            box(s,x,y,z,z,color,shape=MSO_SHAPE.DIAMOND,rot=i*19)
+        text(s,'GABI DE OURO  •  2026',.65,.32,14.7,.46,18,GOLD,True,PP_ALIGN.CENTER,font=DISPLAY)
+    else:
+        text(s,'GABI DE OURO  •  2026',.85,.27,14.3,.48,18,GOLD,True,PP_ALIGN.CENTER)
+        text(s,context,.9,.86,14.2,.45,16,'F2ADC8',True,PP_ALIGN.CENTER)
+        text(s,title,1,1.33,14,1.05,34,GOLD,True,PP_ALIGN.CENTER)
     return s
 def award_value(a,v):
-    return fnum(v*100,1)+'%' if a['id'] in ('10','18','22') else fnum(v,0 if a['id'] in ('01','02','03','19','26','27') else 2)
-def exact_ranking(s,a,x,y,w,h):
-    box(s,x,y,w,h,'241B32')
-    text(s,'O CRITÉRIO DA PREMIAÇÃO',x+.20,y+.13,w-.4,.4,15,GOLD,True)
-    rows=a['ranking'][:6]
-    if not rows:text(s,'Sem amostra suficiente',x+.2,y+.85,w-.4,1,20,MUTED);return
-    # Diverging bars: zero baseline where sign varies; for years use dot/labels to avoid a misleading truncated axis.
-    maxabs=max(abs(r['value']) for r in rows) or 1
-    winners={r['id'] for r in a['winners']};labelw=w*.40;valw=1.05;trackw=w-labelw-valw-.55
-    dy=min(.58,(h-.83)/len(rows));barx=x+labelw+.10
+    if a['id'] in ('07','08'):return str(int(v)) if float(v).is_integer() else fnum(v,1).replace('.','')
+    return fnum(v*100,1)+'%' if a['id'] in ('10','18') else fnum(v,0 if a['id'] in ('01','02','03') else 2)
+def formula_image(s,id):
+    f=OUT/('formula-'+id+'.png')
+    math_to_image('$'+formulas[id]+'$',f,prop=FontProperties(size=30),dpi=240,color='#F4C66A')
+    with Image.open(f).convert('RGBA') as im:
+        alpha=im.getchannel('B').point(lambda v:max(0,min(255,round((255-v)*255/(255-106)))))
+        clean=Image.new('RGBA',im.size,(244,198,106,0));clean.putalpha(alpha);clean.save(f)
+    contain(s,f,1.15,4.91,13.7,1.06)
+def exact_ranking(s,a):
+    box(s,1.05,2.45,13.9,5.73,'241B32')
+    rows=a['ranking'][:6];wins={r['id'] for r in a['winners']}
+    if not rows:text(s,'Sem amostra suficiente',1.35,3.5,13.1,1.2,28,WHITE,True,PP_ALIGN.CENTER)
     for j,r in enumerate(rows):
-        yy=y+.66+j*dy;lab=display(r);win=r['id'] in winners;color=GOLD if win else 'B8A2C8'
-        text(s,lab,x+.17,yy,labelw-.18,dy-.025,size_for(lab,labelw-.18,14,10,2),WHITE if win else MUTED,win)
-        if a['id'] not in ('07','08'):
-            if any(q['value']<0 for q in rows):
-                zero=barx+trackw/2;box(s,zero,yy+.11,.025,dy-.23,'6B5877')
-                length=abs(r['value'])/maxabs*(trackw/2-.03)
-                if length>.005:box(s,zero-length if r['value']<0 else zero,yy+.14,length,max(.08,dy-.28),color)
-            else:
-                box(s,barx,yy+.14,trackw,max(.08,dy-.28),'44324F')
-                length=abs(r['value'])/maxabs*trackw
-                if length>.005:box(s,barx,yy+.14,length,max(.08,dy-.28),color)
-        else:
-            box(s,barx,yy+.18,.1,.1,color,shape=MSO_SHAPE.OVAL)
-        text(s,award_value(a,r['value']),x+w-valw-.12,yy,valw,dy-.025,13,color,win,PP_ALIGN.RIGHT)
-    text(s,f'Top {len(rows)} do ranking de {a["eligibleCount"]} elegíveis • unidade: {a["unit"]}',x+.16,y+h-.45,w-.32,.37,10,'C8B6D1')
+        yy=2.72+j*.816;color=GOLD if r['id'] in wins else WHITE
+        box(s,1.25,yy,13.5,.78,'30243D' if j%2==0 else '282035')
+        text(s,f'{j+1:02}',1.35,yy,.72,.78,20,GOLD,True)
+        text(s,display_award(r),2.25,yy,9.65,.78,22,color,r['id'] in wins)
+        text(s,award_value(a,r['value']),12.1,yy,2.4,.78,23,color,r['id'] in wins,PP_ALIGN.RIGHT)
+    text(s,f'Top {len(rows)} do ranking de {a["eligibleCount"]} elegíveis • unidade: {a["unit"]}',1.35,7.72,13.1,.36,12,'C8B6D1')
 gabi=deck();s=gala(gabi,2026)
 text(s,'GABI\nDE OURO',.75,1.4,14.5,4.05,96,GOLD,True,PP_ALIGN.CENTER,SERIF)
 text(s,'A NOITE DO CLUBE DO FILME',.8,5.65,14.4,.8,34,WHITE,True,PP_ALIGN.CENTER,DISPLAY)
-text(s,'27 categorias • resultados estatísticos de 2026',.8,6.65,14.4,.6,22,'DAB9E7',align=PP_ALIGN.CENTER)
+text(s,'24 categorias • resultados estatísticos de 2026',.8,6.65,14.4,.37,22,'DAB9E7',align=PP_ALIGN.CENTER)
 footer(s,1,True)
-awardpost=film_map(spoilers)
 for index,a in enumerate(order,1):
-    s=gala(gabi,index);final=a['id']=='01'
-    text(s,'GRANDE FINAL' if final else f'CATEGORIA {index:02} DE 27',.8,1.28,14.4,.7,22,'F2ADC8',True,PP_ALIGN.CENTER)
-    # Formula and eligibility only, no results on the category title.
-    text(s,a['name'],1.1,2.0,13.8,2.25,size_for(a['name'],13.8,66,36,2),GOLD,True,PP_ALIGN.CENTER,SERIF)
-    box(s,2.15,4.40,11.7,.025,'926036')
-    text(s,'CRITÉRIO ESTATÍSTICO',1.2,4.55,13.6,.4,15,GOLD,True,PP_ALIGN.CENTER)
-    text(s,formulas[a['id']],1.0,5.05,14,1.0,size_for(formulas[a['id']],14,32,21,1),WHITE,False,PP_ALIGN.CENTER,'DejaVu Sans')
-    text(s,a['unit']+' • '+eligibility[a['id']],1.0,6.20,14,.8,17,'DAB9E7',False,PP_ALIGN.CENTER)
-    text(s,'E o Gabi de Ouro vai para…',.8,7.30,14.4,.65,26,'EAC4F7',True,PP_ALIGN.CENTER,DISPLAY)
+    s=gala(gabi,index);id=a['id'];final=id=='01'
+    text(s,'GRANDE FINAL' if final else f'CATEGORIA {index:02} DE 24',.8,1.28,14.4,.7,22,'F2ADC8',True,PP_ALIGN.CENTER)
+    text(s,a['name'],1.1,1.96,13.8,2.45,min(74,max(42,1100/len(a['name']))),GOLD,True,PP_ALIGN.CENTER,SERIF)
+    text(s,'CRITÉRIO ESTATÍSTICO',1.2,4.47,13.6,.34,16,WHITE,True,PP_ALIGN.CENTER)
+    formula_image(s,id)
+    legend='d = nota individual − média dos demais • ' if id in ('12','13','14','16','17','21') else ''
+    text(s,legend+a['unit']+' • '+eligibility[id],1,6.1,14,.84,16,'EAC4F7',False,PP_ALIGN.CENTER)
+    text(s,'E o Gabi de Ouro vai para…',.8,7.28,14.4,.65,30,'EAC4F7',True,PP_ALIGN.CENTER,DISPLAY)
     footer(s,len(gabi.slides),True);category_slide=len(gabi.slides)
-    s=gala(gabi,index+100,reveal=True);ws=a['winners'];winner='  •  '.join(display(w) for w in ws) if ws else 'SEM ELEGÍVEIS'
-    text(s,('EMPATE  •  ' if len(ws)>1 else 'VENCEDOR  •  ' if ws else '')+a['name'],.65,1.02,14.7,.62,size_for(a['name'],14.7,24,16,1),GOLD,True,PP_ALIGN.CENTER)
-    poster=None
-    if a['id'] in ('23','24','25') and len(ws)==1:
-        p=awardpost.get(ws[0]['id'],{})
-        if p.get('status')=='downloaded':poster=VIS/p['file']
-    if poster:contain(s,poster,.85,1.72,1.6,2.22)
-    wx=2.55 if poster else .8;ww=12.6 if poster else 14.4
-    if a['id'] in ('30','31','32') and ws:
-        cols=min(4,len(ws)); rows=math.ceil(len(ws)/cols)
-        cw=14.4/cols; rh=2.30/rows
+    s=gala(gabi,index+100,reveal=True);ws=a['winners'];winner='  •  '.join(display_award(w) for w in ws) if ws else 'SEM ELEGÍVEIS'
+    text(s,('EMPATE  •  ' if len(ws)>1 else 'VENCEDOR  •  ' if ws else '')+a['name'],.65,1.02,14.7,.62,24,GOLD,True,PP_ALIGN.CENTER)
+    if id in ('30','31','32') and ws:
+        cols=min(4,len(ws));rows=math.ceil(len(ws)/cols);cw=14.4/cols;rh=5.7/rows
         for j,w in enumerate(ws):
-            x=.8+(j%cols)*cw; y=1.70+(j//cols)*rh
-            person=names.get(w['username'],w['username']).upper()
-            genre=w['genre'].upper()
-            text(s,person,x+.10,y,cw-.20,rh*.38,size_for(person,cw-.20,62 if len(ws)==1 else min(36,int(rh*24)),10,1),WHITE,True,PP_ALIGN.CENTER,DISPLAY)
-            text(s,genre,x+.10,y+rh*.39,cw-.20,rh*.29,size_for(genre,cw-.20,40 if len(ws)==1 else min(25,int(rh*18)),9,1),GOLD,True,PP_ALIGN.CENTER,SERIF)
-            avg='Nota média no gênero: '+fnum(w['genreMean'],2)+' / 5'
-            text(s,avg,x+.10,y+rh*.69,cw-.20,rh*.16,size_for(avg,cw-.20,24 if len(ws)==1 else min(16,int(rh*13)),8,1),WHITE,True,PP_ALIGN.CENTER)
+            x=.8+j%cols*cw;y=1.7+j//cols*rh
+            person=names.get(w['username'],w['username']).upper();genre=genre_name(w['genre']).upper()
+            text(s,person,x+.1,y,cw-.2,rh*.30,size_for(person,cw-.2,82 if len(ws)==1 else 38,12,1),WHITE,True,PP_ALIGN.CENTER,DISPLAY)
+            text(s,genre,x+.1,y+rh*.31,cw-.2,rh*.20,size_for(genre,cw-.2,55 if len(ws)==1 else 27,10,1),GOLD,True,PP_ALIGN.CENTER,SERIF)
+            text(s,'Nota média no gênero: '+fnum(w['genreMean'],2)+' / 5',x+.1,y+rh*.54,cw-.2,rh*.14,34 if len(ws)==1 else 16,WHITE,True,PP_ALIGN.CENTER,DISPLAY)
             detail='Média pessoal: '+fnum(w['memberMean'],2)+' • '+str(w['n'])+' filmes'
-            if a['id']=='32':detail+=' • Frequência: '+fnum(w['frequency']*100,1)+'%'
-            text(s,detail,x+.10,y+rh*.85,cw-.20,rh*.15,size_for(detail,cw-.20,15 if len(ws)==1 else min(12,int(rh*10)),7,1),'DAB9E7',False,PP_ALIGN.CENTER)
+            if id=='32':detail+=' • Frequência: '+fnum(w['frequency']*100,1)+'%'
+            text(s,detail,x+.1,y+rh*.70,cw-.2,rh*.19,21 if len(ws)==1 else 12,'EAC4F7',False,PP_ALIGN.CENTER)
     else:
-        text(s,winner.upper(),wx,1.68,ww,1.72,size_for(winner,ww,75,34,2),WHITE,True,PP_ALIGN.CENTER,DISPLAY)
+        text(s,winner.upper(),.8,2.6,14.4,2.55,min(95,max(38,1250/len(winner))),WHITE,True,PP_ALIGN.CENTER,DISPLAY)
         val=award_value(a,ws[0]['value'])+'  •  '+a['unit'] if ws else 'Sem amostra suficiente conforme os critérios'
-        text(s,val,wx,3.40,ww,.48,size_for(val,ww,18,12,1),GOLD,True,PP_ALIGN.CENTER)
-    exact_ranking(s,a,.63,4.10,7.22,4.18)
-    rel=related[a['id']];assert (CHART/rel).is_file()
-    box(s,8.08,4.10,7.29,4.18,'241B32');text(s,'GRÁFICO DO WRAPPED  •  CONTEXTO',8.27,4.2,6.9,.38,14,GOLD,True)
-    contain(s,CHART/rel,8.23,4.68,6.98,3.42)
-    footer(s,len(gabi.slides),True)
-    manifest['awards'].append({'id':a['id'],'categorySlide':category_slide,'revealSlide':len(gabi.slides),'relatedChart':rel,'winnerCount':len(ws)})
-assert len(gabi.slides)==55 and manifest['awards'][-1]['id']=='01' and manifest['awards'][-1]['revealSlide']==55
+        text(s,val,.8,5.35,14.4,.7,size_for(val,14.4,22,16,1),GOLD,True,PP_ALIGN.CENTER)
+    footer(s,len(gabi.slides),True);reveal_slide=len(gabi.slides)
+    s=gala(gabi,index,context='RANKING DO CRITÉRIO',title=a['name']);exact_ranking(s,a);footer(s,len(gabi.slides),True);ranking_slide=len(gabi.slides)
+    s=gala(gabi,index,context='GRÁFICO DO WRAPPED  •  CONTEXTO',title=a['name'])
+    rel=related[id];assert (CHART/rel).is_file()
+    contain(s,CHART/rel,.95,2.48,14.1,5.66);footer(s,len(gabi.slides),True)
+    manifest['awards'].append({'id':id,'categorySlide':category_slide,'revealSlide':reveal_slide,'rankingSlide':ranking_slide,'chartSlide':len(gabi.slides),'relatedChart':rel,'winnerCount':len(ws)})
+assert len(gabi.slides)==97 and manifest['awards'][-1]['id']=='01' and manifest['awards'][-1]['chartSlide']==97
 # Keep the public recap and spoiler deck independent.
 wfile=OUT/'Wrapped-2026.pptx';gfile=OUT/'Gabi-de-Ouro-2026-SPOILERS.pptx'
 wrapped.save(wfile);gabi.save(gfile)

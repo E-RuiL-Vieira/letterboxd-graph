@@ -56,7 +56,7 @@ Rede/grafo de conexões cinematográficas, Sankey, treemap e curva de acumulaç�
 - 8.4: atualização direta de identificações expiradas por ID (90 dias), nova tentativa de ambiguidades e não identificados (7 dias), adiamento de novas tentativas por 24h após falhas, exclusões manuais mantidas até mudança de fingerprint ou --force, --plan sem credencial, contagem de consultas lógicas e timestamp estável quando não há mudança. Cache serializado de forma compacta por entrada, com limite de segurança de 95 MiB. Revisão pendente de validação. A execução anterior já confirmou 2.096 reaproveitamentos e zero consultas por filme.
 - 8.5–8.6: alterações concorrentes na branch já geraram catálogo de profissionais e auditoria inicial (metadata-audit.json); validação específica permanece pendente. Premiações (9) permanecem em etapa própria.
 
-- 8.6: auditoria automática conservadora: nova busca sem filtro de ano e paginação ampliada dos pendentes, mantendo exigência de título e ano exatos e candidato único; casos de diferença de ano ou múltiplas correspondências continuam para revisão. Relatório de identidade, duplicidades e créditos; resultados da execução real pendentes. Não forçar cobertura.
+- 8.6: auditoria automática conservadora: nova busca sem filtro de ano e paginação ampliada dos pendentes, mantendo exigência de título e ano exatos e candidato único; casos de diferença de ano ou múltiplas correspondências continuam para revisão. Relatório de identidade, duplicidades e créditos; execução concluída (run 46784517194): 287 tentativas, 2.068 requisições de enriquecimento, zero novas correspondências seguras, zero falhas; 151 ambíguos e 136 sem correspondência, 1.809 identificados (86,31%). Auditoria estrutural: zero inconsistências e zero identidades TMDB duplicadas. Manter pendentes para revisão humana opcional; não forçar cobertura.
 
 ## Fases 9 e 11 — Wrapped + Awards
 Escopo fechado de premiação (29 categorias). Somente as 29 categorias abaixo foram aprovadas: 23 prêmios de integrantes/duplas, 3 de filmes e 3 de elenco/equipe. As demais opções não selecionadas permanecem fora do escopo atual. Nenhuma premiação artística por votação foi acrescentada.
@@ -122,7 +122,13 @@ Retrospectiva anual coletiva e individual: números do ano, participação, freq
 
 As cinco adições integram também a apresentação anual quando aplicáveis. Pôsteres dependem de metadados e atribuição apropriada do TMDB. Nenhuma outra sugestão foi incluída; as análises sofisticadas continuam adiadas.
 
+## Fase 10 — páginas individuais
+
+Implementar página compartilhável por integrante do roster, com seleção de temporada e escopo (clube, fora do clube, ambos ou histórico completo), indicadores, participação oficial, distribuição de notas, atividade mensal, décadas, diversidade de gêneros/países/diretores, filmes favoritos e pôsteres, comparação com demais integrantes e navegação entre perfis e dashboard. Usar dados reais, cobertura explícita e estados vazios; não divulgar vencedores das premiações nesta fase.
+
 ## Fase 12 — slides e exportação independente dos gráficos
+
+**Checkpoint obrigatório antes de criar slides de premiação:** apresentar ao usuário as opções de escopo temporal (somente 2026 ou todos os anos disponíveis) e os 29 nomes editoriais atuais para revisão. Aguardar aprovação explícita do escopo e dos nomes antes de gerar os slides de premiações. Não alterar critérios nem acrescentar categorias sem aprovação. A revisão não bloqueia as páginas individuais nem o cálculo interno de estatísticas. Evitar antecipar vencedores durante a revisão dos nomes.
 
 Manter a geração automática da apresentação anual, conforme o planejamento anterior. Além dos slides, gerar uma pasta independente com os gráficos da retrospectiva anual, coletivos e individuais quando aplicável, para reutilização manual em outras plataformas (Canva, Google Slides, PowerPoint etc.). A pasta deve ser gerada mesmo sem montar a apresentação automática.
 

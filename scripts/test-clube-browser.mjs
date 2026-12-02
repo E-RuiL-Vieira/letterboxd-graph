@@ -87,6 +87,15 @@ try {
   assert.equal(await page.$eval('html',e=>e.dataset.theme),'light');
   await check();
   await page.screenshot({path:'preview-screenshots/mobile-light.png',fullPage:true});
+  const profile=await page.$eval('#member-links a',a=>a.href);
+  await page.goto(profile,{waitUntil:'networkidle0'});
+  await page.waitForFunction(()=>document.querySelector('#status')?.textContent==='Dados carregados.');
+  assert.equal(await page.$eval('#profile-kpis strong',e=>e.length),4);
+  assert.ok(await page.$eval('#profile-title',e=>e.textContent.length>0));
+  assert.ok(await page.$eval('#profile-favorites',e=>e.children.length>0));
+  await page.select('#season','all');assert.equal(await page.$eval('#scope',e=>e.disabled),true);
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false);
+  await page.screenshot({path:'preview-screenshots/member-mobile.png',fullPage:true});
   assert.deepEqual(errors,[]);
   console.log('Dashboard: all available season/scope/member/category combinations, both themes and mobile viewport passed.');
 }finally{try{await browser?.close();}finally{server.kill();}}

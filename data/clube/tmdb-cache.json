@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
   "source": "TMDB",
-  "generatedAt": "2026-12-02T00:44:53.121Z",
+  "generatedAt": "2026-12-02T00:58:43.345Z",
+  "imageConfig": {
+    "baseUrl": "https://image.tmdb.org/t/p/",
+    "posterSizes": [
+      "w92",
+      "w154",
+      "w185",
+      "w342",
+      "w500",
+      "w780",
+      "original"
+    ]
+  },
   "entries": {
     "film:1001285": {
       "filmUid": "film:1001285",

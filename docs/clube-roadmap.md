@@ -140,7 +140,11 @@ Manter a geração automática da apresentação anual, conforme o planejamento 
 
 ### 12.2 — exportação independente (implementação inicial)
 
-Workflow Clube chart exports, padrão 2026, tema claro ou escuro. Captura os gráficos reais do dashboard, Wrapped e páginas individuais em PNG 2x, SVG autônomo para gráficos vetoriais existentes, pasta coletiva e por integrante, manifesto com fontes, títulos, recortes e textos de cobertura, e pasta separada de premiações SPOILERS. Geração do ZIP pelo artefato de Actions, sem criar slides. Galerias de pôsteres e recursos visuais remotos permanecem para 12.3. Testes de exportação e disponibilidade do artefato ainda a confirmar.
+Workflow Clube chart exports, padrão 2026, tema claro ou escuro. Captura os gráficos reais do dashboard, Wrapped e páginas individuais em PNG 2x, SVG autônomo para gráficos vetoriais existentes, pasta coletiva e por integrante, manifesto com fontes, títulos, recortes e textos de cobertura, e pasta separada de premiações SPOILERS. Geração do ZIP pelo artefato de Actions, sem criar slides. Galerias de pôsteres e recursos visuais remotos permanecem para 12.3. Exportação validada (run 46787557399): 284 PNG, 43 SVG, 8 integrantes, 2 painéis vazios; ZIP de 23.473.011 bytes, artifact 15559264200. Testes de navegador da fase 11 aprovados (run 46787557218, job preview); publicação ainda bloqueada.
+
+### 12.3 — recursos visuais (implementação inicial)
+
+Workflow Clube visual assets, padrão 2026: pôsteres individuais de alta resolução w780 quando disponível, catálogo de arquivos deduplicados, listas coletivas (lista oficial, destaques, extremos, consenso e controvérsia) e individuais (mais vistos, favoritos e extremos), recursos dos três prêmios de filmes em pasta SPOILERS separada. Download somente do CDN TMDB validado, dimensões e origem no manifesto, falhas/ausências registradas sem imagens inventadas. ZIP independente dos gráficos e dos slides; conferir execução e cobertura real. Sem iniciar fases 12.4–12.5.
 
 Organização técnica:
 - Pasta por temporada, por exemplo `exports/wrapped/2026/graficos/`, com subpastas de gráficos coletivos, individuais (por integrante) e de premiações quando aplicável.

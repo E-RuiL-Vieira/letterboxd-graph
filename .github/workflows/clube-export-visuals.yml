@@ -1,0 +1,43 @@
+name: Clube visual assets
+on:
+  push:
+    branches: [feat/clube-dashboard]
+    paths:
+      - 'src/clube/visual-assets.js'
+      - 'scripts/export-clube-visuals.mjs'
+      - 'tests/clube-visual-assets.test.js'
+      - '.github/workflows/clube-export-visuals.yml'
+  workflow_dispatch:
+    inputs:
+      year:
+        description: 'Temporada dos recursos visuais'
+        required: true
+        default: '2026'
+permissions:
+  contents: read
+concurrency:
+  group: clube-visual-assets-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.12'
+      - run: npm ci --ignore-scripts
+      - run: node --test tests/clube-visual-assets.test.js
+      - run: node scripts/statistics-clube.mjs
+      - name: Download annual poster assets
+        env:
+          YEAR: ${{ inputs.year || '2026' }}
+        run: node scripts/export-clube-visuals.mjs "$YEAR"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: clube-recursos-visuais-${{ inputs.year || '2026' }}
+          path: exports/wrapped/
+          if-no-files-found: error
+          retention-days: 90

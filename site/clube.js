@@ -1,4 +1,4 @@
-import {selectRows,analyzeProfiles,cluster,mds} from './clube-analytics.mjs';
+import {selectRows,analyzeProfiles,cluster,mds,analyzeExternal} from './clube-analytics.mjs';
 import {analyzeStatistics} from './clube-statistics.js';
 const $=id=>document.getElementById(id);
 const fmt=(x,d=2)=>Number.isFinite(x)?x.toLocaleString('pt-BR',{maximumFractionDigits:d}):'—';
@@ -78,5 +78,30 @@ function renderProfiles(scope,selected,field){
   ranking('collective-affinity','distance',fmt,true);ranking('exclusive','exclusiveShare',pct);ranking('rewatches','rewatchRate',pct);
   const changes=(selected==='all'?names:[selected]).flatMap(n=>p[n].changes),hist=new Map();for(const v of changes)hist.set(v,(hist.get(v)??0)+1);bars('rating-changes',[...hist].sort((a,b)=>a[0]-b[0]).map(([v,count])=>({label:(v>0?'+':'')+fmt(v)+' ★',value:count})));
   const dec=selected==='all'?a.decades:analyzeProfiles(rows.filter(r=>r.username===selected),[selected]).decades;bars('decade-count',dec.map(r=>({label:r.decade+'s',value:r.count})));
-  matrix('spearman',names,a.pairs.values,'spearman',[0,1]);treeChart(a.pairs);mapChart(a.pairs);
+  matrix('spearman',names,a.pairs.values,'spearman',[0,1]);treeChart(a.pairs);mapChart(a.pairs);renderExternal(selected==='all'?rows:rows.filter(r=>r.username===selected),selected);
+}
+
+function externalScatter(id,data,axis,{identity=false,log=false}={}){
+  if(!data.points.length){replace(id,note('Sem metadados ou avaliações elegíveis neste recorte.'));return;}
+  const s=chart(axis+' × nota',720,320),transform=v=>log?Math.log10(1+v):v,raw=data.points.map(p=>p.x);
+  let min=identity?0:Math.min(...raw),max=identity?5:Math.max(...raw);
+  if(min===max){min=Math.max(0,min-1);max+=1;}
+  const lo=transform(min),hi=transform(max),x=v=>58+635*(transform(v)-lo)/(hi-lo||1),y=v=>265-48*v;
+  for(let i=0;i<=5;i++){line(s,58,y(i),693,y(i));label(s,48,y(i)+4,i,'end');const t=lo+(hi-lo)*i/5,v=log?10**t-1:t;label(s,x(v),284,fmt(v,1));}
+  label(s,375,308,axis+(log?' (escala log₁₀(1+x))':''));
+  if(identity)line(s,x(0),y(0),x(5),y(5),'#ff8000',.8);
+  for(const p of data.points){const delta=identity?p.y-p.x:0;s.append(title(svgEl('circle',{cx:x(p.x),cy:y(p.y),r:Math.min(7,2.5+Math.sqrt(p.members)),fill:identity?(delta>=0?'#00b94b':'#ff8000'):'#40bcf4','fill-opacity':.5}),p.title+' · nota '+fmt(p.y)+' · '+axis+' '+fmt(p.x)+' · '+p.members+' avaliador(es)'+(identity?' · '+p.votes+' votos TMDB':'')));}
+  replace(id,s,note('Pearson: '+fmt(data.pearson)+' · Spearman: '+fmt(data.spearman)+' · '+data.n+'/'+data.total+' filmes avaliados com dados válidos.'+(identity?' Linha diagonal: mesma nota.':'')));
+}
+function renderExternal(rows,selected){
+  const a=analyzeExternal(rows,input.entries);
+  externalScatter('tmdb-ratings',a.series.publicRating,'Nota TMDB (0–5)',{identity:true});
+  externalScatter('tmdb-popularity',a.series.popularity,'Popularidade TMDB',{log:true});
+  externalScatter('tmdb-runtime',a.series.runtime,'Duração (min)');
+  for(const [id,points] of [['tmdb-positive',a.positive],['tmdb-negative',a.negative]]){
+    const eligible=points.filter(p=>p.members>=(selected==='all'?4:1)).slice(0,10);
+    bars(id,eligible.map(p=>({label:p.title,value:Math.abs(p.delta),detail:'Clube '+fmt(p.y)+' · TMDB '+fmt(p.x)+' · '+p.members+' avaliador(es) · '+p.votes+' votos'})),v=>(id==='tmdb-negative'?'−':'+')+fmt(v)+' ★',5);
+  }
+  $('tmdb-ratings').append(note('Mínimo de '+a.minVotes+' votos no TMDB. Uma observação por filme; última nota disponível de cada integrante. Rankings coletivos exigem quatro avaliadores.'));
+  if(selected!=='all')$('tmdb-ratings').append(note('Recorte individual: comparação da nota do integrante com o público.'));
 }

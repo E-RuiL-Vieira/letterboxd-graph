@@ -83,3 +83,47 @@ export function analyzeExternal(rows,entries,{minVotes=100}={}){
   const differences=series.publicRating.points.map(p=>({...p,delta:p.y-p.x}));
   return {series,minVotes,positive:differences.filter(p=>p.delta>0).sort((a,b)=>b.delta-a.delta||a.filmUid.localeCompare(b.filmUid)),negative:differences.filter(p=>p.delta<0).sort((a,b)=>a.delta-b.delta||a.filmUid.localeCompare(b.filmUid))};
 }
+
+// Discovery = first observed encounter in a member's entire available diary.
+// All events on a date are processed together because diaries lack intra-day order.
+// Filters restrict reported events, never the baseline history.
+export function analyzeDiscoveries(input,season,scope,match=()=>true,selected='all'){
+  const fields=['directors','productionCountries','genres'];
+  const history=selectRows(input,'all','allTime');
+  const target=selectRows(input,season,scope,match);
+  const key=r=>JSON.stringify([r.username,r.date,r.filmUid,r.rating,r.rewatch??false]);
+  const wanted=new Set(target.map(key));
+  const blank=()=>({viewings:0,covered:0,novelViewings:0,discoveries:0,categories:[]});
+  const finish=p=>({...p,rate:p.covered?p.novelViewings/p.covered:null,coverage:p.viewings?p.covered/p.viewings:null});
+  const byMember=Object.fromEntries(input.members.map(u=>[u,Object.fromEntries(fields.map(f=>[f,blank()]))]));
+  const monthly=new Map();
+  const overall=Object.fromEntries(fields.map(f=>[f,blank()]));
+  const tags=(r,field)=>{
+    const e=input.entries[r.filmUid];
+    if(e?.status!=='matched')return [];
+    return [...new Map((e.metadata?.[field]??[]).filter(t=>t.id!=null||t.code!=null).map(t=>[String(t.id??t.code),{id:String(t.id??t.code),name:t.name??String(t.id??t.code)}])).values()];
+  };
+  const add=(p,t,novel)=>{p.viewings++;if(t.length)p.covered++;if(novel.length)p.novelViewings++;};
+  const record=(p,found,username,date)=>{p.discoveries+=found.size;for(const t of found.values())p.categories.push({...t,username,date});};
+  for(const [u,rows] of group(history,r=>r.username)){
+    const seen=Object.fromEntries(fields.map(f=>[f,new Set()]));
+    for(const [date,events] of [...group(rows,r=>r.date)].sort(([a],[b])=>a.localeCompare(b))){
+      const month=date.slice(0,7),inScope=events.filter(r=>wanted.has(key(r)));
+      const show=selected==='all'||selected===u;
+      if(show&&inScope.length&&!monthly.has(month))monthly.set(month,Object.fromEntries(fields.map(f=>[f,blank()])));
+      for(const field of fields){
+        const found=new Map();
+        for(const r of inScope){
+          const t=tags(r,field),novel=t.filter(t=>!seen[field].has(t.id));
+          add(byMember[u][field],t,novel);
+          if(show){add(overall[field],t,novel);add(monthly.get(month)[field],t,novel);}
+          for(const tag of novel)found.set(tag.id,tag);
+        }
+        record(byMember[u][field],found,u,date);
+        if(show&&inScope.length){record(overall[field],found,u,date);record(monthly.get(month)[field],found,u,date);}
+        for(const r of events)for(const t of tags(r,field))seen[field].add(t.id);
+      }
+    }
+  }
+  return {overall:Object.fromEntries(fields.map(f=>[f,finish(overall[f])])),members:Object.fromEntries(input.members.map(u=>[u,Object.fromEntries(fields.map(f=>[f,finish(byMember[u][f])]))])),monthly:[...monthly].sort(([a],[b])=>a.localeCompare(b)).map(([month,p])=>({month,...Object.fromEntries(fields.map(f=>[f,finish(p[f])]))}))};
+}

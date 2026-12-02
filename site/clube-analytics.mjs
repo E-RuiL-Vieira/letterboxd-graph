@@ -60,3 +60,26 @@ export function mds(pairs){
   const points=ids.map((id,i)=>({name:members[id],x:coord(i,0),y:coord(i,1)}));let err=0,total=0;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){const actual=Math.sqrt(d[i][j]),approx=Math.hypot(points[i].x-points[j].x,points[i].y-points[j].y);err+=(actual-approx)**2;total+=actual**2;}
   return {points,stress:total?Math.sqrt(err/total):null};
 }
+
+// A film is one observation, with one latest rated entry per member.
+// TMDB public ratings require a minimum vote count; other charts do not.
+export function analyzeExternal(rows,entries,{minVotes=100}={}){
+  const films=group([...group(rows,r=>r.username).values()].flatMap(rs=>[...latest(rs).values()]).filter(rated),r=>r.filmUid);
+  const all=[...films].map(([filmUid,rs])=>{
+    const m=entries[filmUid]?.status==='matched'?entries[filmUid].metadata??{}:{};
+    return {filmUid,title:rs[0].title??filmUid,rating:mean(rs.map(r=>r.rating)),members:rs.length,
+      runtime:Number.isFinite(m.runtimeMinutes)&&m.runtimeMinutes>0?m.runtimeMinutes:null,
+      popularity:Number.isFinite(m.popularity)&&m.popularity>=0?m.popularity:null,
+      publicRating:Number.isFinite(m.voteAverage)&&m.voteAverage>=0&&m.voteAverage<=10&&Number.isFinite(m.voteCount)&&m.voteCount>=minVotes?m.voteAverage/2:null,
+      votes:Number.isFinite(m.voteCount)&&m.voteCount>=0?m.voteCount:null};
+  });
+  const series=Object.fromEntries(['publicRating','popularity','runtime'].map(key=>{
+    const points=all.filter(f=>f[key]!==null).map(f=>({...f,x:f[key],y:f.rating}));
+    const x=points.map(p=>p.x),y=points.map(p=>p.y),mx=mean(x),my=mean(y);
+    let cov=0,vx=0,vy=0;for(let i=0;i<x.length;i++){const dx=x[i]-mx,dy=y[i]-my;cov+=dx*dy;vx+=dx*dx;vy+=dy*dy;}
+    const pearson=x.length>=3&&vx&&vy?Math.max(-1,Math.min(1,cov/Math.sqrt(vx*vy))):null;
+    return [key,{points,n:points.length,total:all.length,pearson,spearman:spearman(x,y)}];
+  }));
+  const differences=series.publicRating.points.map(p=>({...p,delta:p.y-p.x}));
+  return {series,minVotes,positive:differences.filter(p=>p.delta>0).sort((a,b)=>b.delta-a.delta||a.filmUid.localeCompare(b.filmUid)),negative:differences.filter(p=>p.delta<0).sort((a,b)=>a.delta-b.delta||a.filmUid.localeCompare(b.filmUid))};
+}

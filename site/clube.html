@@ -6,7 +6,7 @@
 <div id="status" role="status" aria-live="polite">Carregando dados…</div>
 <section id="dashboard" hidden>
 <div class="club-filters"><label>Temporada<select id="season"></select></label><label>Escopo<select id="scope"></select></label><label>Integrante<select id="member"></select></label><label>Categoria<select id="category"><option value="directors">Diretores</option><option value="productionCountries">Países</option><option value="genres">Gêneros</option></select></label></div>
-<details class="club-advanced" open><summary>Filtros avançados</summary><div class="club-filters"><label>Década de lançamento<select id="decade"></select></label><label>Diretor<select id="director"></select></label><label>País<select id="country"></select></label><label>Gênero<select id="genre"></select></label></div><button id="reset-advanced" type="button">Limpar filtros</button></details><nav class="club-nav" aria-label="Análises"><a href="#participacao">Participação</a><a href="#notas">Notas</a><a href="#similaridade">Similaridade</a><a href="#diversidade">Diversidade</a><a href="#tempo">Evolução</a><a href="#perfil">Perfis</a><a href="#afinidades">Afinidades</a><a href="#tmdb">TMDB</a><a href="#descobertas">Descobertas</a><a href="#mudancas">Antes × depois</a></nav>
+<details class="club-advanced" open><summary>Filtros avançados</summary><div class="club-filters"><label>Década de lançamento<select id="decade"></select></label><label>Diretor<select id="director"></select></label><label>País<select id="country"></select></label><label>Gênero<select id="genre"></select></label></div><button id="reset-advanced" type="button">Limpar filtros</button></details><nav class="club-nav" aria-label="Análises"><a href="#participacao">Participação</a><a href="#notas">Notas</a><a href="#similaridade">Similaridade</a><a href="#diversidade">Diversidade</a><a href="#tempo">Evolução</a><a href="#perfil">Perfis</a><a href="#afinidades">Afinidades</a><a href="#tmdb">TMDB</a><a href="#descobertas">Descobertas</a><a href="#mudancas">Antes × depois</a><a href="#geografia">Geografia</a></nav>
 <div id="kpis" class="club-kpis"></div>
 <section id="participacao"><h2>01 / Participação oficial</h2><div class="club-grid"><article><h3>Ranking de participação</h3><div id="ranking"></div></article><article><h3>Evolução acumulada</h3><div id="participation-time"></div></article></div></section>
 <section id="notas"><h2>02 / Notas e preferências</h2><div class="club-grid"><article><h3>Distribuição de notas</h3><div id="histogram"></div></article><article><h3>Notas por década de lançamento</h3><div id="boxplot"></div></article><article class="club-wide"><h3>Ano de lançamento × nota</h3><div id="scatter"></div></article></div></section>
@@ -53,5 +53,10 @@
 <article class="club-wide"><h3>Mudanças nas preferências por categoria</h3><div id="comparison-preferences"></div></article>
 <article><h3>Notas médias e anos de lançamento</h3><div id="comparison-ratings"></div></article>
 <article><h3>Mudança de diversidade por integrante</h3><div id="comparison-members"></div></article>
+</div></section>
+<section id="geografia"><h2>11 / Geografia e preferências</h2><div class="club-grid">
+<article class="club-wide"><h3>O mundo através do cinema</h3><div id="world-map"></div></article>
+<article><h3>Países de produção</h3><div id="country-ranking"></div></article>
+<article><h3>Categorias mais bem avaliadas</h3><div id="category-ratings"></div></article>
 </div></section><footer><p>Fonte: diários Letterboxd e metadados TMDB. Dados descritivos, sujeitos à cobertura dos diários e à identificação dos filmes.</p><p id="provenance"></p></footer>
 </section></main></body></html>

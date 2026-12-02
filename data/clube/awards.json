@@ -1,0 +1,5469 @@
+{
+  "schemaVersion": 1,
+  "sourceCacheGeneratedAt": "2026-12-02T01:00:03.472Z",
+  "diarySnapshots": {
+    "pzv": "2026-11-28T03:38:16.830Z",
+    "foxdie_": "2026-11-28T03:38:26.752Z",
+    "ruielv": "2026-11-28T03:38:42.989Z",
+    "unterk": "2026-11-28T03:38:54.186Z",
+    "gabimac_": "2026-11-28T03:39:10.413Z",
+    "Arjuna196": "2026-11-28T03:39:33.171Z",
+    "PrinceOfUnivers": "2026-11-28T03:39:48.976Z",
+    "zade": "2026-11-28T03:40:11.388Z"
+  },
+  "seasons": [
+    {
+      "year": 2025,
+      "asOf": "2026-11-28T03:38:16.830Z",
+      "memberCount": 8,
+      "viewings": 757,
+      "distinctFilms": 483,
+      "rules": {
+        "minFilms": 20,
+        "minCoverage": 0.7,
+        "minPairRatings": 10,
+        "minPeerRatings": 10,
+        "minConditional": 5,
+        "minFilmRatings": 4,
+        "minPublicVotes": 100,
+        "lowRating": 2.5,
+        "highRating": 4,
+        "minPersonFilms": 3,
+        "lowPopularityQuantile": 0.25
+      },
+      "popularityCutoff": 2.61315,
+      "awards": [
+        {
+          "id": "01",
+          "name": "MVP do Clube",
+          "direction": "max",
+          "unit": "filmes da lista oficial",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 36,
+              "n": 36,
+              "total": 51,
+              "coverage": 0.7058823529411765
+            }
+          ],
+          "ranking": [
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 36,
+              "n": 36,
+              "total": 51,
+              "coverage": 0.7058823529411765
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 34,
+              "n": 34,
+              "total": 51,
+              "coverage": 0.6666666666666666
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 32,
+              "n": 32,
+              "total": 51,
+              "coverage": 0.6274509803921569
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 28,
+              "n": 28,
+              "total": 51,
+              "coverage": 0.5490196078431373
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 28,
+              "n": 28,
+              "total": 51,
+              "coverage": 0.5490196078431373
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 26,
+              "n": 26,
+              "total": 51,
+              "coverage": 0.5098039215686274
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 24,
+              "n": 24,
+              "total": 51,
+              "coverage": 0.47058823529411764
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 22,
+              "n": 22,
+              "total": 51,
+              "coverage": 0.43137254901960786
+            }
+          ]
+        },
+        {
+          "id": "02",
+          "name": "Mestre do Tempo",
+          "direction": "max",
+          "unit": "minutos conhecidos",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 18100,
+              "n": 174,
+              "total": 200,
+              "coverage": 0.87
+            }
+          ],
+          "ranking": [
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 18100,
+              "n": 174,
+              "total": 200,
+              "coverage": 0.87
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 12037,
+              "n": 104,
+              "total": 126,
+              "coverage": 0.8253968253968254
+            },
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 11786,
+              "n": 115,
+              "total": 125,
+              "coverage": 0.92
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 6550,
+              "n": 63,
+              "total": 73,
+              "coverage": 0.863013698630137
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 5926,
+              "n": 52,
+              "total": 59,
+              "coverage": 0.8813559322033898
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 5557,
+              "n": 48,
+              "total": 56,
+              "coverage": 0.8571428571428571
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 5464,
+              "n": 50,
+              "total": 62,
+              "coverage": 0.8064516129032258
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 4555,
+              "n": 44,
+              "total": 56,
+              "coverage": 0.7857142857142857
+            }
+          ]
+        },
+        {
+          "id": "03",
+          "name": "Cinéfilo de Carteirinha",
+          "direction": "max",
+          "unit": "dias ativos",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 189,
+              "n": 200,
+              "total": 200,
+              "coverage": 1
+            }
+          ],
+          "ranking": [
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 189,
+              "n": 200,
+              "total": 200,
+              "coverage": 1
+            },
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 101,
+              "n": 125,
+              "total": 125,
+              "coverage": 1
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 89,
+              "n": 126,
+              "total": 126,
+              "coverage": 1
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 64,
+              "n": 73,
+              "total": 73,
+              "coverage": 1
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 56,
+              "n": 59,
+              "total": 59,
+              "coverage": 1
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 52,
+              "n": 62,
+              "total": 62,
+              "coverage": 1
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 49,
+              "n": 56,
+              "total": 56,
+              "coverage": 1
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 48,
+              "n": 56,
+              "total": 56,
+              "coverage": 1
+            }
+          ]
+        },
+        {
+          "id": "04",
+          "name": "Historiador do Cinema",
+          "direction": "max",
+          "unit": "diversidade efetiva de décadas",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 7.861847546655122,
+              "n": 125,
+              "total": 125,
+              "coverage": 1
+            }
+          ],
+          "ranking": [
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 7.861847546655122,
+              "n": 125,
+              "total": 125,
+              "coverage": 1
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 7.746484580994656,
+              "n": 56,
+              "total": 56,
+              "coverage": 1
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 7.732222106552094,
+              "n": 73,
+              "total": 73,
+              "coverage": 1
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 7.005422512882222,
+              "n": 62,
+              "total": 62,
+              "coverage": 1
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 5.577491269792526,
+              "n": 56,
+              "total": 56,
+              "coverage": 1
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 5.380550458427678,
+              "n": 56,
+              "total": 56,
+              "coverage": 1
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 4.974707397984792,
+              "n": 199,
+              "total": 199,
+              "coverage": 1
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 4.845212748084392,
+              "n": 125,
+              "total": 125,
+              "coverage": 1
+            }
+          ]
+        },
+        {
+          "id": "05",
+          "name": "Cidadão do Mundo",
+          "direction": "max",
+          "unit": "diversidade efetiva de países",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 8.832552670882434,
+              "n": 49,
+              "total": 56,
+              "coverage": 0.875
+            }
+          ],
+          "ranking": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 8.832552670882434,
+              "n": 49,
+              "total": 56,
+              "coverage": 0.875
+            },
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 6.729647455122716,
+              "n": 118,
+              "total": 125,
+              "coverage": 0.944
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 6.04516080676052,
+              "n": 53,
+              "total": 62,
+              "coverage": 0.8548387096774194
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 5.994776169587828,
+              "n": 175,
+              "total": 199,
+              "coverage": 0.8793969849246231
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 5.67181101719857,
+              "n": 103,
+              "total": 125,
+              "coverage": 0.824
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 5.573515312197866,
+              "n": 44,
+              "total": 56,
+              "coverage": 0.7857142857142857
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 4.827038729636632,
+              "n": 49,
+              "total": 56,
+              "coverage": 0.875
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 4.77375225087278,
+              "n": 63,
+              "total": 73,
+              "coverage": 0.863013698630137
+            }
+          ]
+        },
+        {
+          "id": "06",
+          "name": "Camaleão Cinematográfico",
+          "direction": "max",
+          "unit": "diversidade efetiva de gêneros",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 12.64768917946493,
+              "n": 175,
+              "total": 199,
+              "coverage": 0.8793969849246231
+            }
+          ],
+          "ranking": [
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 12.64768917946493,
+              "n": 175,
+              "total": 199,
+              "coverage": 0.8793969849246231
+            },
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 12.078360218563645,
+              "n": 118,
+              "total": 125,
+              "coverage": 0.944
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 11.795010847621526,
+              "n": 53,
+              "total": 62,
+              "coverage": 0.8548387096774194
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 11.706915662503391,
+              "n": 49,
+              "total": 56,
+              "coverage": 0.875
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 11.573474228282391,
+              "n": 44,
+              "total": 56,
+              "coverage": 0.7857142857142857
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 11.10038787154964,
+              "n": 103,
+              "total": 125,
+              "coverage": 0.824
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 10.844098747924068,
+              "n": 63,
+              "total": 73,
+              "coverage": 0.863013698630137
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 10.098244381255629,
+              "n": 49,
+              "total": 56,
+              "coverage": 0.875
+            }
+          ]
+        },
+        {
+          "id": "07",
+          "name": "Arqueólogo do Cinema",
+          "direction": "min",
+          "unit": "ano mediano",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 1987,
+              "n": 56,
+              "total": 56,
+              "coverage": 1
+            }
+          ],
+          "ranking": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 1987,
+              "n": 56,
+              "total": 56,
+              "coverage": 1
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 2001,
+              "n": 73,
+              "total": 73,
+              "coverage": 1
+            },
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 2003,
+              "n": 125,
+              "total": 125,
+              "coverage": 1
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 2009,
+              "n": 62,
+              "total": 62,
+              "coverage": 1
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 2011.5,
+              "n": 56,
+              "total": 56,
+              "coverage": 1
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 2014,
+              "n": 199,
+              "total": 199,
+              "coverage": 1
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 2014,
+              "n": 56,
+              "total": 56,
+              "coverage": 1
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 2016,
+              "n": 125,
+              "total": 125,
+              "coverage": 1
+            }
+          ]
+        },
+        {
+          "id": "08",
+          "name": "Viajante do Futuro",
+          "direction": "max",
+          "unit": "ano mediano",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 2016,
+              "n": 125,
+              "total": 125,
+              "coverage": 1
+            }
+          ],
+          "ranking": [
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 2016,
+              "n": 125,
+              "total": 125,
+              "coverage": 1
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 2014,
+              "n": 199,
+              "total": 199,
+              "coverage": 1
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 2014,
+              "n": 56,
+              "total": 56,
+              "coverage": 1
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 2011.5,
+              "n": 56,
+              "total": 56,
+              "coverage": 1
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 2009,
+              "n": 62,
+              "total": 62,
+              "coverage": 1
+            },
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 2003,
+              "n": 125,
+              "total": 125,
+              "coverage": 1
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 2001,
+              "n": 73,
+              "total": 73,
+              "coverage": 1
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 1987,
+              "n": 56,
+              "total": 56,
+              "coverage": 1
+            }
+          ]
+        },
+        {
+          "id": "09",
+          "name": "Almas Gêmeas Cinematográficas",
+          "direction": "max",
+          "unit": "Pearson",
+          "status": "eligible",
+          "eligibleCount": 20,
+          "winners": [
+            {
+              "id": "[\"pzv\",\"unterk\"]",
+              "label": "pzv + unterk",
+              "value": 0.7980984137445548,
+              "n": 23,
+              "total": 26,
+              "coverage": 0.8846153846153846,
+              "members": [
+                "pzv",
+                "unterk"
+              ]
+            }
+          ],
+          "ranking": [
+            {
+              "id": "[\"pzv\",\"unterk\"]",
+              "label": "pzv + unterk",
+              "value": 0.7980984137445548,
+              "n": 23,
+              "total": 26,
+              "coverage": 0.8846153846153846,
+              "members": [
+                "pzv",
+                "unterk"
+              ]
+            },
+            {
+              "id": "[\"Arjuna196\",\"PrinceOfUnivers\"]",
+              "label": "Arjuna196 + PrinceOfUnivers",
+              "value": 0.6566373463998336,
+              "n": 15,
+              "total": 16,
+              "coverage": 0.9375,
+              "members": [
+                "Arjuna196",
+                "PrinceOfUnivers"
+              ]
+            },
+            {
+              "id": "[\"unterk\",\"zade\"]",
+              "label": "unterk + zade",
+              "value": 0.6523802807201442,
+              "n": 25,
+              "total": 26,
+              "coverage": 0.9615384615384616,
+              "members": [
+                "unterk",
+                "zade"
+              ]
+            },
+            {
+              "id": "[\"ruielv\",\"Arjuna196\"]",
+              "label": "ruielv + Arjuna196",
+              "value": 0.6410070853928931,
+              "n": 22,
+              "total": 27,
+              "coverage": 0.8148148148148148,
+              "members": [
+                "ruielv",
+                "Arjuna196"
+              ]
+            },
+            {
+              "id": "[\"ruielv\",\"unterk\"]",
+              "label": "ruielv + unterk",
+              "value": 0.6277458122246184,
+              "n": 19,
+              "total": 21,
+              "coverage": 0.9047619047619048,
+              "members": [
+                "ruielv",
+                "unterk"
+              ]
+            },
+            {
+              "id": "[\"ruielv\",\"zade\"]",
+              "label": "ruielv + zade",
+              "value": 0.552846102081755,
+              "n": 28,
+              "total": 28,
+              "coverage": 1,
+              "members": [
+                "ruielv",
+                "zade"
+              ]
+            },
+            {
+              "id": "[\"pzv\",\"PrinceOfUnivers\"]",
+              "label": "pzv + PrinceOfUnivers",
+              "value": 0.5215480444190761,
+              "n": 17,
+              "total": 19,
+              "coverage": 0.8947368421052632,
+              "members": [
+                "pzv",
+                "PrinceOfUnivers"
+              ]
+            },
+            {
+              "id": "[\"foxdie_\",\"unterk\"]",
+              "label": "foxdie_ + unterk",
+              "value": 0.5143028508594515,
+              "n": 16,
+              "total": 16,
+              "coverage": 1,
+              "members": [
+                "foxdie_",
+                "unterk"
+              ]
+            },
+            {
+              "id": "[\"pzv\",\"ruielv\"]",
+              "label": "pzv + ruielv",
+              "value": 0.510600881296136,
+              "n": 26,
+              "total": 29,
+              "coverage": 0.896551724137931,
+              "members": [
+                "pzv",
+                "ruielv"
+              ]
+            },
+            {
+              "id": "[\"pzv\",\"zade\"]",
+              "label": "pzv + zade",
+              "value": 0.4648174037363055,
+              "n": 21,
+              "total": 23,
+              "coverage": 0.9130434782608695,
+              "members": [
+                "pzv",
+                "zade"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "10",
+          "name": "Os Inseparáveis",
+          "direction": "max",
+          "unit": "Jaccard",
+          "status": "eligible",
+          "eligibleCount": 28,
+          "winners": [
+            {
+              "id": "[\"pzv\",\"ruielv\"]",
+              "label": "pzv + ruielv",
+              "value": 0.3258426966292135,
+              "n": 29,
+              "total": 89,
+              "coverage": 0.3258426966292135,
+              "members": [
+                "pzv",
+                "ruielv"
+              ]
+            }
+          ],
+          "ranking": [
+            {
+              "id": "[\"pzv\",\"ruielv\"]",
+              "label": "pzv + ruielv",
+              "value": 0.3258426966292135,
+              "n": 29,
+              "total": 89,
+              "coverage": 0.3258426966292135,
+              "members": [
+                "pzv",
+                "ruielv"
+              ]
+            },
+            {
+              "id": "[\"pzv\",\"unterk\"]",
+              "label": "pzv + unterk",
+              "value": 0.2826086956521739,
+              "n": 26,
+              "total": 92,
+              "coverage": 0.2826086956521739,
+              "members": [
+                "pzv",
+                "unterk"
+              ]
+            },
+            {
+              "id": "[\"ruielv\",\"unterk\"]",
+              "label": "ruielv + unterk",
+              "value": 0.23076923076923078,
+              "n": 21,
+              "total": 91,
+              "coverage": 0.23076923076923078,
+              "members": [
+                "ruielv",
+                "unterk"
+              ]
+            },
+            {
+              "id": "[\"ruielv\",\"PrinceOfUnivers\"]",
+              "label": "ruielv + PrinceOfUnivers",
+              "value": 0.19444444444444445,
+              "n": 21,
+              "total": 108,
+              "coverage": 0.19444444444444445,
+              "members": [
+                "ruielv",
+                "PrinceOfUnivers"
+              ]
+            },
+            {
+              "id": "[\"unterk\",\"gabimac_\"]",
+              "label": "unterk + gabimac_",
+              "value": 0.19078947368421054,
+              "n": 29,
+              "total": 152,
+              "coverage": 0.19078947368421054,
+              "members": [
+                "unterk",
+                "gabimac_"
+              ]
+            },
+            {
+              "id": "[\"unterk\",\"PrinceOfUnivers\"]",
+              "label": "unterk + PrinceOfUnivers",
+              "value": 0.1834862385321101,
+              "n": 20,
+              "total": 109,
+              "coverage": 0.1834862385321101,
+              "members": [
+                "unterk",
+                "PrinceOfUnivers"
+              ]
+            },
+            {
+              "id": "[\"ruielv\",\"zade\"]",
+              "label": "ruielv + zade",
+              "value": 0.1830065359477124,
+              "n": 28,
+              "total": 153,
+              "coverage": 0.1830065359477124,
+              "members": [
+                "ruielv",
+                "zade"
+              ]
+            },
+            {
+              "id": "[\"pzv\",\"gabimac_\"]",
+              "label": "pzv + gabimac_",
+              "value": 0.1761006289308176,
+              "n": 28,
+              "total": 159,
+              "coverage": 0.1761006289308176,
+              "members": [
+                "pzv",
+                "gabimac_"
+              ]
+            },
+            {
+              "id": "[\"unterk\",\"zade\"]",
+              "label": "unterk + zade",
+              "value": 0.16774193548387098,
+              "n": 26,
+              "total": 155,
+              "coverage": 0.16774193548387098,
+              "members": [
+                "unterk",
+                "zade"
+              ]
+            },
+            {
+              "id": "[\"foxdie_\",\"unterk\"]",
+              "label": "foxdie_ + unterk",
+              "value": 0.16666666666666666,
+              "n": 16,
+              "total": 96,
+              "coverage": 0.16666666666666666,
+              "members": [
+                "foxdie_",
+                "unterk"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "11",
+          "name": "Opostos Cinematográficos",
+          "direction": "min",
+          "unit": "Pearson",
+          "status": "eligible",
+          "eligibleCount": 20,
+          "winners": [
+            {
+              "id": "[\"foxdie_\",\"zade\"]",
+              "label": "foxdie_ + zade",
+              "value": -0.18742326097243395,
+              "n": 13,
+              "total": 13,
+              "coverage": 1,
+              "members": [
+                "foxdie_",
+                "zade"
+              ]
+            }
+          ],
+          "ranking": [
+            {
+              "id": "[\"foxdie_\",\"zade\"]",
+              "label": "foxdie_ + zade",
+              "value": -0.18742326097243395,
+              "n": 13,
+              "total": 13,
+              "coverage": 1,
+              "members": [
+                "foxdie_",
+                "zade"
+              ]
+            },
+            {
+              "id": "[\"foxdie_\",\"PrinceOfUnivers\"]",
+              "label": "foxdie_ + PrinceOfUnivers",
+              "value": -0.053965432719931386,
+              "n": 11,
+              "total": 11,
+              "coverage": 1,
+              "members": [
+                "foxdie_",
+                "PrinceOfUnivers"
+              ]
+            },
+            {
+              "id": "[\"pzv\",\"Arjuna196\"]",
+              "label": "pzv + Arjuna196",
+              "value": 0.2581939449712805,
+              "n": 16,
+              "total": 24,
+              "coverage": 0.6666666666666666,
+              "members": [
+                "pzv",
+                "Arjuna196"
+              ]
+            },
+            {
+              "id": "[\"foxdie_\",\"ruielv\"]",
+              "label": "foxdie_ + ruielv",
+              "value": 0.3117122954989007,
+              "n": 13,
+              "total": 14,
+              "coverage": 0.9285714285714286,
+              "members": [
+                "foxdie_",
+                "ruielv"
+              ]
+            },
+            {
+              "id": "[\"PrinceOfUnivers\",\"zade\"]",
+              "label": "PrinceOfUnivers + zade",
+              "value": 0.3266021003130119,
+              "n": 22,
+              "total": 22,
+              "coverage": 1,
+              "members": [
+                "PrinceOfUnivers",
+                "zade"
+              ]
+            },
+            {
+              "id": "[\"ruielv\",\"PrinceOfUnivers\"]",
+              "label": "ruielv + PrinceOfUnivers",
+              "value": 0.33771833281061947,
+              "n": 19,
+              "total": 21,
+              "coverage": 0.9047619047619048,
+              "members": [
+                "ruielv",
+                "PrinceOfUnivers"
+              ]
+            },
+            {
+              "id": "[\"Arjuna196\",\"zade\"]",
+              "label": "Arjuna196 + zade",
+              "value": 0.3727270503846875,
+              "n": 37,
+              "total": 41,
+              "coverage": 0.9024390243902439,
+              "members": [
+                "Arjuna196",
+                "zade"
+              ]
+            },
+            {
+              "id": "[\"unterk\",\"PrinceOfUnivers\"]",
+              "label": "unterk + PrinceOfUnivers",
+              "value": 0.3917924415339551,
+              "n": 19,
+              "total": 20,
+              "coverage": 0.95,
+              "members": [
+                "unterk",
+                "PrinceOfUnivers"
+              ]
+            },
+            {
+              "id": "[\"pzv\",\"foxdie_\"]",
+              "label": "pzv + foxdie_",
+              "value": 0.41890022520640036,
+              "n": 14,
+              "total": 15,
+              "coverage": 0.9333333333333333,
+              "members": [
+                "pzv",
+                "foxdie_"
+              ]
+            },
+            {
+              "id": "[\"unterk\",\"Arjuna196\"]",
+              "label": "unterk + Arjuna196",
+              "value": 0.43207717849118293,
+              "n": 17,
+              "total": 24,
+              "coverage": 0.7083333333333334,
+              "members": [
+                "unterk",
+                "Arjuna196"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "12",
+          "name": "Advogado do Diabo",
+          "direction": "max",
+          "unit": "diferença média positiva em filmes mal avaliados pelos pares",
+          "status": "eligible",
+          "eligibleCount": 4,
+          "winners": [
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 1.0653846153846154,
+              "n": 13,
+              "total": 52,
+              "coverage": 0.25
+            }
+          ],
+          "ranking": [
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 1.0653846153846154,
+              "n": 13,
+              "total": 52,
+              "coverage": 0.25
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 1.0000000000000002,
+              "n": 7,
+              "total": 43,
+              "coverage": 0.16279069767441862
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 0.5384615384615384,
+              "n": 13,
+              "total": 61,
+              "coverage": 0.21311475409836064
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 0.2651515151515152,
+              "n": 11,
+              "total": 39,
+              "coverage": 0.28205128205128205
+            }
+          ]
+        },
+        {
+          "id": "13",
+          "name": "Destruidor de Hypes",
+          "direction": "min",
+          "unit": "diferença média negativa em filmes bem avaliados pelos pares",
+          "status": "eligible",
+          "eligibleCount": 5,
+          "winners": [
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": -0.6309999999999999,
+              "n": 25,
+              "total": 61,
+              "coverage": 0.4098360655737705
+            }
+          ],
+          "ranking": [
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": -0.6309999999999999,
+              "n": 25,
+              "total": 61,
+              "coverage": 0.4098360655737705
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": -0.5958333333333333,
+              "n": 22,
+              "total": 52,
+              "coverage": 0.4230769230769231
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": -0.5678571428571428,
+              "n": 21,
+              "total": 38,
+              "coverage": 0.5526315789473685
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": -0.08277777777777781,
+              "n": 15,
+              "total": 39,
+              "coverage": 0.38461538461538464
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": -0.06722222222222225,
+              "n": 15,
+              "total": 35,
+              "coverage": 0.42857142857142855
+            }
+          ]
+        },
+        {
+          "id": "14",
+          "name": "Inimigo do Consenso",
+          "direction": "max",
+          "unit": "diferença absoluta média",
+          "status": "eligible",
+          "eligibleCount": 7,
+          "winners": [
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 0.8862021857923498,
+              "n": 61,
+              "total": 125,
+              "coverage": 0.488
+            }
+          ],
+          "ranking": [
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 0.8862021857923498,
+              "n": 61,
+              "total": 125,
+              "coverage": 0.488
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 0.7717105263157894,
+              "n": 38,
+              "total": 58,
+              "coverage": 0.6551724137931034
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 0.7713141025641026,
+              "n": 52,
+              "total": 190,
+              "coverage": 0.2736842105263158
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 0.6954861111111111,
+              "n": 24,
+              "total": 56,
+              "coverage": 0.42857142857142855
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 0.6439922480620154,
+              "n": 43,
+              "total": 50,
+              "coverage": 0.86
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 0.6347619047619049,
+              "n": 35,
+              "total": 73,
+              "coverage": 0.4794520547945205
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 0.5096153846153846,
+              "n": 39,
+              "total": 55,
+              "coverage": 0.7090909090909091
+            }
+          ]
+        },
+        {
+          "id": "15",
+          "name": "O Equilibrado",
+          "direction": "min",
+          "unit": "desvio padrão amostral",
+          "status": "eligible",
+          "eligibleCount": 7,
+          "winners": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 0.6866065623255951,
+              "n": 56,
+              "total": 56,
+              "coverage": 1
+            }
+          ],
+          "ranking": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 0.6866065623255951,
+              "n": 56,
+              "total": 56,
+              "coverage": 1
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 0.8095346014399032,
+              "n": 73,
+              "total": 73,
+              "coverage": 1
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 0.8889342392059455,
+              "n": 50,
+              "total": 56,
+              "coverage": 0.8928571428571429
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 1.011700554361767,
+              "n": 190,
+              "total": 199,
+              "coverage": 0.9547738693467337
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 1.093603100734212,
+              "n": 125,
+              "total": 125,
+              "coverage": 1
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 1.1387718589784992,
+              "n": 55,
+              "total": 56,
+              "coverage": 0.9821428571428571
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 1.1821417703280204,
+              "n": 58,
+              "total": 62,
+              "coverage": 0.9354838709677419
+            }
+          ]
+        },
+        {
+          "id": "16",
+          "name": "Crítico Implacável",
+          "direction": "min",
+          "unit": "diferença média negativa",
+          "status": "eligible",
+          "eligibleCount": 2,
+          "winners": [
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": -0.4646929824561403,
+              "n": 38,
+              "total": 58,
+              "coverage": 0.6551724137931034
+            }
+          ],
+          "ranking": [
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": -0.4646929824561403,
+              "n": 38,
+              "total": 58,
+              "coverage": 0.6551724137931034
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": -0.3547814207650274,
+              "n": 61,
+              "total": 125,
+              "coverage": 0.488
+            }
+          ]
+        },
+        {
+          "id": "17",
+          "name": "Coração Generoso",
+          "direction": "max",
+          "unit": "diferença média positiva",
+          "status": "eligible",
+          "eligibleCount": 5,
+          "winners": [
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 0.4486434108527133,
+              "n": 43,
+              "total": 50,
+              "coverage": 0.86
+            }
+          ],
+          "ranking": [
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 0.4486434108527133,
+              "n": 43,
+              "total": 50,
+              "coverage": 0.86
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 0.2746527777777778,
+              "n": 24,
+              "total": 56,
+              "coverage": 0.42857142857142855
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 0.13428571428571429,
+              "n": 35,
+              "total": 73,
+              "coverage": 0.4794520547945205
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 0.11303418803418798,
+              "n": 39,
+              "total": 55,
+              "coverage": 0.7090909090909091
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 0.08285256410256409,
+              "n": 52,
+              "total": 190,
+              "coverage": 0.2736842105263158
+            }
+          ]
+        },
+        {
+          "id": "18",
+          "name": "O Nostálgico",
+          "direction": "max",
+          "unit": "proporção de revisualizações",
+          "status": "eligible",
+          "eligibleCount": 7,
+          "winners": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 0.1694915254237288,
+              "n": 59,
+              "total": 59,
+              "coverage": 1,
+              "rewatches": 10
+            }
+          ],
+          "ranking": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 0.1694915254237288,
+              "n": 59,
+              "total": 59,
+              "coverage": 1,
+              "rewatches": 10
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 0.16071428571428573,
+              "n": 56,
+              "total": 56,
+              "coverage": 1,
+              "rewatches": 9
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 0.07142857142857142,
+              "n": 56,
+              "total": 56,
+              "coverage": 1,
+              "rewatches": 4
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 0.065,
+              "n": 200,
+              "total": 200,
+              "coverage": 1,
+              "rewatches": 13
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 0.047619047619047616,
+              "n": 126,
+              "total": 126,
+              "coverage": 1,
+              "rewatches": 6
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 0.03225806451612903,
+              "n": 62,
+              "total": 62,
+              "coverage": 1,
+              "rewatches": 2
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 0.0136986301369863,
+              "n": 73,
+              "total": 73,
+              "coverage": 1,
+              "rewatches": 1
+            }
+          ]
+        },
+        {
+          "id": "19",
+          "name": "Ator Mais Presente",
+          "direction": "max",
+          "unit": "filmes distintos",
+          "status": "eligible",
+          "eligibleCount": 182,
+          "winners": [
+            {
+              "id": "15831",
+              "label": "Frank Welker",
+              "value": 7,
+              "n": 404,
+              "total": 483,
+              "coverage": 0.8364389233954451,
+              "personId": 15831,
+              "viewings": 7,
+              "members": 4
+            }
+          ],
+          "ranking": [
+            {
+              "id": "15831",
+              "label": "Frank Welker",
+              "value": 7,
+              "n": 404,
+              "total": 483,
+              "coverage": 0.8364389233954451,
+              "personId": 15831,
+              "viewings": 7,
+              "members": 4
+            },
+            {
+              "id": "11288",
+              "label": "Robert Pattinson",
+              "value": 6,
+              "n": 404,
+              "total": 483,
+              "coverage": 0.8364389233954451,
+              "personId": 11288,
+              "viewings": 27,
+              "members": 7
+            },
+            {
+              "id": "1542",
+              "label": "Willie Garson",
+              "value": 6,
+              "n": 404,
+              "total": 483,
+              "coverage": 0.8364389233954451,
+              "personId": 1542,
+              "viewings": 11,
+              "members": 6
+            },
+            {
+              "id": "2231",
+              "label": "Samuel L. Jackson",
+              "value": 6,
+              "n": 404,
+              "total": 483,
+              "coverage": 0.8364389233954451,
+              "personId": 2231,
+              "viewings": 10,
+              "members": 5
+            },
+            {
+              "id": "5293",
+              "label": "Willem Dafoe",
+              "value": 6,
+              "n": 404,
+              "total": 483,
+              "coverage": 0.8364389233954451,
+              "personId": 5293,
+              "viewings": 13,
+              "members": 7
+            },
+            {
+              "id": "569",
+              "label": "Ethan Hawke",
+              "value": 6,
+              "n": 404,
+              "total": 483,
+              "coverage": 0.8364389233954451,
+              "personId": 569,
+              "viewings": 7,
+              "members": 4
+            },
+            {
+              "id": "88124",
+              "label": "Jesse Plemons",
+              "value": 6,
+              "n": 404,
+              "total": 483,
+              "coverage": 0.8364389233954451,
+              "personId": 88124,
+              "viewings": 7,
+              "members": 3
+            },
+            {
+              "id": "103",
+              "label": "Mark Ruffalo",
+              "value": 5,
+              "n": 404,
+              "total": 483,
+              "coverage": 0.8364389233954451,
+              "personId": 103,
+              "viewings": 6,
+              "members": 4
+            },
+            {
+              "id": "1123520",
+              "label": "Takeshi Nakazawa",
+              "value": 5,
+              "n": 404,
+              "total": 483,
+              "coverage": 0.8364389233954451,
+              "personId": 1123520,
+              "viewings": 5,
+              "members": 1
+            },
+            {
+              "id": "138",
+              "label": "Quentin Tarantino",
+              "value": 5,
+              "n": 404,
+              "total": 483,
+              "coverage": 0.8364389233954451,
+              "personId": 138,
+              "viewings": 5,
+              "members": 4
+            }
+          ]
+        },
+        {
+          "id": "20",
+          "name": "Garimpeiro de Filmes",
+          "direction": "min",
+          "unit": "popularidade mediana TMDB",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 3.06625,
+              "n": 50,
+              "total": 56,
+              "coverage": 0.8928571428571429
+            }
+          ],
+          "ranking": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 3.06625,
+              "n": 50,
+              "total": 56,
+              "coverage": 0.8928571428571429
+            },
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 5.1606000000000005,
+              "n": 118,
+              "total": 125,
+              "coverage": 0.944
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 5.58955,
+              "n": 44,
+              "total": 56,
+              "coverage": 0.7857142857142857
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 6.0894,
+              "n": 63,
+              "total": 73,
+              "coverage": 0.863013698630137
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 6.4137,
+              "n": 175,
+              "total": 199,
+              "coverage": 0.8793969849246231
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 6.986,
+              "n": 53,
+              "total": 62,
+              "coverage": 0.8548387096774194
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 8.071,
+              "n": 103,
+              "total": 125,
+              "coverage": 0.824
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 9.5901,
+              "n": 49,
+              "total": 56,
+              "coverage": 0.875
+            }
+          ]
+        },
+        {
+          "id": "21",
+          "name": "A Voz do Povo",
+          "direction": "min",
+          "unit": "diferença absoluta média",
+          "status": "eligible",
+          "eligibleCount": 7,
+          "winners": [
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 0.5096153846153846,
+              "n": 39,
+              "total": 55,
+              "coverage": 0.7090909090909091
+            }
+          ],
+          "ranking": [
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 0.5096153846153846,
+              "n": 39,
+              "total": 55,
+              "coverage": 0.7090909090909091
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 0.6347619047619049,
+              "n": 35,
+              "total": 73,
+              "coverage": 0.4794520547945205
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 0.6439922480620154,
+              "n": 43,
+              "total": 50,
+              "coverage": 0.86
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 0.6954861111111111,
+              "n": 24,
+              "total": 56,
+              "coverage": 0.42857142857142855
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 0.7713141025641026,
+              "n": 52,
+              "total": 190,
+              "coverage": 0.2736842105263158
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 0.7717105263157894,
+              "n": 38,
+              "total": 58,
+              "coverage": 0.6551724137931034
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 0.8862021857923498,
+              "n": 61,
+              "total": 125,
+              "coverage": 0.488
+            }
+          ]
+        },
+        {
+          "id": "22",
+          "name": "O Obcecado",
+          "direction": "max",
+          "unit": "maior proporção ponderada por diretor",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 0.061224489795918366,
+              "n": 49,
+              "total": 56,
+              "coverage": 0.875
+            }
+          ],
+          "ranking": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 0.061224489795918366,
+              "n": 49,
+              "total": 56,
+              "coverage": 0.875
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 0.057692307692307696,
+              "n": 52,
+              "total": 62,
+              "coverage": 0.8387096774193549
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 0.047619047619047616,
+              "n": 63,
+              "total": 73,
+              "coverage": 0.863013698630137
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 0.045454545454545456,
+              "n": 44,
+              "total": 56,
+              "coverage": 0.7857142857142857
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 0.041666666666666664,
+              "n": 48,
+              "total": 56,
+              "coverage": 0.8571428571428571
+            },
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 0.03418803418803419,
+              "n": 117,
+              "total": 125,
+              "coverage": 0.936
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 0.028735632183908046,
+              "n": 174,
+              "total": 199,
+              "coverage": 0.8743718592964824
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 0.019417475728155338,
+              "n": 103,
+              "total": 125,
+              "coverage": 0.824
+            }
+          ]
+        },
+        {
+          "id": "23",
+          "name": "Joia Escondida",
+          "direction": "max",
+          "unit": "nota média do clube em filmes pouco populares",
+          "status": "eligible",
+          "eligibleCount": 4,
+          "winners": [
+            {
+              "id": "film:145451",
+              "label": "They Don't Wear Black Tie",
+              "value": 4,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "popularity": 1.1619,
+              "popularityCutoff": 2.61315
+            },
+            {
+              "id": "film:537",
+              "label": "Basic Sanitation, the Movie",
+              "value": 4,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "popularity": 1.2504,
+              "popularityCutoff": 2.61315
+            }
+          ],
+          "ranking": [
+            {
+              "id": "film:145451",
+              "label": "They Don't Wear Black Tie",
+              "value": 4,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "popularity": 1.1619,
+              "popularityCutoff": 2.61315
+            },
+            {
+              "id": "film:537",
+              "label": "Basic Sanitation, the Movie",
+              "value": 4,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "popularity": 1.2504,
+              "popularityCutoff": 2.61315
+            },
+            {
+              "id": "film:152108",
+              "label": "A Wolf at the Door",
+              "value": 3.8333333333333335,
+              "n": 6,
+              "total": 8,
+              "coverage": 0.75,
+              "popularity": 1.051,
+              "popularityCutoff": 2.61315
+            },
+            {
+              "id": "film:253683",
+              "label": "Nosferato in Brazil",
+              "value": 2.875,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "popularity": 0.1893,
+              "popularityCutoff": 2.61315
+            }
+          ]
+        },
+        {
+          "id": "24",
+          "name": "Injustiçado pelo Público",
+          "direction": "max",
+          "unit": "diferença positiva clube menos TMDB",
+          "status": "eligible",
+          "eligibleCount": 15,
+          "winners": [
+            {
+              "id": "film:1104348",
+              "label": "The Secret Agent",
+              "value": 0.8340000000000005,
+              "n": 5,
+              "total": 8,
+              "coverage": 0.625,
+              "clubRating": 4.4,
+              "publicRating": 3.566,
+              "publicVotes": 977
+            }
+          ],
+          "ranking": [
+            {
+              "id": "film:1104348",
+              "label": "The Secret Agent",
+              "value": 0.8340000000000005,
+              "n": 5,
+              "total": 8,
+              "coverage": 0.625,
+              "clubRating": 4.4,
+              "publicRating": 3.566,
+              "publicVotes": 977
+            },
+            {
+              "id": "film:48234",
+              "label": "Lars and the Real Girl",
+              "value": 0.7955000000000005,
+              "n": 5,
+              "total": 8,
+              "coverage": 0.625,
+              "clubRating": 4.4,
+              "publicRating": 3.6045,
+              "publicVotes": 2242
+            },
+            {
+              "id": "film:951277",
+              "label": "One Battle After Another",
+              "value": 0.7069999999999999,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 4.375,
+              "publicRating": 3.668,
+              "publicVotes": 4608
+            },
+            {
+              "id": "film:877253",
+              "label": "Conclave",
+              "value": 0.7054999999999998,
+              "n": 5,
+              "total": 8,
+              "coverage": 0.625,
+              "clubRating": 4.3,
+              "publicRating": 3.5945,
+              "publicVotes": 3804
+            },
+            {
+              "id": "film:359505",
+              "label": "Nosferatu",
+              "value": 0.6324999999999998,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 4,
+              "publicRating": 3.3675,
+              "publicVotes": 4216
+            },
+            {
+              "id": "film:46344",
+              "label": "Fantastic Mr. Fox",
+              "value": 0.5859999999999999,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 4.5,
+              "publicRating": 3.914,
+              "publicVotes": 6491
+            },
+            {
+              "id": "film:957050",
+              "label": "Superman",
+              "value": 0.4429999999999996,
+              "n": 5,
+              "total": 8,
+              "coverage": 0.625,
+              "clubRating": 4.1,
+              "publicRating": 3.657,
+              "publicVotes": 5824
+            },
+            {
+              "id": "film:537",
+              "label": "Basic Sanitation, the Movie",
+              "value": 0.39849999999999985,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 4,
+              "publicRating": 3.6015,
+              "publicVotes": 158
+            },
+            {
+              "id": "film:358271",
+              "label": "Sorry to Bother You",
+              "value": 0.359,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 3.75,
+              "publicRating": 3.391,
+              "publicVotes": 1899
+            },
+            {
+              "id": "film:152108",
+              "label": "A Wolf at the Door",
+              "value": 0.2523333333333335,
+              "n": 6,
+              "total": 8,
+              "coverage": 0.75,
+              "clubRating": 3.8333333333333335,
+              "publicRating": 3.581,
+              "publicVotes": 222
+            }
+          ]
+        },
+        {
+          "id": "25",
+          "name": "Hype Destruído",
+          "direction": "min",
+          "unit": "diferença negativa clube menos TMDB",
+          "status": "eligible",
+          "eligibleCount": 14,
+          "winners": [
+            {
+              "id": "film:37088",
+              "label": "The Twilight Saga: Eclipse",
+              "value": -1.0895000000000001,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 2,
+              "publicRating": 3.0895,
+              "publicVotes": 9512
+            }
+          ],
+          "ranking": [
+            {
+              "id": "film:37088",
+              "label": "The Twilight Saga: Eclipse",
+              "value": -1.0895000000000001,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 2,
+              "publicRating": 3.0895,
+              "publicVotes": 9512
+            },
+            {
+              "id": "film:38374",
+              "label": "Possession",
+              "value": -1.0585,
+              "n": 5,
+              "total": 8,
+              "coverage": 0.625,
+              "clubRating": 2.6,
+              "publicRating": 3.6585,
+              "publicVotes": 1520
+            },
+            {
+              "id": "film:40480",
+              "label": "The Twilight Saga: New Moon",
+              "value": -1,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 2,
+              "publicRating": 3,
+              "publicVotes": 10051
+            },
+            {
+              "id": "film:4549",
+              "label": "Melancholia",
+              "value": -0.9871666666666665,
+              "n": 6,
+              "total": 8,
+              "coverage": 0.75,
+              "clubRating": 2.5833333333333335,
+              "publicRating": 3.5705,
+              "publicVotes": 4009
+            },
+            {
+              "id": "film:51228",
+              "label": "Do the Right Thing",
+              "value": -0.6395,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 3.25,
+              "publicRating": 3.8895,
+              "publicVotes": 2146
+            },
+            {
+              "id": "film:47798",
+              "label": "They Live",
+              "value": -0.4554999999999998,
+              "n": 5,
+              "total": 8,
+              "coverage": 0.625,
+              "clubRating": 3.2,
+              "publicRating": 3.6555,
+              "publicVotes": 3770
+            },
+            {
+              "id": "film:51620",
+              "label": "The Seventh Seal",
+              "value": -0.44099999999999984,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 3.625,
+              "publicRating": 4.066,
+              "publicVotes": 3532
+            },
+            {
+              "id": "film:51914",
+              "label": "Groundhog Day",
+              "value": -0.4205000000000001,
+              "n": 5,
+              "total": 8,
+              "coverage": 0.625,
+              "clubRating": 3.4,
+              "publicRating": 3.8205,
+              "publicVotes": 9413
+            },
+            {
+              "id": "film:1102673",
+              "label": "Chainsaw Man – The Movie: Reze Arc",
+              "value": -0.40000000000000036,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 3.875,
+              "publicRating": 4.275,
+              "publicVotes": 1346
+            },
+            {
+              "id": "film:47469",
+              "label": "Twilight",
+              "value": -0.2599999999999998,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 2.875,
+              "publicRating": 3.135,
+              "publicVotes": 14919
+            }
+          ]
+        },
+        {
+          "id": "26",
+          "name": "Atriz Mais Presente",
+          "direction": "max",
+          "unit": "filmes distintos",
+          "status": "eligible",
+          "eligibleCount": 78,
+          "winners": [
+            {
+              "id": "3063",
+              "label": "Tilda Swinton",
+              "value": 6,
+              "n": 396,
+              "total": 483,
+              "coverage": 0.8198757763975155,
+              "personId": 3063,
+              "viewings": 6,
+              "members": 3
+            },
+            {
+              "id": "84223",
+              "label": "Anna Kendrick",
+              "value": 6,
+              "n": 396,
+              "total": 483,
+              "coverage": 0.8198757763975155,
+              "personId": 84223,
+              "viewings": 23,
+              "members": 7
+            }
+          ],
+          "ranking": [
+            {
+              "id": "3063",
+              "label": "Tilda Swinton",
+              "value": 6,
+              "n": 396,
+              "total": 483,
+              "coverage": 0.8198757763975155,
+              "personId": 3063,
+              "viewings": 6,
+              "members": 3
+            },
+            {
+              "id": "84223",
+              "label": "Anna Kendrick",
+              "value": 6,
+              "n": 396,
+              "total": 483,
+              "coverage": 0.8198757763975155,
+              "personId": 84223,
+              "viewings": 23,
+              "members": 7
+            },
+            {
+              "id": "1157717",
+              "label": "Yui Aikawa",
+              "value": 5,
+              "n": 396,
+              "total": 483,
+              "coverage": 0.8198757763975155,
+              "personId": 1157717,
+              "viewings": 5,
+              "members": 1
+            },
+            {
+              "id": "1747897",
+              "label": "Miho Wakabayashi",
+              "value": 5,
+              "n": 396,
+              "total": 483,
+              "coverage": 0.8198757763975155,
+              "personId": 1747897,
+              "viewings": 5,
+              "members": 1
+            },
+            {
+              "id": "37917",
+              "label": "Kristen Stewart",
+              "value": 5,
+              "n": 396,
+              "total": 483,
+              "coverage": 0.8198757763975155,
+              "personId": 37917,
+              "viewings": 25,
+              "members": 7
+            },
+            {
+              "id": "45827",
+              "label": "Ashley Greene",
+              "value": 5,
+              "n": 396,
+              "total": 483,
+              "coverage": 0.8198757763975155,
+              "personId": 45827,
+              "viewings": 25,
+              "members": 7
+            },
+            {
+              "id": "5064",
+              "label": "Meryl Streep",
+              "value": 5,
+              "n": 396,
+              "total": 483,
+              "coverage": 0.8198757763975155,
+              "personId": 5064,
+              "viewings": 9,
+              "members": 7
+            },
+            {
+              "id": "53755",
+              "label": "Elizabeth Reaser",
+              "value": 5,
+              "n": 396,
+              "total": 483,
+              "coverage": 0.8198757763975155,
+              "personId": 53755,
+              "viewings": 25,
+              "members": 7
+            },
+            {
+              "id": "59252",
+              "label": "Nikki Reed",
+              "value": 5,
+              "n": 396,
+              "total": 483,
+              "coverage": 0.8198757763975155,
+              "personId": 59252,
+              "viewings": 25,
+              "members": 7
+            },
+            {
+              "id": "76164",
+              "label": "Asami",
+              "value": 5,
+              "n": 396,
+              "total": 483,
+              "coverage": 0.8198757763975155,
+              "personId": 76164,
+              "viewings": 5,
+              "members": 1
+            }
+          ]
+        },
+        {
+          "id": "27",
+          "name": "Figurinha Carimbada",
+          "direction": "max",
+          "unit": "filmes distintos por profissional",
+          "status": "eligible",
+          "eligibleCount": 1573,
+          "winners": [
+            {
+              "id": "230436",
+              "label": "Barbara Harris",
+              "value": 18,
+              "n": 422,
+              "total": 483,
+              "coverage": 0.8737060041407867,
+              "personId": 230436,
+              "viewings": 34,
+              "members": 8
+            }
+          ],
+          "ranking": [
+            {
+              "id": "230436",
+              "label": "Barbara Harris",
+              "value": 18,
+              "n": 422,
+              "total": 483,
+              "coverage": 0.8737060041407867,
+              "personId": 230436,
+              "viewings": 34,
+              "members": 8
+            },
+            {
+              "id": "1665616",
+              "label": "Matt Curtis",
+              "value": 12,
+              "n": 422,
+              "total": 483,
+              "coverage": 0.8737060041407867,
+              "personId": 1665616,
+              "viewings": 22,
+              "members": 7
+            },
+            {
+              "id": "8160",
+              "label": "Dennie Thorpe",
+              "value": 12,
+              "n": 422,
+              "total": 483,
+              "coverage": 0.8737060041407867,
+              "personId": 8160,
+              "viewings": 15,
+              "members": 6
+            },
+            {
+              "id": "1225",
+              "label": "Carter Burwell",
+              "value": 11,
+              "n": 422,
+              "total": 483,
+              "coverage": 0.8737060041407867,
+              "personId": 1225,
+              "viewings": 22,
+              "members": 7
+            },
+            {
+              "id": "287",
+              "label": "Brad Pitt",
+              "value": 11,
+              "n": 422,
+              "total": 483,
+              "coverage": 0.8737060041407867,
+              "personId": 287,
+              "viewings": 14,
+              "members": 6
+            },
+            {
+              "id": "1338372",
+              "label": "Dan O'Connell",
+              "value": 10,
+              "n": 422,
+              "total": 483,
+              "coverage": 0.8737060041407867,
+              "personId": 1338372,
+              "viewings": 18,
+              "members": 7
+            },
+            {
+              "id": "1378828",
+              "label": "Michael Semanick",
+              "value": 10,
+              "n": 422,
+              "total": 483,
+              "coverage": 0.8737060041407867,
+              "personId": 1378828,
+              "viewings": 13,
+              "members": 5
+            },
+            {
+              "id": "1491848",
+              "label": "Chris Navarro",
+              "value": 10,
+              "n": 422,
+              "total": 483,
+              "coverage": 0.8737060041407867,
+              "personId": 1491848,
+              "viewings": 21,
+              "members": 7
+            },
+            {
+              "id": "1560110",
+              "label": "Michael Hatzer",
+              "value": 10,
+              "n": 422,
+              "total": 483,
+              "coverage": 0.8737060041407867,
+              "personId": 1560110,
+              "viewings": 15,
+              "members": 7
+            },
+            {
+              "id": "1635006",
+              "label": "Chris Lyons",
+              "value": 10,
+              "n": 422,
+              "total": 483,
+              "coverage": 0.8737060041407867,
+              "personId": 1635006,
+              "viewings": 11,
+              "members": 5
+            }
+          ]
+        },
+        {
+          "id": "28",
+          "name": "O Minimalista",
+          "direction": "min",
+          "unit": "duração mediana em minutos",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 101,
+              "n": 115,
+              "total": 125,
+              "coverage": 0.92
+            }
+          ],
+          "ranking": [
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 101,
+              "n": 115,
+              "total": 125,
+              "coverage": 0.92
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 106,
+              "n": 44,
+              "total": 56,
+              "coverage": 0.7857142857142857
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 107,
+              "n": 63,
+              "total": 73,
+              "coverage": 0.863013698630137
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 108,
+              "n": 173,
+              "total": 199,
+              "coverage": 0.8693467336683417
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 109,
+              "n": 50,
+              "total": 62,
+              "coverage": 0.8064516129032258
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 114,
+              "n": 103,
+              "total": 125,
+              "coverage": 0.824
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 117,
+              "n": 48,
+              "total": 56,
+              "coverage": 0.8571428571428571
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 118,
+              "n": 49,
+              "total": 56,
+              "coverage": 0.875
+            }
+          ]
+        },
+        {
+          "id": "29",
+          "name": "O Épico",
+          "direction": "max",
+          "unit": "duração mediana em minutos",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 118,
+              "n": 49,
+              "total": 56,
+              "coverage": 0.875
+            }
+          ],
+          "ranking": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 118,
+              "n": 49,
+              "total": 56,
+              "coverage": 0.875
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 117,
+              "n": 48,
+              "total": 56,
+              "coverage": 0.8571428571428571
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 114,
+              "n": 103,
+              "total": 125,
+              "coverage": 0.824
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 109,
+              "n": 50,
+              "total": 62,
+              "coverage": 0.8064516129032258
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 108,
+              "n": 173,
+              "total": 199,
+              "coverage": 0.8693467336683417
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 107,
+              "n": 63,
+              "total": 73,
+              "coverage": 0.863013698630137
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 106,
+              "n": 44,
+              "total": 56,
+              "coverage": 0.7857142857142857
+            },
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 101,
+              "n": 115,
+              "total": 125,
+              "coverage": 0.92
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "asOf": "2026-11-28T03:38:16.830Z",
+      "memberCount": 8,
+      "viewings": 669,
+      "distinctFilms": 440,
+      "rules": {
+        "minFilms": 20,
+        "minCoverage": 0.7,
+        "minPairRatings": 10,
+        "minPeerRatings": 10,
+        "minConditional": 5,
+        "minFilmRatings": 4,
+        "minPublicVotes": 100,
+        "lowRating": 2.5,
+        "highRating": 4,
+        "minPersonFilms": 3,
+        "lowPopularityQuantile": 0.25
+      },
+      "popularityCutoff": 2.3506,
+      "awards": [
+        {
+          "id": "01",
+          "name": "MVP do Clube",
+          "direction": "max",
+          "unit": "filmes da lista oficial",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 41,
+              "n": 41,
+              "total": 47,
+              "coverage": 0.8723404255319149
+            }
+          ],
+          "ranking": [
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 41,
+              "n": 41,
+              "total": 47,
+              "coverage": 0.8723404255319149
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 37,
+              "n": 37,
+              "total": 47,
+              "coverage": 0.7872340425531915
+            },
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 29,
+              "n": 29,
+              "total": 47,
+              "coverage": 0.6170212765957447
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 24,
+              "n": 24,
+              "total": 47,
+              "coverage": 0.5106382978723404
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 24,
+              "n": 24,
+              "total": 47,
+              "coverage": 0.5106382978723404
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 23,
+              "n": 23,
+              "total": 47,
+              "coverage": 0.48936170212765956
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 18,
+              "n": 18,
+              "total": 47,
+              "coverage": 0.3829787234042553
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 4,
+              "n": 4,
+              "total": 47,
+              "coverage": 0.0851063829787234
+            }
+          ]
+        },
+        {
+          "id": "02",
+          "name": "Mestre do Tempo",
+          "direction": "max",
+          "unit": "minutos conhecidos",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 13114,
+              "n": 121,
+              "total": 135,
+              "coverage": 0.8962962962962963
+            }
+          ],
+          "ranking": [
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 13114,
+              "n": 121,
+              "total": 135,
+              "coverage": 0.8962962962962963
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 10705,
+              "n": 97,
+              "total": 124,
+              "coverage": 0.782258064516129
+            },
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 9553,
+              "n": 87,
+              "total": 102,
+              "coverage": 0.8529411764705882
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 9514,
+              "n": 83,
+              "total": 91,
+              "coverage": 0.9120879120879121
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 8813,
+              "n": 82,
+              "total": 88,
+              "coverage": 0.9318181818181818
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 4828,
+              "n": 44,
+              "total": 49,
+              "coverage": 0.8979591836734694
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 3730,
+              "n": 36,
+              "total": 41,
+              "coverage": 0.8780487804878049
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 3630,
+              "n": 32,
+              "total": 39,
+              "coverage": 0.8205128205128205
+            }
+          ]
+        },
+        {
+          "id": "03",
+          "name": "Cinéfilo de Carteirinha",
+          "direction": "max",
+          "unit": "dias ativos",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 119,
+              "n": 124,
+              "total": 124,
+              "coverage": 1
+            }
+          ],
+          "ranking": [
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 119,
+              "n": 124,
+              "total": 124,
+              "coverage": 1
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 117,
+              "n": 135,
+              "total": 135,
+              "coverage": 1
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 80,
+              "n": 91,
+              "total": 91,
+              "coverage": 1
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 66,
+              "n": 88,
+              "total": 88,
+              "coverage": 1
+            },
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 64,
+              "n": 102,
+              "total": 102,
+              "coverage": 1
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 47,
+              "n": 49,
+              "total": 49,
+              "coverage": 1
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 35,
+              "n": 41,
+              "total": 41,
+              "coverage": 1
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 33,
+              "n": 39,
+              "total": 39,
+              "coverage": 1
+            }
+          ]
+        },
+        {
+          "id": "04",
+          "name": "Historiador do Cinema",
+          "direction": "max",
+          "unit": "diversidade efetiva de décadas",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 8.378519675347393,
+              "n": 134,
+              "total": 134,
+              "coverage": 1
+            }
+          ],
+          "ranking": [
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 8.378519675347393,
+              "n": 134,
+              "total": 134,
+              "coverage": 1
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 7.557412004756553,
+              "n": 89,
+              "total": 89,
+              "coverage": 1
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 7.4009563238013465,
+              "n": 49,
+              "total": 49,
+              "coverage": 1
+            },
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 6.3352329609638165,
+              "n": 102,
+              "total": 102,
+              "coverage": 1
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 6.248497987916785,
+              "n": 38,
+              "total": 38,
+              "coverage": 1
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 6.143521627438712,
+              "n": 41,
+              "total": 41,
+              "coverage": 1
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 5.678007942628977,
+              "n": 87,
+              "total": 87,
+              "coverage": 1
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 3.330348153948825,
+              "n": 123,
+              "total": 123,
+              "coverage": 1
+            }
+          ]
+        },
+        {
+          "id": "05",
+          "name": "Cidadão do Mundo",
+          "direction": "max",
+          "unit": "diversidade efetiva de países",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 11.346646008699953,
+              "n": 45,
+              "total": 49,
+              "coverage": 0.9183673469387755
+            }
+          ],
+          "ranking": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 11.346646008699953,
+              "n": 45,
+              "total": 49,
+              "coverage": 0.9183673469387755
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 8.954115142447248,
+              "n": 36,
+              "total": 41,
+              "coverage": 0.8780487804878049
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 8.220278049792508,
+              "n": 101,
+              "total": 123,
+              "coverage": 0.8211382113821138
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 6.611127194198786,
+              "n": 121,
+              "total": 134,
+              "coverage": 0.9029850746268657
+            },
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 6.4072501867686,
+              "n": 87,
+              "total": 102,
+              "coverage": 0.8529411764705882
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 6.3092429796716685,
+              "n": 81,
+              "total": 89,
+              "coverage": 0.9101123595505618
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 6.235102029656001,
+              "n": 31,
+              "total": 38,
+              "coverage": 0.8157894736842105
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 5.228463021130202,
+              "n": 81,
+              "total": 87,
+              "coverage": 0.9310344827586207
+            }
+          ]
+        },
+        {
+          "id": "06",
+          "name": "Camaleão Cinematográfico",
+          "direction": "max",
+          "unit": "diversidade efetiva de gêneros",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 12.11295070617501,
+              "n": 88,
+              "total": 102,
+              "coverage": 0.8627450980392157
+            }
+          ],
+          "ranking": [
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 12.11295070617501,
+              "n": 88,
+              "total": 102,
+              "coverage": 0.8627450980392157
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 11.771922850040436,
+              "n": 81,
+              "total": 89,
+              "coverage": 0.9101123595505618
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 11.353105004411102,
+              "n": 121,
+              "total": 134,
+              "coverage": 0.9029850746268657
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 11.216403548782878,
+              "n": 31,
+              "total": 38,
+              "coverage": 0.8157894736842105
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 10.696335940573675,
+              "n": 45,
+              "total": 49,
+              "coverage": 0.9183673469387755
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 10.688964607187804,
+              "n": 36,
+              "total": 41,
+              "coverage": 0.8780487804878049
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 10.507343443398042,
+              "n": 81,
+              "total": 87,
+              "coverage": 0.9310344827586207
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 9.971784608411184,
+              "n": 101,
+              "total": 123,
+              "coverage": 0.8211382113821138
+            }
+          ]
+        },
+        {
+          "id": "07",
+          "name": "Arqueólogo do Cinema",
+          "direction": "min",
+          "unit": "ano mediano",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 1991,
+              "n": 49,
+              "total": 49,
+              "coverage": 1
+            }
+          ],
+          "ranking": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 1991,
+              "n": 49,
+              "total": 49,
+              "coverage": 1
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 1996.5,
+              "n": 134,
+              "total": 134,
+              "coverage": 1
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 2004,
+              "n": 89,
+              "total": 89,
+              "coverage": 1
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 2010,
+              "n": 41,
+              "total": 41,
+              "coverage": 1
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 2010.5,
+              "n": 38,
+              "total": 38,
+              "coverage": 1
+            },
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 2011.5,
+              "n": 102,
+              "total": 102,
+              "coverage": 1
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 2015,
+              "n": 87,
+              "total": 87,
+              "coverage": 1
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 2023,
+              "n": 123,
+              "total": 123,
+              "coverage": 1
+            }
+          ]
+        },
+        {
+          "id": "08",
+          "name": "Viajante do Futuro",
+          "direction": "max",
+          "unit": "ano mediano",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 2023,
+              "n": 123,
+              "total": 123,
+              "coverage": 1
+            }
+          ],
+          "ranking": [
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 2023,
+              "n": 123,
+              "total": 123,
+              "coverage": 1
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 2015,
+              "n": 87,
+              "total": 87,
+              "coverage": 1
+            },
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 2011.5,
+              "n": 102,
+              "total": 102,
+              "coverage": 1
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 2010.5,
+              "n": 38,
+              "total": 38,
+              "coverage": 1
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 2010,
+              "n": 41,
+              "total": 41,
+              "coverage": 1
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 2004,
+              "n": 89,
+              "total": 89,
+              "coverage": 1
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 1996.5,
+              "n": 134,
+              "total": 134,
+              "coverage": 1
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 1991,
+              "n": 49,
+              "total": 49,
+              "coverage": 1
+            }
+          ]
+        },
+        {
+          "id": "09",
+          "name": "Almas Gêmeas Cinematográficas",
+          "direction": "max",
+          "unit": "Pearson",
+          "status": "eligible",
+          "eligibleCount": 15,
+          "winners": [
+            {
+              "id": "[\"ruielv\",\"unterk\"]",
+              "label": "ruielv + unterk",
+              "value": 0.8426696628307944,
+              "n": 13,
+              "total": 17,
+              "coverage": 0.7647058823529411,
+              "members": [
+                "ruielv",
+                "unterk"
+              ]
+            }
+          ],
+          "ranking": [
+            {
+              "id": "[\"ruielv\",\"unterk\"]",
+              "label": "ruielv + unterk",
+              "value": 0.8426696628307944,
+              "n": 13,
+              "total": 17,
+              "coverage": 0.7647058823529411,
+              "members": [
+                "ruielv",
+                "unterk"
+              ]
+            },
+            {
+              "id": "[\"pzv\",\"unterk\"]",
+              "label": "pzv + unterk",
+              "value": 0.7897065047448727,
+              "n": 18,
+              "total": 21,
+              "coverage": 0.8571428571428571,
+              "members": [
+                "pzv",
+                "unterk"
+              ]
+            },
+            {
+              "id": "[\"foxdie_\",\"zade\"]",
+              "label": "foxdie_ + zade",
+              "value": 0.6487822187351767,
+              "n": 11,
+              "total": 11,
+              "coverage": 1,
+              "members": [
+                "foxdie_",
+                "zade"
+              ]
+            },
+            {
+              "id": "[\"pzv\",\"ruielv\"]",
+              "label": "pzv + ruielv",
+              "value": 0.6230761434985413,
+              "n": 19,
+              "total": 26,
+              "coverage": 0.7307692307692307,
+              "members": [
+                "pzv",
+                "ruielv"
+              ]
+            },
+            {
+              "id": "[\"unterk\",\"PrinceOfUnivers\"]",
+              "label": "unterk + PrinceOfUnivers",
+              "value": 0.601751074806736,
+              "n": 21,
+              "total": 22,
+              "coverage": 0.9545454545454546,
+              "members": [
+                "unterk",
+                "PrinceOfUnivers"
+              ]
+            },
+            {
+              "id": "[\"foxdie_\",\"unterk\"]",
+              "label": "foxdie_ + unterk",
+              "value": 0.5832470605630126,
+              "n": 10,
+              "total": 10,
+              "coverage": 1,
+              "members": [
+                "foxdie_",
+                "unterk"
+              ]
+            },
+            {
+              "id": "[\"ruielv\",\"PrinceOfUnivers\"]",
+              "label": "ruielv + PrinceOfUnivers",
+              "value": 0.5195513014296815,
+              "n": 21,
+              "total": 25,
+              "coverage": 0.84,
+              "members": [
+                "ruielv",
+                "PrinceOfUnivers"
+              ]
+            },
+            {
+              "id": "[\"foxdie_\",\"ruielv\"]",
+              "label": "foxdie_ + ruielv",
+              "value": 0.41208691317718554,
+              "n": 14,
+              "total": 16,
+              "coverage": 0.875,
+              "members": [
+                "foxdie_",
+                "ruielv"
+              ]
+            },
+            {
+              "id": "[\"pzv\",\"PrinceOfUnivers\"]",
+              "label": "pzv + PrinceOfUnivers",
+              "value": 0.38662755478250077,
+              "n": 39,
+              "total": 44,
+              "coverage": 0.8863636363636364,
+              "members": [
+                "pzv",
+                "PrinceOfUnivers"
+              ]
+            },
+            {
+              "id": "[\"pzv\",\"foxdie_\"]",
+              "label": "pzv + foxdie_",
+              "value": 0.3311838554242483,
+              "n": 22,
+              "total": 24,
+              "coverage": 0.9166666666666666,
+              "members": [
+                "pzv",
+                "foxdie_"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "10",
+          "name": "Os Inseparáveis",
+          "direction": "max",
+          "unit": "Jaccard",
+          "status": "eligible",
+          "eligibleCount": 28,
+          "winners": [
+            {
+              "id": "[\"ruielv\",\"unterk\"]",
+              "label": "ruielv + unterk",
+              "value": 0.27419354838709675,
+              "n": 17,
+              "total": 62,
+              "coverage": 0.27419354838709675,
+              "members": [
+                "ruielv",
+                "unterk"
+              ]
+            }
+          ],
+          "ranking": [
+            {
+              "id": "[\"ruielv\",\"unterk\"]",
+              "label": "ruielv + unterk",
+              "value": 0.27419354838709675,
+              "n": 17,
+              "total": 62,
+              "coverage": 0.27419354838709675,
+              "members": [
+                "ruielv",
+                "unterk"
+              ]
+            },
+            {
+              "id": "[\"pzv\",\"ruielv\"]",
+              "label": "pzv + ruielv",
+              "value": 0.25742574257425743,
+              "n": 26,
+              "total": 101,
+              "coverage": 0.25742574257425743,
+              "members": [
+                "pzv",
+                "ruielv"
+              ]
+            },
+            {
+              "id": "[\"pzv\",\"PrinceOfUnivers\"]",
+              "label": "pzv + PrinceOfUnivers",
+              "value": 0.24581005586592178,
+              "n": 44,
+              "total": 179,
+              "coverage": 0.24581005586592178,
+              "members": [
+                "pzv",
+                "PrinceOfUnivers"
+              ]
+            },
+            {
+              "id": "[\"foxdie_\",\"ruielv\"]",
+              "label": "foxdie_ + ruielv",
+              "value": 0.22535211267605634,
+              "n": 16,
+              "total": 71,
+              "coverage": 0.22535211267605634,
+              "members": [
+                "foxdie_",
+                "ruielv"
+              ]
+            },
+            {
+              "id": "[\"pzv\",\"foxdie_\"]",
+              "label": "pzv + foxdie_",
+              "value": 0.21052631578947367,
+              "n": 24,
+              "total": 114,
+              "coverage": 0.21052631578947367,
+              "members": [
+                "pzv",
+                "foxdie_"
+              ]
+            },
+            {
+              "id": "[\"pzv\",\"gabimac_\"]",
+              "label": "pzv + gabimac_",
+              "value": 0.19375,
+              "n": 31,
+              "total": 160,
+              "coverage": 0.19375,
+              "members": [
+                "pzv",
+                "gabimac_"
+              ]
+            },
+            {
+              "id": "[\"pzv\",\"unterk\"]",
+              "label": "pzv + unterk",
+              "value": 0.1926605504587156,
+              "n": 21,
+              "total": 109,
+              "coverage": 0.1926605504587156,
+              "members": [
+                "pzv",
+                "unterk"
+              ]
+            },
+            {
+              "id": "[\"gabimac_\",\"PrinceOfUnivers\"]",
+              "label": "gabimac_ + PrinceOfUnivers",
+              "value": 0.1919191919191919,
+              "n": 38,
+              "total": 198,
+              "coverage": 0.1919191919191919,
+              "members": [
+                "gabimac_",
+                "PrinceOfUnivers"
+              ]
+            },
+            {
+              "id": "[\"ruielv\",\"PrinceOfUnivers\"]",
+              "label": "ruielv + PrinceOfUnivers",
+              "value": 0.17006802721088435,
+              "n": 25,
+              "total": 147,
+              "coverage": 0.17006802721088435,
+              "members": [
+                "ruielv",
+                "PrinceOfUnivers"
+              ]
+            },
+            {
+              "id": "[\"ruielv\",\"gabimac_\"]",
+              "label": "ruielv + gabimac_",
+              "value": 0.16666666666666666,
+              "n": 20,
+              "total": 120,
+              "coverage": 0.16666666666666666,
+              "members": [
+                "ruielv",
+                "gabimac_"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "11",
+          "name": "Opostos Cinematográficos",
+          "direction": "min",
+          "unit": "Pearson",
+          "status": "eligible",
+          "eligibleCount": 15,
+          "winners": [
+            {
+              "id": "[\"Arjuna196\",\"zade\"]",
+              "label": "Arjuna196 + zade",
+              "value": -0.08868088826521678,
+              "n": 11,
+              "total": 11,
+              "coverage": 1,
+              "members": [
+                "Arjuna196",
+                "zade"
+              ]
+            }
+          ],
+          "ranking": [
+            {
+              "id": "[\"Arjuna196\",\"zade\"]",
+              "label": "Arjuna196 + zade",
+              "value": -0.08868088826521678,
+              "n": 11,
+              "total": 11,
+              "coverage": 1,
+              "members": [
+                "Arjuna196",
+                "zade"
+              ]
+            },
+            {
+              "id": "[\"PrinceOfUnivers\",\"zade\"]",
+              "label": "PrinceOfUnivers + zade",
+              "value": 0.02517868328310169,
+              "n": 21,
+              "total": 21,
+              "coverage": 1,
+              "members": [
+                "PrinceOfUnivers",
+                "zade"
+              ]
+            },
+            {
+              "id": "[\"pzv\",\"zade\"]",
+              "label": "pzv + zade",
+              "value": 0.1567797064066671,
+              "n": 18,
+              "total": 22,
+              "coverage": 0.8181818181818182,
+              "members": [
+                "pzv",
+                "zade"
+              ]
+            },
+            {
+              "id": "[\"foxdie_\",\"PrinceOfUnivers\"]",
+              "label": "foxdie_ + PrinceOfUnivers",
+              "value": 0.20481751849133337,
+              "n": 23,
+              "total": 23,
+              "coverage": 1,
+              "members": [
+                "foxdie_",
+                "PrinceOfUnivers"
+              ]
+            },
+            {
+              "id": "[\"Arjuna196\",\"PrinceOfUnivers\"]",
+              "label": "Arjuna196 + PrinceOfUnivers",
+              "value": 0.3016498749524414,
+              "n": 11,
+              "total": 11,
+              "coverage": 1,
+              "members": [
+                "Arjuna196",
+                "PrinceOfUnivers"
+              ]
+            },
+            {
+              "id": "[\"pzv\",\"foxdie_\"]",
+              "label": "pzv + foxdie_",
+              "value": 0.3311838554242483,
+              "n": 22,
+              "total": 24,
+              "coverage": 0.9166666666666666,
+              "members": [
+                "pzv",
+                "foxdie_"
+              ]
+            },
+            {
+              "id": "[\"pzv\",\"PrinceOfUnivers\"]",
+              "label": "pzv + PrinceOfUnivers",
+              "value": 0.38662755478250077,
+              "n": 39,
+              "total": 44,
+              "coverage": 0.8863636363636364,
+              "members": [
+                "pzv",
+                "PrinceOfUnivers"
+              ]
+            },
+            {
+              "id": "[\"foxdie_\",\"ruielv\"]",
+              "label": "foxdie_ + ruielv",
+              "value": 0.41208691317718554,
+              "n": 14,
+              "total": 16,
+              "coverage": 0.875,
+              "members": [
+                "foxdie_",
+                "ruielv"
+              ]
+            },
+            {
+              "id": "[\"ruielv\",\"PrinceOfUnivers\"]",
+              "label": "ruielv + PrinceOfUnivers",
+              "value": 0.5195513014296815,
+              "n": 21,
+              "total": 25,
+              "coverage": 0.84,
+              "members": [
+                "ruielv",
+                "PrinceOfUnivers"
+              ]
+            },
+            {
+              "id": "[\"foxdie_\",\"unterk\"]",
+              "label": "foxdie_ + unterk",
+              "value": 0.5832470605630126,
+              "n": 10,
+              "total": 10,
+              "coverage": 1,
+              "members": [
+                "foxdie_",
+                "unterk"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "12",
+          "name": "Advogado do Diabo",
+          "direction": "max",
+          "unit": "diferença média positiva em filmes mal avaliados pelos pares",
+          "status": "eligible",
+          "eligibleCount": 4,
+          "winners": [
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 1.1333333333333333,
+              "n": 5,
+              "total": 30,
+              "coverage": 0.16666666666666666
+            }
+          ],
+          "ranking": [
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 1.1333333333333333,
+              "n": 5,
+              "total": 30,
+              "coverage": 0.16666666666666666
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 1.097222222222222,
+              "n": 12,
+              "total": 55,
+              "coverage": 0.21818181818181817
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 0.5333333333333333,
+              "n": 5,
+              "total": 28,
+              "coverage": 0.17857142857142858
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 0.2,
+              "n": 5,
+              "total": 48,
+              "coverage": 0.10416666666666667
+            }
+          ]
+        },
+        {
+          "id": "13",
+          "name": "Destruidor de Hypes",
+          "direction": "min",
+          "unit": "diferença média negativa em filmes bem avaliados pelos pares",
+          "status": "eligible",
+          "eligibleCount": 5,
+          "winners": [
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": -1.3368055555555556,
+              "n": 12,
+              "total": 30,
+              "coverage": 0.4
+            }
+          ],
+          "ranking": [
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": -1.3368055555555556,
+              "n": 12,
+              "total": 30,
+              "coverage": 0.4
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": -0.53125,
+              "n": 8,
+              "total": 22,
+              "coverage": 0.36363636363636365
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": -0.5166666666666666,
+              "n": 5,
+              "total": 25,
+              "coverage": 0.2
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": -0.4846491228070175,
+              "n": 19,
+              "total": 48,
+              "coverage": 0.3958333333333333
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": -0.1222222222222222,
+              "n": 15,
+              "total": 55,
+              "coverage": 0.2727272727272727
+            }
+          ]
+        },
+        {
+          "id": "14",
+          "name": "Inimigo do Consenso",
+          "direction": "max",
+          "unit": "diferença absoluta média",
+          "status": "eligible",
+          "eligibleCount": 7,
+          "winners": [
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 1.2858333333333334,
+              "n": 30,
+              "total": 87,
+              "coverage": 0.3448275862068966
+            }
+          ],
+          "ranking": [
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 1.2858333333333334,
+              "n": 30,
+              "total": 87,
+              "coverage": 0.3448275862068966
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 0.8390151515151516,
+              "n": 22,
+              "total": 122,
+              "coverage": 0.18032786885245902
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 0.73,
+              "n": 55,
+              "total": 133,
+              "coverage": 0.41353383458646614
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 0.7210069444444445,
+              "n": 48,
+              "total": 83,
+              "coverage": 0.5783132530120482
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 0.49391025641025643,
+              "n": 26,
+              "total": 31,
+              "coverage": 0.8387096774193549
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 0.4788690476190477,
+              "n": 28,
+              "total": 41,
+              "coverage": 0.6829268292682927
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 0.46766666666666656,
+              "n": 25,
+              "total": 49,
+              "coverage": 0.5102040816326531
+            }
+          ]
+        },
+        {
+          "id": "15",
+          "name": "O Equilibrado",
+          "direction": "min",
+          "unit": "desvio padrão amostral",
+          "status": "eligible",
+          "eligibleCount": 7,
+          "winners": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 0.5654448612875198,
+              "n": 49,
+              "total": 49,
+              "coverage": 1
+            }
+          ],
+          "ranking": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 0.5654448612875198,
+              "n": 49,
+              "total": 49,
+              "coverage": 1
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 0.7991508366351692,
+              "n": 133,
+              "total": 134,
+              "coverage": 0.9925373134328358
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 0.8601075201604502,
+              "n": 31,
+              "total": 38,
+              "coverage": 0.8157894736842105
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 0.9813409587015663,
+              "n": 122,
+              "total": 123,
+              "coverage": 0.991869918699187
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 1.0034835006398568,
+              "n": 83,
+              "total": 89,
+              "coverage": 0.9325842696629213
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 1.0424368978086196,
+              "n": 87,
+              "total": 87,
+              "coverage": 1
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 1.1353520996782902,
+              "n": 41,
+              "total": 41,
+              "coverage": 1
+            }
+          ]
+        },
+        {
+          "id": "16",
+          "name": "Crítico Implacável",
+          "direction": "min",
+          "unit": "diferença média negativa",
+          "status": "eligible",
+          "eligibleCount": 3,
+          "winners": [
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": -0.8524999999999999,
+              "n": 30,
+              "total": 87,
+              "coverage": 0.3448275862068966
+            }
+          ],
+          "ranking": [
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": -0.8524999999999999,
+              "n": 30,
+              "total": 87,
+              "coverage": 0.3448275862068966
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": -0.22864583333333333,
+              "n": 48,
+              "total": 83,
+              "coverage": 0.5783132530120482
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": -0.051136363636363646,
+              "n": 22,
+              "total": 122,
+              "coverage": 0.18032786885245902
+            }
+          ]
+        },
+        {
+          "id": "17",
+          "name": "Coração Generoso",
+          "direction": "max",
+          "unit": "diferença média positiva",
+          "status": "eligible",
+          "eligibleCount": 4,
+          "winners": [
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 0.44363636363636366,
+              "n": 55,
+              "total": 133,
+              "coverage": 0.41353383458646614
+            }
+          ],
+          "ranking": [
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 0.44363636363636366,
+              "n": 55,
+              "total": 133,
+              "coverage": 0.41353383458646614
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 0.37147435897435904,
+              "n": 26,
+              "total": 31,
+              "coverage": 0.8387096774193549
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 0.1044642857142857,
+              "n": 28,
+              "total": 41,
+              "coverage": 0.6829268292682927
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 0.027666666666666676,
+              "n": 25,
+              "total": 49,
+              "coverage": 0.5102040816326531
+            }
+          ]
+        },
+        {
+          "id": "18",
+          "name": "O Nostálgico",
+          "direction": "max",
+          "unit": "proporção de revisualizações",
+          "status": "eligible",
+          "eligibleCount": 7,
+          "winners": [
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 0.16483516483516483,
+              "n": 91,
+              "total": 91,
+              "coverage": 1,
+              "rewatches": 15
+            }
+          ],
+          "ranking": [
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 0.16483516483516483,
+              "n": 91,
+              "total": 91,
+              "coverage": 1,
+              "rewatches": 15
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 0.15384615384615385,
+              "n": 39,
+              "total": 39,
+              "coverage": 1,
+              "rewatches": 6
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 0.14285714285714285,
+              "n": 49,
+              "total": 49,
+              "coverage": 1,
+              "rewatches": 7
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 0.07954545454545454,
+              "n": 88,
+              "total": 88,
+              "coverage": 1,
+              "rewatches": 7
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 0.06451612903225806,
+              "n": 124,
+              "total": 124,
+              "coverage": 1,
+              "rewatches": 8
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 0.037037037037037035,
+              "n": 135,
+              "total": 135,
+              "coverage": 1,
+              "rewatches": 5
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 0.024390243902439025,
+              "n": 41,
+              "total": 41,
+              "coverage": 1,
+              "rewatches": 1
+            }
+          ]
+        },
+        {
+          "id": "19",
+          "name": "Ator Mais Presente",
+          "direction": "max",
+          "unit": "filmes distintos",
+          "status": "eligible",
+          "eligibleCount": 129,
+          "winners": [
+            {
+              "id": "6968",
+              "label": "Hugh Jackman",
+              "value": 9,
+              "n": 372,
+              "total": 440,
+              "coverage": 0.8454545454545455,
+              "personId": 6968,
+              "viewings": 9,
+              "members": 1
+            }
+          ],
+          "ranking": [
+            {
+              "id": "6968",
+              "label": "Hugh Jackman",
+              "value": 9,
+              "n": 372,
+              "total": 440,
+              "coverage": 0.8454545454545455,
+              "personId": 6968,
+              "viewings": 9,
+              "members": 1
+            },
+            {
+              "id": "2387",
+              "label": "Patrick Stewart",
+              "value": 8,
+              "n": 372,
+              "total": 440,
+              "coverage": 0.8454545454545455,
+              "personId": 2387,
+              "viewings": 8,
+              "members": 2
+            },
+            {
+              "id": "51957",
+              "label": "Roger L. Jackson",
+              "value": 7,
+              "n": 372,
+              "total": 440,
+              "coverage": 0.8454545454545455,
+              "personId": 51957,
+              "viewings": 7,
+              "members": 2
+            },
+            {
+              "id": "7248",
+              "label": "Cliff Curtis",
+              "value": 7,
+              "n": 372,
+              "total": 440,
+              "coverage": 0.8454545454545455,
+              "personId": 7248,
+              "viewings": 7,
+              "members": 4
+            },
+            {
+              "id": "1532",
+              "label": "Bill Murray",
+              "value": 6,
+              "n": 372,
+              "total": 440,
+              "coverage": 0.8454545454545455,
+              "personId": 1532,
+              "viewings": 12,
+              "members": 8
+            },
+            {
+              "id": "11288",
+              "label": "Robert Pattinson",
+              "value": 5,
+              "n": 372,
+              "total": 440,
+              "coverage": 0.8454545454545455,
+              "personId": 11288,
+              "viewings": 10,
+              "members": 6
+            },
+            {
+              "id": "1327",
+              "label": "Ian McKellen",
+              "value": 5,
+              "n": 372,
+              "total": 440,
+              "coverage": 0.8454545454545455,
+              "personId": 1327,
+              "viewings": 5,
+              "members": 1
+            },
+            {
+              "id": "15234",
+              "label": "David Arquette",
+              "value": 5,
+              "n": 372,
+              "total": 440,
+              "coverage": 0.8454545454545455,
+              "personId": 15234,
+              "viewings": 5,
+              "members": 1
+            },
+            {
+              "id": "2975",
+              "label": "Laurence Fishburne",
+              "value": 5,
+              "n": 372,
+              "total": 440,
+              "coverage": 0.8454545454545455,
+              "personId": 2975,
+              "viewings": 5,
+              "members": 2
+            },
+            {
+              "id": "52583",
+              "label": "Wagner Moura",
+              "value": 5,
+              "n": 372,
+              "total": 440,
+              "coverage": 0.8454545454545455,
+              "personId": 52583,
+              "viewings": 9,
+              "members": 5
+            }
+          ]
+        },
+        {
+          "id": "20",
+          "name": "Garimpeiro de Filmes",
+          "direction": "min",
+          "unit": "popularidade mediana TMDB",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 2.7097,
+              "n": 45,
+              "total": 49,
+              "coverage": 0.9183673469387755
+            }
+          ],
+          "ranking": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 2.7097,
+              "n": 45,
+              "total": 49,
+              "coverage": 0.9183673469387755
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 4.4518,
+              "n": 121,
+              "total": 134,
+              "coverage": 0.9029850746268657
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 5.097300000000001,
+              "n": 36,
+              "total": 41,
+              "coverage": 0.8780487804878049
+            },
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 5.80935,
+              "n": 88,
+              "total": 102,
+              "coverage": 0.8627450980392157
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 6.11415,
+              "n": 102,
+              "total": 123,
+              "coverage": 0.8292682926829268
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 6.5979,
+              "n": 81,
+              "total": 89,
+              "coverage": 0.9101123595505618
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 6.5979,
+              "n": 31,
+              "total": 38,
+              "coverage": 0.8157894736842105
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 6.6992,
+              "n": 81,
+              "total": 87,
+              "coverage": 0.9310344827586207
+            }
+          ]
+        },
+        {
+          "id": "21",
+          "name": "A Voz do Povo",
+          "direction": "min",
+          "unit": "diferença absoluta média",
+          "status": "eligible",
+          "eligibleCount": 7,
+          "winners": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 0.46766666666666656,
+              "n": 25,
+              "total": 49,
+              "coverage": 0.5102040816326531
+            }
+          ],
+          "ranking": [
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 0.46766666666666656,
+              "n": 25,
+              "total": 49,
+              "coverage": 0.5102040816326531
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 0.4788690476190477,
+              "n": 28,
+              "total": 41,
+              "coverage": 0.6829268292682927
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 0.49391025641025643,
+              "n": 26,
+              "total": 31,
+              "coverage": 0.8387096774193549
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 0.7210069444444445,
+              "n": 48,
+              "total": 83,
+              "coverage": 0.5783132530120482
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 0.73,
+              "n": 55,
+              "total": 133,
+              "coverage": 0.41353383458646614
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 0.8390151515151516,
+              "n": 22,
+              "total": 122,
+              "coverage": 0.18032786885245902
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 1.2858333333333334,
+              "n": 30,
+              "total": 87,
+              "coverage": 0.3448275862068966
+            }
+          ]
+        },
+        {
+          "id": "22",
+          "name": "O Obcecado",
+          "direction": "max",
+          "unit": "maior proporção ponderada por diretor",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 0.05555555555555555,
+              "n": 36,
+              "total": 41,
+              "coverage": 0.8780487804878049
+            }
+          ],
+          "ranking": [
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 0.05555555555555555,
+              "n": 36,
+              "total": 41,
+              "coverage": 0.8780487804878049
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 0.04838709677419355,
+              "n": 31,
+              "total": 38,
+              "coverage": 0.8157894736842105
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 0.037037037037037035,
+              "n": 81,
+              "total": 89,
+              "coverage": 0.9101123595505618
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 0.037037037037037035,
+              "n": 81,
+              "total": 87,
+              "coverage": 0.9310344827586207
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 0.030612244897959183,
+              "n": 98,
+              "total": 123,
+              "coverage": 0.7967479674796748
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 0.024793388429752067,
+              "n": 121,
+              "total": 134,
+              "coverage": 0.9029850746268657
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 0.022727272727272728,
+              "n": 44,
+              "total": 49,
+              "coverage": 0.8979591836734694
+            },
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 0.011627906976744186,
+              "n": 86,
+              "total": 102,
+              "coverage": 0.8431372549019608
+            }
+          ]
+        },
+        {
+          "id": "23",
+          "name": "Joia Escondida",
+          "direction": "max",
+          "unit": "nota média do clube em filmes pouco populares",
+          "status": "eligible",
+          "eligibleCount": 3,
+          "winners": [
+            {
+              "id": "film:11676",
+              "label": "Wax, or The Discovery of Television Among the Bees",
+              "value": 4.125,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "popularity": 0.812,
+              "popularityCutoff": 2.3506
+            }
+          ],
+          "ranking": [
+            {
+              "id": "film:11676",
+              "label": "Wax, or The Discovery of Television Among the Bees",
+              "value": 4.125,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "popularity": 0.812,
+              "popularityCutoff": 2.3506
+            },
+            {
+              "id": "film:30720",
+              "label": "I Am Cuba",
+              "value": 3.625,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "popularity": 2.1567,
+              "popularityCutoff": 2.3506
+            },
+            {
+              "id": "film:45214",
+              "label": "Tropical Malady",
+              "value": 3.375,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "popularity": 1.2886,
+              "popularityCutoff": 2.3506
+            }
+          ]
+        },
+        {
+          "id": "24",
+          "name": "Injustiçado pelo Público",
+          "direction": "max",
+          "unit": "diferença positiva clube menos TMDB",
+          "status": "eligible",
+          "eligibleCount": 11,
+          "winners": [
+            {
+              "id": "film:28195",
+              "label": "Cure",
+              "value": 0.7929999999999997,
+              "n": 5,
+              "total": 8,
+              "coverage": 0.625,
+              "clubRating": 4.6,
+              "publicRating": 3.807,
+              "publicVotes": 962
+            }
+          ],
+          "ranking": [
+            {
+              "id": "film:28195",
+              "label": "Cure",
+              "value": 0.7929999999999997,
+              "n": 5,
+              "total": 8,
+              "coverage": 0.625,
+              "clubRating": 4.6,
+              "publicRating": 3.807,
+              "publicVotes": 962
+            },
+            {
+              "id": "film:48018",
+              "label": "Speed Racer",
+              "value": 0.5615000000000001,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 3.75,
+              "publicRating": 3.1885,
+              "publicVotes": 1895
+            },
+            {
+              "id": "film:1197499",
+              "label": "Marty Supreme",
+              "value": 0.5245000000000002,
+              "n": 5,
+              "total": 8,
+              "coverage": 0.625,
+              "clubRating": 4.2,
+              "publicRating": 3.6755,
+              "publicVotes": 2466
+            },
+            {
+              "id": "film:51595",
+              "label": "Ed Wood",
+              "value": 0.387,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 4.125,
+              "publicRating": 3.738,
+              "publicVotes": 2634
+            },
+            {
+              "id": "film:112956",
+              "label": "The Tale of The Princess Kaguya",
+              "value": 0.2569999999999997,
+              "n": 5,
+              "total": 8,
+              "coverage": 0.625,
+              "clubRating": 4.3,
+              "publicRating": 4.043,
+              "publicVotes": 2092
+            },
+            {
+              "id": "film:51068",
+              "label": "Y Tu Mamá También",
+              "value": 0.17399999999999993,
+              "n": 5,
+              "total": 8,
+              "coverage": 0.625,
+              "clubRating": 3.9,
+              "publicRating": 3.726,
+              "publicVotes": 1882
+            },
+            {
+              "id": "film:772232",
+              "label": "Hamnet",
+              "value": 0.1349999999999998,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 4,
+              "publicRating": 3.865,
+              "publicVotes": 1801
+            },
+            {
+              "id": "film:404266",
+              "label": "Uncut Gems",
+              "value": 0.11500000000000021,
+              "n": 5,
+              "total": 8,
+              "coverage": 0.625,
+              "clubRating": 3.7,
+              "publicRating": 3.585,
+              "publicVotes": 5746
+            },
+            {
+              "id": "film:51981",
+              "label": "Brazil",
+              "value": 0.07299999999999995,
+              "n": 5,
+              "total": 8,
+              "coverage": 0.625,
+              "clubRating": 3.9,
+              "publicRating": 3.827,
+              "publicVotes": 3916
+            },
+            {
+              "id": "film:41990",
+              "label": "Angel's Egg",
+              "value": 0.05449999999999999,
+              "n": 5,
+              "total": 8,
+              "coverage": 0.625,
+              "clubRating": 3.9,
+              "publicRating": 3.8455,
+              "publicVotes": 643
+            }
+          ]
+        },
+        {
+          "id": "25",
+          "name": "Hype Destruído",
+          "direction": "min",
+          "unit": "diferença negativa clube menos TMDB",
+          "status": "eligible",
+          "eligibleCount": 13,
+          "winners": [
+            {
+              "id": "film:309555",
+              "label": "The Love Witch",
+              "value": -1.3250000000000002,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 1.875,
+              "publicRating": 3.2,
+              "publicVotes": 678
+            }
+          ],
+          "ranking": [
+            {
+              "id": "film:309555",
+              "label": "The Love Witch",
+              "value": -1.3250000000000002,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 1.875,
+              "publicRating": 3.2,
+              "publicVotes": 678
+            },
+            {
+              "id": "film:45273",
+              "label": "Jason X",
+              "value": -1.186,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 1.25,
+              "publicRating": 2.436,
+              "publicVotes": 1611
+            },
+            {
+              "id": "film:1308587",
+              "label": "Hokum",
+              "value": -1.1172857142857144,
+              "n": 7,
+              "total": 8,
+              "coverage": 0.875,
+              "clubRating": 2.2857142857142856,
+              "publicRating": 3.403,
+              "publicVotes": 1109
+            },
+            {
+              "id": "film:51833",
+              "label": "Rebecca",
+              "value": -0.8144999999999998,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 3.125,
+              "publicRating": 3.9395,
+              "publicVotes": 2108
+            },
+            {
+              "id": "film:35421",
+              "label": "The Color of Pomegranates",
+              "value": -0.7919999999999998,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 2.875,
+              "publicRating": 3.667,
+              "publicVotes": 365
+            },
+            {
+              "id": "film:49299",
+              "label": "Friday the 13th",
+              "value": -0.5333333333333337,
+              "n": 6,
+              "total": 8,
+              "coverage": 0.75,
+              "clubRating": 2.6666666666666665,
+              "publicRating": 3.2,
+              "publicVotes": 3630
+            },
+            {
+              "id": "film:1013357",
+              "label": "Sentimental Value",
+              "value": -0.5324999999999998,
+              "n": 5,
+              "total": 8,
+              "coverage": 0.625,
+              "clubRating": 3.2,
+              "publicRating": 3.7325,
+              "publicVotes": 1212
+            },
+            {
+              "id": "film:49810",
+              "label": "Battle Royale",
+              "value": -0.44999999999999973,
+              "n": 5,
+              "total": 8,
+              "coverage": 0.625,
+              "clubRating": 3.2,
+              "publicRating": 3.65,
+              "publicVotes": 4040
+            },
+            {
+              "id": "film:30720",
+              "label": "I Am Cuba",
+              "value": -0.3250000000000002,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 3.625,
+              "publicRating": 3.95,
+              "publicVotes": 270
+            },
+            {
+              "id": "film:51389",
+              "label": "Braindead",
+              "value": -0.3250000000000002,
+              "n": 4,
+              "total": 8,
+              "coverage": 0.5,
+              "clubRating": 3.375,
+              "publicRating": 3.7,
+              "publicVotes": 1971
+            }
+          ]
+        },
+        {
+          "id": "26",
+          "name": "Atriz Mais Presente",
+          "direction": "max",
+          "unit": "filmes distintos",
+          "status": "eligible",
+          "eligibleCount": 54,
+          "winners": [
+            {
+              "id": "10696",
+              "label": "Famke Janssen",
+              "value": 6,
+              "n": 363,
+              "total": 440,
+              "coverage": 0.825,
+              "personId": 10696,
+              "viewings": 6,
+              "members": 2
+            },
+            {
+              "id": "14405",
+              "label": "Courteney Cox",
+              "value": 6,
+              "n": 363,
+              "total": 440,
+              "coverage": 0.825,
+              "personId": 14405,
+              "viewings": 6,
+              "members": 1
+            }
+          ],
+          "ranking": [
+            {
+              "id": "10696",
+              "label": "Famke Janssen",
+              "value": 6,
+              "n": 363,
+              "total": 440,
+              "coverage": 0.825,
+              "personId": 10696,
+              "viewings": 6,
+              "members": 2
+            },
+            {
+              "id": "14405",
+              "label": "Courteney Cox",
+              "value": 6,
+              "n": 363,
+              "total": 440,
+              "coverage": 0.825,
+              "personId": 14405,
+              "viewings": 6,
+              "members": 1
+            },
+            {
+              "id": "10690",
+              "label": "Anna Paquin",
+              "value": 5,
+              "n": 363,
+              "total": 440,
+              "coverage": 0.825,
+              "personId": 10690,
+              "viewings": 5,
+              "members": 2
+            },
+            {
+              "id": "1813",
+              "label": "Anne Hathaway",
+              "value": 5,
+              "n": 363,
+              "total": 440,
+              "coverage": 0.825,
+              "personId": 1813,
+              "viewings": 5,
+              "members": 4
+            },
+            {
+              "id": "3063",
+              "label": "Tilda Swinton",
+              "value": 5,
+              "n": 363,
+              "total": 440,
+              "coverage": 0.825,
+              "personId": 3063,
+              "viewings": 9,
+              "members": 6
+            },
+            {
+              "id": "9206",
+              "label": "Neve Campbell",
+              "value": 5,
+              "n": 363,
+              "total": 440,
+              "coverage": 0.825,
+              "personId": 9206,
+              "viewings": 5,
+              "members": 1
+            },
+            {
+              "id": "11008",
+              "label": "Rebecca Romijn",
+              "value": 4,
+              "n": 363,
+              "total": 440,
+              "coverage": 0.825,
+              "personId": 11008,
+              "viewings": 4,
+              "members": 1
+            },
+            {
+              "id": "1231",
+              "label": "Julianne Moore",
+              "value": 4,
+              "n": 363,
+              "total": 440,
+              "coverage": 0.825,
+              "personId": 1231,
+              "viewings": 4,
+              "members": 3
+            },
+            {
+              "id": "1508653",
+              "label": "Jasmin Savoy Brown",
+              "value": 4,
+              "n": 363,
+              "total": 440,
+              "coverage": 0.825,
+              "personId": 1508653,
+              "viewings": 4,
+              "members": 2
+            },
+            {
+              "id": "37469",
+              "label": "Betsy Palmer",
+              "value": 4,
+              "n": 363,
+              "total": 440,
+              "coverage": 0.825,
+              "personId": 37469,
+              "viewings": 10,
+              "members": 7
+            }
+          ]
+        },
+        {
+          "id": "27",
+          "name": "Figurinha Carimbada",
+          "direction": "max",
+          "unit": "filmes distintos por profissional",
+          "status": "eligible",
+          "eligibleCount": 1350,
+          "winners": [
+            {
+              "id": "1994224",
+              "label": "Thomas J. O'Connell",
+              "value": 13,
+              "n": 383,
+              "total": 440,
+              "coverage": 0.8704545454545455,
+              "personId": 1994224,
+              "viewings": 13,
+              "members": 5
+            },
+            {
+              "id": "8157",
+              "label": "Doc Kane",
+              "value": 13,
+              "n": 383,
+              "total": 440,
+              "coverage": 0.8704545454545455,
+              "personId": 8157,
+              "viewings": 16,
+              "members": 6
+            }
+          ],
+          "ranking": [
+            {
+              "id": "1994224",
+              "label": "Thomas J. O'Connell",
+              "value": 13,
+              "n": 383,
+              "total": 440,
+              "coverage": 0.8704545454545455,
+              "personId": 1994224,
+              "viewings": 13,
+              "members": 5
+            },
+            {
+              "id": "8157",
+              "label": "Doc Kane",
+              "value": 13,
+              "n": 383,
+              "total": 440,
+              "coverage": 0.8704545454545455,
+              "personId": 8157,
+              "viewings": 16,
+              "members": 6
+            },
+            {
+              "id": "1338372",
+              "label": "Dan O'Connell",
+              "value": 12,
+              "n": 383,
+              "total": 440,
+              "coverage": 0.8704545454545455,
+              "personId": 1338372,
+              "viewings": 15,
+              "members": 7
+            },
+            {
+              "id": "7624",
+              "label": "Stan Lee",
+              "value": 11,
+              "n": 383,
+              "total": 440,
+              "coverage": 0.8704545454545455,
+              "personId": 7624,
+              "viewings": 14,
+              "members": 4
+            },
+            {
+              "id": "1733132",
+              "label": "Mo Henry",
+              "value": 10,
+              "n": 383,
+              "total": 440,
+              "coverage": 0.8704545454545455,
+              "personId": 1733132,
+              "viewings": 10,
+              "members": 5
+            },
+            {
+              "id": "21036",
+              "label": "Roy Lee",
+              "value": 10,
+              "n": 383,
+              "total": 440,
+              "coverage": 0.8704545454545455,
+              "personId": 21036,
+              "viewings": 22,
+              "members": 8
+            },
+            {
+              "id": "52193",
+              "label": "R.J. Kizer",
+              "value": 10,
+              "n": 383,
+              "total": 440,
+              "coverage": 0.8704545454545455,
+              "personId": 52193,
+              "viewings": 11,
+              "members": 4
+            },
+            {
+              "id": "1296",
+              "label": "Bruce Berman",
+              "value": 9,
+              "n": 383,
+              "total": 440,
+              "coverage": 0.8704545454545455,
+              "personId": 1296,
+              "viewings": 12,
+              "members": 6
+            },
+            {
+              "id": "1342013",
+              "label": "Aaron Becker",
+              "value": 9,
+              "n": 383,
+              "total": 440,
+              "coverage": 0.8704545454545455,
+              "personId": 1342013,
+              "viewings": 14,
+              "members": 6
+            },
+            {
+              "id": "1367493",
+              "label": "John T. Cucci",
+              "value": 9,
+              "n": 383,
+              "total": 440,
+              "coverage": 0.8704545454545455,
+              "personId": 1367493,
+              "viewings": 9,
+              "members": 3
+            }
+          ]
+        },
+        {
+          "id": "28",
+          "name": "O Minimalista",
+          "direction": "min",
+          "unit": "duração mediana em minutos",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 102.5,
+              "n": 36,
+              "total": 41,
+              "coverage": 0.8780487804878049
+            }
+          ],
+          "ranking": [
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 102.5,
+              "n": 36,
+              "total": 41,
+              "coverage": 0.8780487804878049
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 104.5,
+              "n": 120,
+              "total": 134,
+              "coverage": 0.8955223880597015
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 105,
+              "n": 81,
+              "total": 87,
+              "coverage": 0.9310344827586207
+            },
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 108,
+              "n": 87,
+              "total": 102,
+              "coverage": 0.8529411764705882
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 109,
+              "n": 97,
+              "total": 123,
+              "coverage": 0.7886178861788617
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 110.5,
+              "n": 44,
+              "total": 49,
+              "coverage": 0.8979591836734694
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 111,
+              "n": 31,
+              "total": 38,
+              "coverage": 0.8157894736842105
+            },
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 118,
+              "n": 81,
+              "total": 89,
+              "coverage": 0.9101123595505618
+            }
+          ]
+        },
+        {
+          "id": "29",
+          "name": "O Épico",
+          "direction": "max",
+          "unit": "duração mediana em minutos",
+          "status": "eligible",
+          "eligibleCount": 8,
+          "winners": [
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 118,
+              "n": 81,
+              "total": 89,
+              "coverage": 0.9101123595505618
+            }
+          ],
+          "ranking": [
+            {
+              "id": "pzv",
+              "label": "pzv",
+              "value": 118,
+              "n": 81,
+              "total": 89,
+              "coverage": 0.9101123595505618
+            },
+            {
+              "id": "ruielv",
+              "label": "ruielv",
+              "value": 111,
+              "n": 31,
+              "total": 38,
+              "coverage": 0.8157894736842105
+            },
+            {
+              "id": "foxdie_",
+              "label": "foxdie_",
+              "value": 110.5,
+              "n": 44,
+              "total": 49,
+              "coverage": 0.8979591836734694
+            },
+            {
+              "id": "Arjuna196",
+              "label": "Arjuna196",
+              "value": 109,
+              "n": 97,
+              "total": 123,
+              "coverage": 0.7886178861788617
+            },
+            {
+              "id": "gabimac_",
+              "label": "gabimac_",
+              "value": 108,
+              "n": 87,
+              "total": 102,
+              "coverage": 0.8529411764705882
+            },
+            {
+              "id": "zade",
+              "label": "zade",
+              "value": 105,
+              "n": 81,
+              "total": 87,
+              "coverage": 0.9310344827586207
+            },
+            {
+              "id": "PrinceOfUnivers",
+              "label": "PrinceOfUnivers",
+              "value": 104.5,
+              "n": 120,
+              "total": 134,
+              "coverage": 0.8955223880597015
+            },
+            {
+              "id": "unterk",
+              "label": "unterk",
+              "value": 102.5,
+              "n": 36,
+              "total": 41,
+              "coverage": 0.8780487804878049
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

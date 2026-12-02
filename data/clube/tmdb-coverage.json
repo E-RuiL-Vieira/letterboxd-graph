@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T01:01:53.528Z",
-  "sourceCacheGeneratedAt": "2026-12-02T01:00:03.472Z",
+  "generatedAt": "2026-12-02T01:11:50.864Z",
+  "sourceCacheGeneratedAt": "2026-12-02T01:11:50.864Z",
   "missingUid": 0,
   "total": 2096,
   "counts": {
     "matched": 1809,
-    "ambiguous": 143,
-    "unmatched": 144,
+    "ambiguous": 151,
+    "unmatched": 136,
     "skipped": 0,
     "error": 0,
     "stale": 0
@@ -33,9 +33,11 @@
   "migrated": 0,
   "migrationFailed": 0,
   "refreshed": 0,
-  "requests": 0,
-  "reused": 2096,
+  "requests": 2068,
+  "reused": 1809,
   "deferred": 0,
-  "resolved": 0,
+  "resolved": 287,
+  "auditTried": 287,
+  "auditRecovered": 0,
   "failed": 0
 }

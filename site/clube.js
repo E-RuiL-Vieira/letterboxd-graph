@@ -1,4 +1,4 @@
-import {selectRows,analyzeProfiles,cluster,mds,analyzeExternal,analyzeDiscoveries} from './clube-analytics.mjs';
+import {selectRows,analyzeProfiles,cluster,mds,analyzeExternal,analyzeDiscoveries,analyzeBeforeAfter} from './clube-analytics.mjs';
 import {analyzeStatistics} from './clube-statistics.js';
 const $=id=>document.getElementById(id);
 const fmt=(x,d=2)=>Number.isFinite(x)?x.toLocaleString('pt-BR',{maximumFractionDigits:d}):'—';
@@ -78,7 +78,7 @@ function renderProfiles(scope,selected,field){
   ranking('collective-affinity','distance',fmt,true);ranking('exclusive','exclusiveShare',pct);ranking('rewatches','rewatchRate',pct);
   const changes=(selected==='all'?names:[selected]).flatMap(n=>p[n].changes),hist=new Map();for(const v of changes)hist.set(v,(hist.get(v)??0)+1);bars('rating-changes',[...hist].sort((a,b)=>a[0]-b[0]).map(([v,count])=>({label:(v>0?'+':'')+fmt(v)+' ★',value:count})));
   const dec=selected==='all'?a.decades:analyzeProfiles(rows.filter(r=>r.username===selected),[selected]).decades;bars('decade-count',dec.map(r=>({label:r.decade+'s',value:r.count})));
-  matrix('spearman',names,a.pairs.values,'spearman',[0,1]);treeChart(a.pairs);mapChart(a.pairs);renderExternal(selected==='all'?rows:rows.filter(r=>r.username===selected),selected);renderDiscoveries(names,selected,field);
+  matrix('spearman',names,a.pairs.values,'spearman',[0,1]);treeChart(a.pairs);mapChart(a.pairs);renderExternal(selected==='all'?rows:rows.filter(r=>r.username===selected),selected);renderDiscoveries(names,selected,field);renderBeforeAfter(selected,field);
 }
 
 function externalScatter(id,data,axis,{identity=false,log=false}={}){
@@ -123,4 +123,50 @@ function renderDiscoveries(names,selected,field){
   ['Data','Integrante',labels[field]].forEach(v=>head.append(el('th',v)));thead.append(head);t.append(thead);
   const body=el('tbody');recent.forEach(r=>{const tr=el('tr');[r.date,r.username,r.name].forEach(v=>tr.append(el('td',v)));body.append(tr);});t.append(body);wrap.append(t);
   replace('discovery-recent',wrap,note('Primeira ocorrência no diário disponível, não necessariamente a primeira da vida. O histórico anterior ao recorte é mantido na comparação. Registros do mesmo dia são simultâneos; o total coletivo soma descobertas individuais.'));
+}
+
+let comparisonInitialized=false;
+const comparisonIds=['comparison-coverage','comparison-diversity','comparison-decades','comparison-preferences','comparison-ratings','comparison-members'];
+const comparisonNames={directors:'Diretores',productionCountries:'Países',genres:'Gêneros',decades:'Décadas'};
+function comparisonTable(id,headers,rows,footer){
+  const wrap=el('div',undefined,'club-scroll'),t=el('table',undefined,'club-table'),head=el('tr'),thead=el('thead'),body=el('tbody');
+  headers.forEach(v=>head.append(el('th',v)));thead.append(head);t.append(thead);
+  rows.forEach(row=>{const tr=el('tr');row.forEach((v,i)=>tr.append(el(i===0?'th':'td',String(v))));body.append(tr);});t.append(body);wrap.append(t);
+  replace(id,wrap,...(footer?[note(footer)]:[]));
+}
+function pairedBars(id,rows,format=fmt,max=null){
+  const valid=rows.filter(r=>Number.isFinite(r.before)&&Number.isFinite(r.after));
+  if(!valid.length){replace(id,note('Amostra insuficiente nos dois períodos.'));return;}
+  const limit=max??Math.max(1,...valid.flatMap(r=>[r.before,r.after])),box=el('div');
+  for(const r of valid){
+    const title=el('p',r.label,'club-note');box.append(title);
+    for(const [side,c] of [['before','#40bcf4'],['after','#00b94b']]){
+      const row=el('div',undefined,'club-bar-row'),track=el('div',undefined,'club-track'),fill=el('span');
+      fill.style.width=Math.max(0,Math.min(100,100*r[side]/limit))+'%';fill.style.background=c;track.append(fill);
+      row.append(el('span',side==='before'?'Antes':'Depois','club-bar-label'),track,el('span',format(r[side])));if(r.detail)row.title=r.detail;box.append(row);
+    }
+  }replace(id,box);
+}
+function renderBeforeAfter(selected,field){
+  if(!comparisonInitialized){
+    const first=Math.min(...input.seasons.map(s=>Number(s.year)).filter(Number.isFinite));
+    if(Number.isFinite(first))$('comparison-date').value=String(first)+'-01-01';
+    for(const id of ['comparison-date','comparison-days'])$(id).addEventListener('change',()=>renderBeforeAfter($('member').value,$('category').value));
+    comparisonInitialized=true;
+  }
+  const a=analyzeBeforeAfter(input,{cutoff:$('comparison-date').value,days:Number($('comparison-days').value),match:matchesAdvanced,selected});
+  if(!a.valid){$('comparison-periods').textContent='Selecione uma data válida.';for(const id of comparisonIds)replace(id,note('Período inválido.'));return;}
+  replace('comparison-periods',note('Antes: '+a.start+' a '+a.lastBefore+' · Depois: '+a.reference+' a '+a.lastAfter+' · '+a.days+' dias por período.'),note('A data inicial padrão é 1º de janeiro da primeira temporada cadastrada, não uma data de fundação confirmada. Esta seção compara todos os filmes dos períodos, independentemente dos filtros de temporada e escopo; mantém integrante e filtros avançados. Não demonstra causalidade.'));
+  comparisonTable('comparison-coverage',['Integrante','Filmes antes','Filmes depois','Com metadados antes','Com metadados depois','Extensão do diário'],a.members.map(m=>[m.username,m.before.films,m.after.films,m.before.profiles[field].covered+' ('+pct(m.before.profiles[field].coverage)+')',m.after.profiles[field].covered+' ('+pct(m.after.profiles[field].coverage)+')',m.firstDate?(m.firstDate+' a '+m.lastDate+(m.spansWindows?'':' · janela não coberta pelos extremos')):'Sem registros']),comparisonNames[field]+': mínimo de '+a.minFilms+' filmes distintos com dados válidos em cada período para comparação. As datas extremas não comprovam que o diário esteja completo.');
+  const fields=Object.keys(comparisonNames);
+  pairedBars('comparison-diversity',fields.map(f=>({label:comparisonNames[f]+' · '+a.fields[f].eligible.length+' integrante(s)',before:a.fields[f].before.diversity,after:a.fields[f].after.diversity})));
+  $('comparison-diversity').append(note('Média das diversidades efetivas individuais, com o mesmo conjunto de integrantes elegíveis em cada par.'));
+  const d=a.fields.decades;
+  pairedBars('comparison-decades',[...d.categories].sort((x,y)=>Number(x.id)-Number(y.id)).map(t=>({label:t.name,before:t.before,after:t.after})),pct,1);
+  $('comparison-decades').append(note(d.eligible.length+' integrante(s) elegíveis · proporções médias individuais.'));
+  const p=a.fields[field],top=p.categories.slice(0,12);
+  pairedBars('comparison-preferences',top.map(t=>({label:t.name+' · '+(t.after>=t.before?'+':'')+fmt((t.after-t.before)*100,1)+' p.p.',before:t.before,after:t.after})),pct,1);
+  $('comparison-preferences').append(note(comparisonNames[field]+' · '+p.eligible.length+' integrante(s) elegíveis · distância entre distribuições: '+pct(p.shift)+'. Até 12 maiores mudanças; categorias fracionadas nos filmes com múltiplos créditos.'));
+  comparisonTable('comparison-ratings',['Métrica','Antes','Depois','Integrantes'],[['Nota média',fmt(a.ratings.before),fmt(a.ratings.after),a.ratings.eligible.length],['Média das medianas do ano de lançamento',fmt(a.years.before,1),fmt(a.years.after,1),a.years.eligible.length]],'Pares com pelo menos '+a.minFilms+' filmes distintos com nota ou ano válido em ambos os períodos, conforme a métrica.');
+  comparisonTable('comparison-members',['Integrante','Antes','Depois','Diferença'],a.members.map(m=>{const eligible=p.eligible.includes(m.username),b=m.before.profiles[field].diversity,c=m.after.profiles[field].diversity;return [m.username,eligible?fmt(b):'—',eligible?fmt(c):'—',eligible?(c-b>=0?'+':'')+fmt(c-b):'Amostra insuficiente'];}),comparisonNames[field]+' · diversidade efetiva.');
 }

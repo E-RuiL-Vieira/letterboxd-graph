@@ -777,7 +777,7 @@ async function main() {
   const clubEngine = path.join(ROOT, 'src', 'clube', 'statistics.js');
   if (fs.existsSync(clubEngine)) fs.copyFileSync(clubEngine, path.join(outDir, 'clube-statistics.js'));
   fs.mkdirSync(clubOut, { recursive: true });
-  for (const name of ['statistics.json', 'participation.json', 'filter-input.json']) {
+  for (const name of ['statistics.json', 'participation.json', 'filter-input.json', 'poster-catalog.json']) {
     const source = path.join(ROOT, 'data', 'clube', name);
     if (fs.existsSync(source)) fs.writeFileSync(path.join(clubOut, name), JSON.stringify(JSON.parse(fs.readFileSync(source, 'utf8'))));
   }

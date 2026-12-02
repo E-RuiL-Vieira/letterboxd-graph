@@ -1,5 +1,6 @@
 import {readMembers} from './read-clube-members.mjs';
 import {readSeasons,readJson,seasonFile,dataDir,writeJson} from '../src/clube/config.js';
+import {buildPosterCatalog} from '../site/clube-posters.mjs';
 import {analyzeStatistics} from '../src/clube/statistics.js';
 const members=readMembers();
 const seasons=readSeasons().map(s=>readJson(seasonFile(s.year)));
@@ -17,3 +18,7 @@ const minimalDiaries=Object.fromEntries(members.map(u=>[u,{diary:diaries[u].diar
 const ids=new Set([...Object.values(minimalDiaries).flatMap(d=>d.diary.map(r=>r.filmUid)),...seasons.flatMap(s=>s.films.map(r=>r.filmUid))]);
 const entries=Object.fromEntries([...ids].filter(id=>cache.entries[id]?.status==='matched').map(id=>[id,{status:'matched',metadata:{...Object.fromEntries(fields.map(f=>[f,cache.entries[id].metadata?.[f]??[]])),...Object.fromEntries(['runtimeMinutes','popularity','voteCount','voteAverage'].map(f=>[f,Number.isFinite(cache.entries[id].metadata?.[f])?cache.entries[id].metadata[f]:null]))}}]));
 writeJson(new URL('filter-input.json',dataDir),{members,diaries:minimalDiaries,seasons:seasons.map(s=>({year:s.year,films:s.films.map(cleanFilm)})),entries});
+
+const posters=buildPosterCatalog([...seasons.flatMap(s=>s.films),...Object.values(minimalDiaries).flatMap(d=>d.diary)],cache.entries,cache.generatedAt);
+writeJson(new URL('poster-catalog.json',dataDir),posters);
+console.log('Poster coverage: '+JSON.stringify({total:posters.total,matched:posters.matched,available:posters.available,missing:posters.missing}));

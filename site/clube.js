@@ -1,3 +1,5 @@
+import {posterGallery} from './clube-posters.mjs';
+let posterCatalog;
 import {worldCountries} from './clube-world.mjs';
 import {selectRows,analyzeProfiles,cluster,mds,analyzeExternal,analyzeDiscoveries,analyzeBeforeAfter,analyzeCategoryRatings,geographicProfile} from './clube-analytics.mjs';
 import {analyzeStatistics} from './clube-statistics.js';
@@ -32,7 +34,7 @@ if(p){bars('ranking',p.ranking.map(r=>({label:r.rank+'. '+r.username,value:r.per
 bars('histogram',d.histogram.map(r=>({label:fmt(r.rating,1)+' ★',value:r.count})));boxplot(d.byDecade);scatter(d);matrix('jaccard',names,scope.pairs.values,'jaccard',[0,1],pct);matrix('pearson',names,scope.pairs.values,'pearson',[0,1]);matrix('difference',names,scope.pairs.values,'meanAbsoluteDifference',[0,4.5]);consensus(scope.consensus);
 const profile=d.diversity[field];bars('categories',profile.categories.slice(0,12).map(c=>({label:c.name,value:c.weight/profile.covered})),pct);bars('diversity-members',names.map(n=>({label:n,value:scope.members[n].diversity[field].effectiveDiversity,detail:'Cobertura: '+pct(scope.members[n].diversity[field].coverage)})));matrix('category-similarity',names,names.map(a=>names.map(b=>similarity(scope.members[a].diversity[field],scope.members[b].diversity[field]))),null,[0,1],pct);
 if(season){const a=selected==='all'?season.club.overall:season.club.members[selected],b=selected==='all'?season.outside.overall:season.outside.members[selected];bars('diversity-scopes',[{label:'Dentro',value:a.diversity[field].effectiveDiversity,detail:'Cobertura '+pct(a.diversity[field].coverage)},{label:'Fora',value:b.diversity[field].effectiveDiversity,detail:'Cobertura '+pct(b.diversity[field].coverage)}]);}else replace('diversity-scopes',note('Selecione uma temporada.'));const months=d.monthly.map(m=>m.month);lineChart('frequency',months,[{name:'Visualizações',values:d.monthly.map(m=>m.viewings)}]);lineChart('diversity-time',months,[{name:'Diversidade efetiva',values:d.monthly.map(m=>m.diversity[field].effectiveDiversity)}]);lineChart('category-time',months,profile.categories.slice(0,5).map(c=>({name:c.name,values:d.monthly.map(m=>{const p=m.diversity[field];return p.covered?(p.categories.find(x=>x.id===c.id)?.weight??0)/p.covered*100:null;})})));renderProfiles(scope,selected,field);$('provenance').textContent='Cache TMDB: '+(stats.sourceCacheGeneratedAt??'não informado')+'. Participação oficial não muda com filtros avançados. Matrizes e consenso são coletivos; filtro individual atua nas notas e diversidade. Meses sem registros não aparecem.';}
-async function start(){try{const results=await Promise.all(['statistics.json','participation.json','filter-input.json'].map(async file=>{const r=await fetch('clube-data/'+file);if(!r.ok)throw Error(file+' HTTP '+r.status);return r.json();}));[stats,participation,input]=results;originalStats=stats;initAdvanced();options('season',[['all','Histórico completo'],...stats.seasons.map(s=>[String(s.year),String(s.year)])],String(stats.seasons.at(-1)?.year??'all'));options('member',[['all','Todos'],...stats.allTime.pairs.members.map(u=>[u,u])],'all');function setScope(){const all=$('season').value==='all';options('scope',all?[['allTime','Todos os filmes']]:[['club','Dentro do clube'],['outside','Fora do clube'],['both','Ambos']],all?'allTime':'club');if(!all&&!stats.seasons.every(s=>s.both))$('scope').querySelector('option[value="both"]').remove();$('scope').disabled=all;}setScope();$('season').addEventListener('change',()=>{setScope();render();});for(const id of ['scope','member','category'])$(id).addEventListener('change',render);$('dashboard').hidden=false;render();$('status').textContent='Dados carregados.';}catch(e){$('dashboard').hidden=true;$('status').textContent='Não foi possível carregar o dashboard: '+e.message;}}
+async function start(){try{const results=await Promise.all(['statistics.json','participation.json','filter-input.json','poster-catalog.json'].map(async file=>{const r=await fetch('clube-data/'+file);if(!r.ok)throw Error(file+' HTTP '+r.status);return r.json();}));[stats,participation,input,posterCatalog]=results;originalStats=stats;initAdvanced();options('season',[['all','Histórico completo'],...stats.seasons.map(s=>[String(s.year),String(s.year)])],String(stats.seasons.at(-1)?.year??'all'));options('member',[['all','Todos'],...stats.allTime.pairs.members.map(u=>[u,u])],'all');function setScope(){const all=$('season').value==='all';options('scope',all?[['allTime','Todos os filmes']]:[['club','Dentro do clube'],['outside','Fora do clube'],['both','Ambos']],all?'allTime':'club');if(!all&&!stats.seasons.every(s=>s.both))$('scope').querySelector('option[value="both"]').remove();$('scope').disabled=all;}setScope();$('season').addEventListener('change',()=>{setScope();render();});for(const id of ['scope','member','category'])$(id).addEventListener('change',render);$('dashboard').hidden=false;render();$('status').textContent='Dados carregados.';}catch(e){$('dashboard').hidden=true;$('status').textContent='Não foi possível carregar o dashboard: '+e.message;}}
 $('theme').addEventListener('click',()=>{const root=document.documentElement;root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';});start();
 
 function radar(scope,profiles,names,selected){
@@ -79,7 +81,7 @@ function renderProfiles(scope,selected,field){
   ranking('collective-affinity','distance',fmt,true);ranking('exclusive','exclusiveShare',pct);ranking('rewatches','rewatchRate',pct);
   const changes=(selected==='all'?names:[selected]).flatMap(n=>p[n].changes),hist=new Map();for(const v of changes)hist.set(v,(hist.get(v)??0)+1);bars('rating-changes',[...hist].sort((a,b)=>a[0]-b[0]).map(([v,count])=>({label:(v>0?'+':'')+fmt(v)+' ★',value:count})));
   const dec=selected==='all'?a.decades:analyzeProfiles(rows.filter(r=>r.username===selected),[selected]).decades;bars('decade-count',dec.map(r=>({label:r.decade+'s',value:r.count})));
-  matrix('spearman',names,a.pairs.values,'spearman',[0,1]);treeChart(a.pairs);mapChart(a.pairs);renderExternal(selected==='all'?rows:rows.filter(r=>r.username===selected),selected);renderDiscoveries(names,selected,field);renderBeforeAfter(selected,field);renderGeography(scope,selected,field,rows);
+  matrix('spearman',names,a.pairs.values,'spearman',[0,1]);treeChart(a.pairs);mapChart(a.pairs);renderExternal(selected==='all'?rows:rows.filter(r=>r.username===selected),selected);renderDiscoveries(names,selected,field);renderBeforeAfter(selected,field);renderGeography(scope,selected,field,rows);renderPosters(selected==='all'?rows:rows.filter(r=>r.username===selected));
 }
 
 function externalScatter(id,data,axis,{identity=false,log=false}={}){
@@ -198,4 +200,23 @@ function renderGeography(scope,selected,field,rows){
   const r=analyzeCategoryRatings(selected==='all'?rows:rows.filter(r=>r.username===selected),input.entries,field);
   bars('category-ratings',r.slice(0,15).map(c=>({label:c.name,value:c.mean,detail:c.films+' filmes distintos · '+c.ratings+' notas individuais'})),v=>fmt(v)+' ★',5);
   $('category-ratings').append(note(comparisonNames[field]+' · mínimo de três filmes distintos avaliados. Média das notas por filme, com peso igual por filme; uma nota por integrante e filme.'));
+}
+
+function renderPosters(rows){
+  const a=posterGallery(rows,posterCatalog),grid=el('div',undefined,'club-posters');
+  for(const f of a.films){
+    const card=el('article',undefined,'club-poster-card'),frame=el('div',undefined,'club-poster-frame'),fallback=el('span','Pôster indisponível','club-poster-fallback');
+    frame.append(fallback);
+    if(f.thumbnail){
+      const img=el('img');img.alt='Pôster de '+f.title;img.loading='lazy';img.decoding='async';img.width=342;img.height=513;img.referrerPolicy='no-referrer';img.style.opacity='0';
+      img.addEventListener('load',()=>{img.hidden=false;img.style.opacity='1';fallback.hidden=true;});
+      img.addEventListener('error',()=>{img.hidden=true;fallback.hidden=false;});
+      img.src=f.thumbnail;frame.append(img);
+    }
+    card.dataset.filmUid=f.filmUid;
+    card.append(frame,el('h3',f.title+(f.year?' ('+f.year+')':'')),note(f.viewings+' visualização(ões) · '+f.members+' integrante(s)'));
+    if(f.large){const link=el('a','Pôster em alta resolução');link.href=f.large;link.target='_blank';link.rel='noopener noreferrer';card.append(link);}
+    grid.append(card);
+  }
+  replace('poster-gallery',note('Até 12 obras distintas com mais visualizações no recorte, incluindo revisualizações. Desempate: número de integrantes, título e ID.'),note('Pôster registrado no catálogo: '+a.available+'/'+a.total+' filmes distintos. Imagens servidas pelo TMDB; disponibilidade do arquivo pode variar.'),a.total?grid:note('Nenhum filme neste recorte.'));
 }

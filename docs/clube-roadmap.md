@@ -11,11 +11,11 @@ Decisão de 2026-12-01, atualizada com a seleção adicional de 10 prêmios e 5 
 | 9 | Motor de premiação com exclusivamente as 29 categorias aprovadas abaixo | Alta |
 | 10 | Páginas individuais dos membros | Alta |
 | 11 | Clube do Filme Wrapped + Awards: retrospectiva coletiva e página de premiação | Alta |
-| 12 | Geração automatizada da apresentação anual de slides | Alta |
+| 12 | Geração automatizada da apresentação anual de slides e exportação independente dos gráficos | Alta |
 | 13 | Cartões individuais compartilháveis | Média |
-| 14 | Sistema de votação, separado dos prêmios estatísticos; não criar categorias adicionais sem aprovação | Média |
-| 15 | Recomendações personalizadas | Média |
-| 16 | Sistema de indicação de filmes e votação temática semanal, integrado ao TMDB | Aprovada; após a fase 15 |
+| 14 | Votação de premiações já em curso no Google Forms; não desenvolver sistema próprio nesta etapa | Pulada (solução externa em uso) |
+| 15 | Recomendações personalizadas | Adiada por tempo indeterminado; pular nesta etapa |
+| 16 | Sistema de indicação de filmes e votação temática semanal, integrado ao TMDB | Aprovada; após a fase 13, pulando 14 e 15 |
 
 ## Fase 7 — análises aprovadas
 
@@ -113,9 +113,26 @@ Retrospectiva anual coletiva e individual: números do ano, participação, freq
 
 As cinco adições integram também a apresentação anual quando aplicáveis. Pôsteres dependem de metadados e atribuição apropriada do TMDB. Nenhuma outra sugestão foi incluída; as análises sofisticadas continuam adiadas.
 
+## Fase 12 — slides e exportação independente dos gráficos
+
+Manter a geração automática da apresentação anual, conforme o planejamento anterior. Além dos slides, gerar uma pasta independente com os gráficos da retrospectiva anual, coletivos e individuais quando aplicável, para reutilização manual em outras plataformas (Canva, Google Slides, PowerPoint etc.). A pasta deve ser gerada mesmo sem montar a apresentação automática.
+
+Proposta de organização técnica a validar na implementação:
+- Pasta por temporada, por exemplo `exports/wrapped/2026/graficos/`, com subpastas de gráficos coletivos, individuais (por integrante) e de premiações quando aplicável.
+- Exportar cada gráfico separadamente em PNG de alta resolução e SVG quando o gráfico for vetorial e o formato for compatível; preservar títulos, legendas, unidades e legibilidade.
+- Usar nomes descritivos e consistentes, registrar recorte, fonte, parâmetros e cobertura em um índice/manifesto; considerar disponibilizar a pasta também em ZIP como artefato do workflow.
+- Usar os mesmos dados e cálculos dos slides e do dashboard, sem inventar resultados; gráficos sem amostra suficiente devem ser identificados como tais.
+- Incluir todos os gráficos pertinentes já aprovados para o Wrapped, sem antecipar as quatro análises sofisticadas adiadas. Não exigir que o usuário utilize os slides automáticos para acessar os gráficos.
+
+## Fases 14 e 15 — alteração de prioridade aprovada
+
+- Fase 14: pular a implementação do sistema próprio de votação de premiações, pois a votação já está em curso usando Google Forms. Manter os 29 prêmios estatísticos aprovados nas fases 9 e 11; não pressupor integração automática com o Forms nem alterar a votação existente.
+- Fase 15: pular recomendações personalizadas por enquanto; manter apenas o registro histórico da fase para eventual retomada mediante nova aprovação.
+- Preservar a numeração original para evitar ambiguidades com commits e referências anteriores. A sequência ativa após a fase 13 passa diretamente à fase 16. A votação temática semanal da fase 16 é distinta da votação de premiações e continua aprovada.
+
 ## Fase 16 — Sistema de indicação de filmes e votação temática
 
-Escopo aprovado em 2026-12-01. Fase futura, independente da fase 14 (votação de premiações). Não altera as 29 categorias aprovadas nem antecipa implementação.
+Escopo aprovado em 2026-12-01. Fase futura, independente da votação de premiações atualmente realizada no Google Forms (fase 14 pulada). Não altera as 29 categorias aprovadas nem antecipa implementação.
 
 ### Participantes e permissões
 

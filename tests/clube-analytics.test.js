@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {rank,spearman,effective,selectRows,analyzeProfiles,cluster,mds,analyzeExternal} from '../site/clube-analytics.mjs';
+import {rank,spearman,effective,selectRows,analyzeProfiles,cluster,mds,analyzeExternal,analyzeDiscoveries} from '../site/clube-analytics.mjs';
 
 const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-9,String(a)+' != '+String(b));
 test('Spearman ranks ties, inverse orders and undefined correlations',()=>{
@@ -53,4 +53,38 @@ test('external comparisons use latest rated viewing per member, valid metadata a
   assert.equal(a.negative[0].filmUid,'film:3');
   assert.equal(a.series.publicRating.pearson,null);
   assert.equal(analyzeExternal([],entries).series.runtime.n,0);
+});
+
+test('discoveries use full historical baseline and count each category once per member and day',()=>{
+  const tags=(directors,countries=[],genres=[])=>({status:'matched',metadata:{directors:directors.map(id=>({id,name:'D'+id})),productionCountries:countries.map(code=>({code,name:code})),genres:genres.map(id=>({id,name:'G'+id}))}});
+  const input={members:['a','b','empty'],diaries:{
+    a:{diary:[event('a',1,4,'2025-12-01'),event('a',2,4,'2026-01-01'),event('a',3,4,'2026-01-02'),event('a',4,4,'2026-01-02'),event('a',5,4,'2026-02-01'),event('a',6,4,'2026-02-02')]},
+    b:{diary:[event('b',2,3,'2026-01-01')]},empty:{diary:[]}},
+    seasons:[{year:2026,films:[{filmUid:'film:2'},{filmUid:'film:3'},{filmUid:'film:4'},{filmUid:'film:5'},{filmUid:'film:6'}]}],
+    entries:{'film:1':tags([1],['US'],[10]),'film:2':tags([1],['US'],[10]),'film:3':tags([2,3],['FR'],[11]),'film:4':tags([2],['FR'],[11]),'film:5':tags([2],['FR'],[11])}};
+  const a=analyzeDiscoveries(input,'2026','club');
+  assert.equal(a.members.a.directors.discoveries,2);
+  assert.equal(a.members.a.directors.viewings,5);
+  assert.equal(a.members.a.directors.covered,4);
+  close(a.members.a.directors.rate,.5);
+  close(a.members.a.directors.coverage,.8);
+  assert.equal(a.members.b.directors.discoveries,1);
+  assert.equal(a.members.empty.directors.rate,null);
+  assert.equal(a.overall.directors.discoveries,3);
+  assert.equal(a.monthly[0].directors.discoveries,3);
+  assert.equal(a.monthly[1].directors.discoveries,0);
+  assert.equal(a.overall.productionCountries.discoveries,2);
+  assert.equal(a.overall.genres.discoveries,2);
+  const filtered=analyzeDiscoveries(input,'2026','club',r=>r.filmUid==='film:5','a');
+  assert.equal(filtered.overall.directors.discoveries,0);
+  assert.equal(filtered.overall.directors.rate,0);
+  const individual=analyzeDiscoveries(input,'2026','club',()=>true,'b');
+  assert.equal(individual.overall.directors.discoveries,1);
+  assert.equal(individual.members.a.directors.discoveries,2);
+  assert.equal(analyzeDiscoveries(input,'2026','club',()=>false).monthly.length,0);
+});
+test('discovery excludes categories seen outside the selected official film scope',()=>{
+  const input={members:['a'],diaries:{a:{diary:[event('a',1,4,'2026-01-01'),event('a',2,4,'2026-02-01')]}},seasons:[{year:2026,films:[{filmUid:'film:2'}]}],entries:{'film:1':{status:'matched',metadata:{directors:[{id:1}]}},'film:2':{status:'matched',metadata:{directors:[{id:1}]}}}};
+  assert.equal(analyzeDiscoveries(input,'2026','club').overall.directors.discoveries,0);
+  assert.equal(analyzeDiscoveries(input,'2026','outside').overall.directors.discoveries,1);
 });

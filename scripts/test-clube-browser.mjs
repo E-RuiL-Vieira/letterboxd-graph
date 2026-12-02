@@ -97,7 +97,8 @@ try {
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false);
   await page.screenshot({path:'preview-screenshots/member-mobile.png',fullPage:true});
   await page.goto(base+'/clube-wrapped.html',{waitUntil:'networkidle0'});
-  await page.waitForFunction(()=>document.querySelector('#status')?.textContent==='Dados carregados.');
+  await page.waitForFunction(()=>{const s=document.querySelector('#status')?.textContent;return s==='Dados carregados.'||s?.startsWith('Não foi possível');}).catch(async e=>{throw Error('Wrapped · '+await page.$eval('#status',s=>s.textContent)+' · '+errors.join('; ')+' · '+e.message);});
+  assert.equal(await page.$eval('#status',s=>s.textContent),'Dados carregados.');
   assert.equal(await page.evaluate(()=>document.querySelectorAll('.club-award-card').length),27);
   assert.equal(await page.evaluate(()=>document.querySelectorAll('.club-award-winner').length),0);
   for(const field of ['genres','productionCountries','directors','decades']){await page.select('#pref-field',field);for(const id of ['pref-ratings','pref-heatmap','pref-frequency','pref-scatter'])assert.ok(await page.$('#'+id+' > *'));}

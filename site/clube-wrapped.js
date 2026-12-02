@@ -43,9 +43,9 @@ function preferenceRender(y,scope,u){
  };
  tableFor('pref-heatmap','mean');tableFor('pref-frequency','frequency');
  if(!valid.length){replace('pref-scatter',note('Sem amostra suficiente.'));return;}
- const max=Math.max(.01,...valid.map(c=>c.frequency??0)),s=chart('Frequência e nota média',640,350),x=v=>65+520*v/max,y=v=>295-50*v;
- for(let i=0;i<=5;i++){line(s,65,y(i),585,y(i));label(s,42,y(i)+3,i);label(s,x(i*max/5),318,pct(i*max/5));}
- for(const [i,c] of valid.entries()){const px=x(c.frequency??0),py=y(c.mean);s.append(title(svg('circle',{cx:px,cy:py,r:5,fill:palette[i%palette.length]}),c.name+' · '+pct(c.frequency)+' · '+fmt(c.mean)+' · n='+c.films));if(valid.length<=12)label(s,px,py-9,c.name.length>22?c.name.slice(0,20)+'…':c.name);}
+ const max=Math.max(.01,...valid.map(c=>c.frequency??0)),s=chart('Frequência e nota média',640,350),x=v=>65+520*v/max,plotY=v=>295-50*v;
+ for(let i=0;i<=5;i++){line(s,65,plotY(i),585,plotY(i));label(s,42,plotY(i)+3,i);label(s,x(i*max/5),318,pct(i*max/5));}
+ for(const [i,c] of valid.entries()){const px=x(c.frequency??0),py=plotY(c.mean);s.append(title(svg('circle',{cx:px,cy:py,r:5,fill:palette[i%palette.length]}),c.name+' · '+pct(c.frequency)+' · '+fmt(c.mean)+' · n='+c.films));if(valid.length<=12)label(s,px,py-9,c.name.length>22?c.name.slice(0,20)+'…':c.name);}
  replace('pref-scatter',s,note('Eixo X: frequência relativa; eixo Y: nota média. Passe o cursor para identificar a categoria.'));
 }
 function shareCard(a,p,scope,u){

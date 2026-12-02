@@ -5,6 +5,7 @@ on:
     paths:
       - 'scripts/build-clube-presentations.py'
       - 'scripts/export-clube-charts.mjs'
+      - 'scripts/test-clube-browser.mjs'
       - 'src/clube/awards.js'
       - 'site/clube-wrapped*'
       - 'site/clube-analytics.mjs'
@@ -31,6 +32,7 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npx puppeteer browsers install chrome
       - run: python -m pip install python-pptx==1.0.2
+      - run: node --check site/clube-wrapped.js
       - run: npm run test:clube
       - run: node scripts/analyze-clube.mjs
       - run: node scripts/statistics-clube.mjs

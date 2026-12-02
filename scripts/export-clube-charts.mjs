@@ -64,7 +64,7 @@ async function capture(page,id,folder,context){
  }finally{await page.evaluate(()=>document.getElementById('export-stage')?.remove());}
 }
 async function open(page,route){
- await page.goto(base+'/'+route,{waitUntil:'domcontentloaded'});await page.waitForFunction(()=>document.querySelector('#status')?.textContent==='Dados carregados.',{timeout:60000});await page.evaluate(t=>document.documentElement.dataset.theme=t,theme);
+ await page.goto(base+'/'+route,{waitUntil:'domcontentloaded'});await page.waitForFunction(()=>{const s=document.querySelector('#status')?.textContent;return s==='Dados carregados.'||s?.startsWith('Não foi possível');},{timeout:60000}).catch(async e=>{throw Error(route+' · '+await page.$eval('#status',s=>s.textContent)+' · '+e.message);});const status=await page.$eval('#status',s=>s.textContent);assert.equal(status,'Dados carregados.',route+' · '+status);await page.evaluate(t=>document.documentElement.dataset.theme=t,theme);
 }
 try{
  await mkdir(root,{recursive:true});

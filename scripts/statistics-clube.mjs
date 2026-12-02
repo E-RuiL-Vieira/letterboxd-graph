@@ -15,5 +15,5 @@ const fields=['directors','productionCountries','genres'];
 const cleanFilm=r=>({filmUid:r.filmUid,title:r.title,year:r.year??null});
 const minimalDiaries=Object.fromEntries(members.map(u=>[u,{diary:diaries[u].diary.filter(r=>/^film:\d+$/.test(r.filmUid??'')).map(r=>({...cleanFilm(r),date:r.date,rating:r.rating??null,rewatch:Boolean(r.rewatch)}))}]));
 const ids=new Set([...Object.values(minimalDiaries).flatMap(d=>d.diary.map(r=>r.filmUid)),...seasons.flatMap(s=>s.films.map(r=>r.filmUid))]);
-const entries=Object.fromEntries([...ids].filter(id=>cache.entries[id]?.status==='matched').map(id=>[id,{status:'matched',metadata:Object.fromEntries(fields.map(f=>[f,cache.entries[id].metadata?.[f]??[]]))}]));
+const entries=Object.fromEntries([...ids].filter(id=>cache.entries[id]?.status==='matched').map(id=>[id,{status:'matched',metadata:{...Object.fromEntries(fields.map(f=>[f,cache.entries[id].metadata?.[f]??[]])),...Object.fromEntries(['runtimeMinutes','popularity','voteCount','voteAverage'].map(f=>[f,Number.isFinite(cache.entries[id].metadata?.[f])?cache.entries[id].metadata[f]:null]))}}]));
 writeJson(new URL('filter-input.json',dataDir),{members,diaries:minimalDiaries,seasons:seasons.map(s=>({year:s.year,films:s.films.map(cleanFilm)})),entries});

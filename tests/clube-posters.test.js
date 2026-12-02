@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {posterUrl,buildPosterCatalog,posterGallery} from '../site/clube-posters.mjs';
+import {posterUrl,buildPosterCatalog,posterGallery,posterConfiguration} from '../site/clube-posters.mjs';
 test('only valid TMDB image paths and sizes are accepted',()=>{
  assert.equal(posterUrl('/abc.jpg'),'https://image.tmdb.org/t/p/w342/abc.jpg');
  assert.equal(posterUrl('/abc.jpg','w780'),'https://image.tmdb.org/t/p/w780/abc.jpg');
@@ -16,4 +16,15 @@ test('gallery ranks distinct films and retains missing posters',()=>{
  const a=posterGallery(rows,{items:{'film:1':{posterPath:'/one.jpg'}}},2);
  assert.equal(a.total,3);assert.equal(a.available,1);assert.deepEqual(a.films.map(f=>f.filmUid),['film:2','film:1']);assert.equal(a.films[0].thumbnail,null);assert.equal(a.films[0].members,2);
  assert.equal(posterGallery([],{}).total,0);
+});
+
+test('poster sizes are selected from the actual CDN configuration without new film requests',()=>{
+ const config=posterConfiguration({images:{secure_base_url:'https://image.tmdb.org/t/p/',poster_sizes:['w185','w500','original','unexpected']}});
+ assert.deepEqual(config.posterSizes,['w185','w500','original']);
+ assert.equal(posterUrl('/a.jpg','w342',config),'https://image.tmdb.org/t/p/w185/a.jpg');
+ assert.equal(posterUrl('/a.jpg','original',config),'https://image.tmdb.org/t/p/original/a.jpg');
+ assert.equal(posterUrl('/a.jpg','w342',{baseUrl:'https://evil.example/',posterSizes:['w342']}),null);
+ assert.throws(()=>posterConfiguration({images:{secure_base_url:'https://evil.example/',poster_sizes:['w342']}}));
+ const catalog=buildPosterCatalog([{filmUid:'film:1'}],{'film:1':{status:'matched',metadata:{posterPath:'/a.jpg'}}},null,config);
+ assert.equal(posterGallery([{filmUid:'film:1'}],catalog).films[0].thumbnail,catalog.items['film:1'].thumbnail);
 });

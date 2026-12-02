@@ -19,6 +19,6 @@ const ids=new Set([...Object.values(minimalDiaries).flatMap(d=>d.diary.map(r=>r.
 const entries=Object.fromEntries([...ids].filter(id=>cache.entries[id]?.status==='matched').map(id=>[id,{status:'matched',metadata:{...Object.fromEntries(fields.map(f=>[f,cache.entries[id].metadata?.[f]??[]])),...Object.fromEntries(['runtimeMinutes','popularity','voteCount','voteAverage'].map(f=>[f,Number.isFinite(cache.entries[id].metadata?.[f])?cache.entries[id].metadata[f]:null]))}}]));
 writeJson(new URL('filter-input.json',dataDir),{members,diaries:minimalDiaries,seasons:seasons.map(s=>({year:s.year,films:s.films.map(cleanFilm)})),entries});
 
-const posters=buildPosterCatalog([...seasons.flatMap(s=>s.films),...Object.values(minimalDiaries).flatMap(d=>d.diary)],cache.entries,cache.generatedAt);
+const posters=buildPosterCatalog([...seasons.flatMap(s=>s.films),...Object.values(minimalDiaries).flatMap(d=>d.diary)],cache.entries,cache.generatedAt,cache.imageConfig);
 writeJson(new URL('poster-catalog.json',dataDir),posters);
 console.log('Poster coverage: '+JSON.stringify({total:posters.total,matched:posters.matched,available:posters.available,missing:posters.missing}));

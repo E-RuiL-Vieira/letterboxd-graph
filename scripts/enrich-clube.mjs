@@ -1,3 +1,4 @@
+import { posterConfiguration } from '../site/clube-posters.mjs';
 import { readMembers } from './read-clube-members.mjs';
 import { readSeasons, readJson, seasonFile, dataDir, writeJson } from '../src/clube/config.js';
 import { createTmdbClient } from '../src/clube/tmdb-client.js';
@@ -33,6 +34,7 @@ async function main(){
   const config=await request('/configuration');
   if(!config?.images?.secure_base_url)throw new Error('Unexpected TMDB configuration response');
   console.log('TMDB authentication OK (configuration endpoint)');
+  const imageConfig=posterConfiguration(config);
   const overrides=validateOverrides(readJson(new URL('tmdb-overrides.json',dataDir)));
   const cacheFile=new URL('tmdb-cache.json',dataDir);
   const cache=readOptional(cacheFile,{schemaVersion:1,entries:{}});
@@ -42,7 +44,7 @@ async function main(){
   });
   if(report.failed===films.length)throw new Error('Every film request failed; preserving cache');
   const generatedAt=new Date().toISOString();
-  writeJson(cacheFile,{schemaVersion:1,source:'TMDB',generatedAt,entries});
+  writeJson(cacheFile,{schemaVersion:1,source:'TMDB',generatedAt,imageConfig,entries});
   const {review,...summary}=report;
   writeJson(new URL('tmdb-coverage.json',dataDir),{schemaVersion:1,generatedAt,missingUid,...summary});
   writeJson(new URL('tmdb-review.json',dataDir),{schemaVersion:1,generatedAt,films:review});

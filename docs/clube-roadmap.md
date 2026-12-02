@@ -9,13 +9,13 @@ Decisão de 2026-12-01, atualizada com a seleção adicional de 10 prêmios e 5 
 | 7 | Novas análises e gráficos no dashboard, incluindo dendrograma | Alta |
 | 8 | Enriquecimento TMDB: elenco, créditos técnicos, pôsteres e cobertura; preservar cache e revisões | Alta |
 | 9 | Motor de premiação com exclusivamente as 29 categorias aprovadas abaixo | Alta |
-| 10 | Páginas individuais dos membros | Alta |
-| 11 | Clube do Filme Wrapped + Awards: retrospectiva coletiva e página de premiação | Alta |
-| 12 | Geração automatizada da apresentação anual de slides e exportação independente dos gráficos | Alta |
-| 13 | Cartões individuais compartilháveis | Média |
-| 14 | Votação de premiações já em curso no Google Forms; não desenvolver sistema próprio nesta etapa | Pulada (solução externa em uso) |
-| 15 | Recomendações personalizadas | Adiada por tempo indeterminado; pular nesta etapa |
-| 16 | Sistema de indicação de filmes e votação temática semanal, integrado ao TMDB | Aprovada; após a fase 13, pulando 14 e 15 |
+| 10 | Os Inseparáveis | Alta |
+| 11 | Arqui-inimigos | Alta |
+| 12 | Advogado do Diabo | Alta |
+| 13 | Pior Gosto | Média |
+| 14 | Inimigo do Consenso | Pulada (solução externa em uso) |
+| 15 | O Equilibrado | Adiada por tempo indeterminado; pular nesta etapa |
+| 16 | Mau Coração | Aprovada; após a fase 13, pulando 14 e 15 |
 
 ## Fase 7 — análises aprovadas
 
@@ -61,53 +61,55 @@ Rede/grafo de conexões cinematográficas, Sankey, treemap e curva de acumulaç�
 ## Fases 9 e 11 — Wrapped + Awards
 Escopo fechado de premiação (29 categorias). Somente as 29 categorias abaixo foram aprovadas: 23 prêmios de integrantes/duplas, 3 de filmes e 3 de elenco/equipe. As demais opções não selecionadas permanecem fora do escopo atual. Nenhuma premiação artística por votação foi acrescentada.
 
-| ID | Prêmio (nome editorial sugerido) | Critério aprovado |
+| ID | Prêmio (nome aprovado) | Critério aprovado |
 |---|---|---|
-| 01 | MVP do Clube | Maior participação na temporada oficial |
-| 02 | Mestre do Tempo | Maior tempo acumulado assistindo a filmes |
-| 03 | Cinéfilo de Carteirinha | Maior quantidade de dias ativos no Letterboxd (dias com registros de diário) |
-| 04 | Historiador do Cinema | Maior diversidade de décadas |
-| 05 | Cidadão do Mundo | Maior diversidade efetiva de países |
-| 06 | Camaleão Cinematográfico | Maior diversidade efetiva de gêneros |
-| 07 | Arqueólogo do Cinema | Menor mediana dos anos de lançamento |
-| 08 | Viajante do Futuro | Maior mediana dos anos de lançamento |
-| 09 | Almas Gêmeas Cinematográficas | Dupla com maior correlação de notas |
+| 01 | Membro de Ouro | Maior participação na temporada oficial |
+| 02 | Maior Desocupado | Maior tempo acumulado assistindo a filmes |
+| 03 | Maior Desocupado (em dias) | Maior quantidade de dias ativos no Letterboxd (dias com registros de diário) |
+| 04 | Maior Diversidade de décadas | Maior diversidade de décadas |
+| 05 | Maior Diversidade de países | Maior diversidade efetiva de países |
+| 06 | Maior Diversidade de gêneros | Maior diversidade efetiva de gêneros |
+| 07 | Fã De Filme Velho | Menor mediana dos anos de lançamento |
+| 08 | Cérebro de TIktok | Maior mediana dos anos de lançamento |
+| 09 | Almas Gêmeas | Dupla com maior correlação de notas |
 | 10 | Os Inseparáveis | Dupla com maior similaridade de repertório |
-| 11 | Opostos Cinematográficos | Dupla com menor correlação de notas |
+| 11 | Arqui-inimigos | Dupla com menor correlação de notas |
 | 12 | Advogado do Diabo | Maior diferença positiva em filmes mal avaliados pelos demais |
-| 13 | Destruidor de Hypes | Maior diferença negativa em filmes bem avaliados pelos demais |
+| 13 | Pior Gosto | Maior diferença negativa em filmes bem avaliados pelos demais |
 | 14 | Inimigo do Consenso | Maior divergência média em relação aos outros membros |
 | 15 | O Equilibrado | Menor dispersão das notas, com amostra suficiente |
-| 16 | Crítico Implacável | Maior tendência de avaliar abaixo dos demais |
-| 17 | Coração Generoso | Maior tendência de avaliar acima dos demais |
-| 18 | O Nostálgico | Maior taxa de filmes reassistidos |
+| 16 | Mau Coração | Maior tendência de avaliar abaixo dos demais |
+| 17 | Bom Coração | Maior tendência de avaliar acima dos demais |
+| 18 | Maior taxa de revisualizações | Maior taxa de filmes reassistidos |
 | 19 | Ator Mais Presente | Maior quantidade de filmes distintos no repertório |
-| 20 | Garimpeiro de Filmes | Menor popularidade mediana dos filmes assistidos |
-| 21 | A Voz do Povo | Maior proximidade com as notas médias dos demais |
-| 22 | O Obcecado | Maior concentração do repertório em um diretor |
-| 23 | Joia Escondida | Filme pouco popular mais bem avaliado |
+| 20 | Gosto mais cult | Menor popularidade mediana dos filmes assistidos |
+| 21 | Gosto mais próximo | Maior proximidade com as notas médias dos demais |
+| 22 | Fã | Maior concentração do repertório em um diretor |
+| 23 | Cult Classic | Filme pouco popular mais bem avaliado |
 | 24 | Injustiçado pelo Público | Maior diferença positiva em relação ao TMDB |
-| 25 | Hype Destruído | Maior diferença negativa em relação ao TMDB |
+| 25 | Superestimado pelo Público | Maior diferença negativa em relação ao TMDB |
 | 26 | Atriz Mais Presente | Maior quantidade de filmes distintos no repertório |
-| 27 | Figurinha Carimbada | Profissional com maior frequência de aparições |
-| 28 | O Minimalista | Menor duração mediana dos filmes assistidos |
-| 29 | O Épico | Maior duração mediana dos filmes assistidos |
+| 27 | Profissional mais frequente no repertório | Profissional com maior frequência de aparições |
+| 28 | Menor duração mediana | Menor duração mediana dos filmes assistidos |
+| 29 | Maior duração mediana | Maior duração mediana dos filmes assistidos |
 
-Metodologia proposta (parâmetros a validar): temporada como janela de observação; MVP sobre lista oficial, demais sobre diário da temporada, oferecer recortes claros; dias únicos, duração conhecida somada por visualização com cobertura; décadas por diversidade efetiva Shannon; pares com ao menos 10 notas comuns para Pearson, Jaccard sobre filmes distintos; viés usando última nota por filme/membro e média leave-one-out; diferença positiva/negativa em filmes com média dos outros abaixo/acima de limiares definidos antes de calcular; taxa de revisualização com denominador explícito; elenco identificado por ID TMDB e contagem de filmes distintos, não de visualizações; preservar empates e ausência de elegíveis, não forçar vencedores. Nomes editoriais e limites são sugestões, critérios acima são a decisão do usuário.
+Metodologia proposta (parâmetros a validar): temporada como janela de observação; MVP sobre lista oficial, demais sobre diário da temporada, oferecer recortes claros; dias únicos, duração conhecida somada por visualização com cobertura; décadas por diversidade efetiva Shannon; pares com ao menos 10 notas comuns para Pearson, Jaccard sobre filmes distintos; viés usando última nota por filme/membro e média leave-one-out; diferença positiva/negativa em filmes com média dos outros abaixo/acima de limiares definidos antes de calcular; taxa de revisualização com denominador explícito; elenco identificado por ID TMDB e contagem de filmes distintos, não de visualizações; preservar empates e ausência de elegíveis, não forçar vencedores. Nomes editoriais aprovados no checkpoint anterior à fase 11; critérios preservados, limites estatísticos ainda configuráveis.
 
 ### Fase 9 — implementação inicial do motor
 
-Motor determinístico das 29 categorias, com saída anual awards.json, fonte do cache/diários, amostras, cobertura, empates e ausência de elegíveis; sem interface de premiação (fase 11). Parâmetros provisórios configuráveis: 20 filmes e 70% de cobertura de metadados, 10 notas em comum para Pearson, 10 comparações leave-one-out, 5 comparações condicionais (notas dos pares <=2,5 ou >=4), 4 avaliadores por filme, 100 votos TMDB, 3 filmes por profissional. Joia Escondida: quartil inferior de popularidade no repertório da temporada; não forçar diferença positiva/negativa inexistente. Diversidade e medianas por filme distinto, tempo por visualização, revisualizações a partir do histórico disponível e flag. Figurinha Carimbada: profissional com mais filmes distintos do repertório coletivo, independentemente de múltiplos cargos; definição operacional provisória. Metadados marcados stale excluídos. Resultados ainda sujeitos a validação; não declarar vencedores definitivos antes da auditoria.
+Motor determinístico das 29 categorias, com saída anual awards.json, fonte do cache/diários, amostras, cobertura, empates e ausência de elegíveis; sem interface de premiação (fase 11). Parâmetros provisórios configuráveis: 20 filmes e 70% de cobertura de metadados, 10 notas em comum para Pearson, 10 comparações leave-one-out, 5 comparações condicionais (notas dos pares <=2,5 ou >=4), 4 avaliadores por filme, 100 votos TMDB, 3 filmes por profissional. Cult Classic: quartil inferior de popularidade no repertório da temporada; não forçar diferença positiva/negativa inexistente. Diversidade e medianas por filme distinto, tempo por visualização, revisualizações a partir do histórico disponível e flag. Profissional mais frequente no repertório: profissional com mais filmes distintos do repertório coletivo, independentemente de múltiplos cargos; definição operacional provisória. Metadados marcados stale excluídos. Resultados ainda sujeitos a validação; não declarar vencedores definitivos antes da auditoria.
 
 ### Complemento metodológico para os novos prêmios (propostas a validar)
-- Popularidade TMDB: registrar data do snapshot e cobertura; definir limiar de baixa popularidade para Joia Escondida e amostra mínima de avaliações.
-- Injustiçado pelo Público e Hype Destruído: comparar notas na mesma escala (TMDB dividido por dois), exigir amostra mínima de avaliações/votos; não forçar vencedor se não houver diferença no sentido requerido.
-- A Voz do Povo: menor diferença absoluta média em relação à média dos outros membros sobre os mesmos filmes, excluindo a própria nota.
-- O Obcecado: concentração por diretor no repertório, com denominador, cobertura e regra de codireção explícitos.
-- Garimpeiro, Minimalista e Épico: medianas de metadados válidos; explicitar amostra e cobertura.
-- Ator/Atriz Mais Presente: contar filmes distintos por ID TMDB; Figurinha Carimbada: frequência de aparições/créditos, com regra de deduplicação a validar. Não inferir gênero por nome ou imagem; explicitar classificação e dados ausentes.
+- Popularidade TMDB: registrar data do snapshot e cobertura; definir limiar de baixa popularidade para Cult Classic e amostra mínima de avaliações.
+- Injustiçado pelo Público e Superestimado pelo Público: comparar notas na mesma escala (TMDB dividido por dois), exigir amostra mínima de avaliações/votos; não forçar vencedor se não houver diferença no sentido requerido.
+- Gosto mais próximo: menor diferença absoluta média em relação à média dos outros membros sobre os mesmos filmes, excluindo a própria nota.
+- Fã: concentração por diretor no repertório, com denominador, cobertura e regra de codireção explícitos.
+- Gosto mais cult, Menor duração mediana e Maior duração mediana: medianas de metadados válidos; explicitar amostra e cobertura.
+- Ator/Atriz Mais Presente: contar filmes distintos por ID TMDB; Profissional mais frequente no repertório: frequência de aparições/créditos, com regra de deduplicação a validar. Não inferir gênero por nome ou imagem; explicitar classificação e dados ausentes.
 
 ## Wrapped e slides
+Checkpoint editorial aprovado: 2026 na apresentação, todas as temporadas no site. A fase 10 passou nos testes gerais e de navegador (46785997034, job preview); publicação ainda bloqueada.
+
 Retrospectiva anual coletiva e individual: números do ano, participação, frequência mensal, distribuição de notas, décadas, países, gêneros, diretores, DNA, correlação, afinidades/dendrograma, comparação clube vs fora, descobertas, filmes consensuais/controversos como análises (não premiação), revelação das 29 categorias aprovadas. Exportação automatizada para slides e cartões em fase própria. Não usar dados inventados.
 
 ### Conteúdos adicionais aprovados (sem premiação)
@@ -128,7 +130,7 @@ Implementar página compartilhável por integrante do roster, com seleção de t
 
 ## Fase 12 — slides e exportação independente dos gráficos
 
-**Checkpoint obrigatório antes de criar slides de premiação:** apresentar ao usuário as opções de escopo temporal (somente 2026 ou todos os anos disponíveis) e os 29 nomes editoriais atuais para revisão. Aguardar aprovação explícita do escopo e dos nomes antes de gerar os slides de premiações. Não alterar critérios nem acrescentar categorias sem aprovação. A revisão não bloqueia as páginas individuais nem o cálculo interno de estatísticas. Evitar antecipar vencedores durante a revisão dos nomes.
+**Checkpoint aprovado antes da fase 11:** apresentação de 2026 somente; site com todas as temporadas disponíveis, separadas por ano. Os 29 nomes aprovados constam na tabela acima. Preservar IDs, critérios e parâmetros; não gerar slides de outros anos nem criar categorias adicionais sem aprovação.
 
 Manter a geração automática da apresentação anual, conforme o planejamento anterior. Além dos slides, gerar uma pasta independente com os gráficos da retrospectiva anual, coletivos e individuais quando aplicável, para reutilização manual em outras plataformas (Canva, Google Slides, PowerPoint etc.). A pasta deve ser gerada mesmo sem montar a apresentação automática.
 

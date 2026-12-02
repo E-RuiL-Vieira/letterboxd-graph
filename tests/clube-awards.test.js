@@ -21,3 +21,5 @@ test('awards deduplicate people, convert TMDB ratings, and account for historica
  assert.equal(get('24').winners[0].value,1.5);assert.equal(get('25').winners[0].value,-1);
  assert.equal(get('23').winners[0].id,'film:1');assert.equal(get('26').winners.length,0);
 });
+
+test('approved editorial names are exact and ordered',()=>{assert.deepEqual(awardDefinitions.map(a=>a.name),["Membro de Ouro","Maior Desocupado","Maior Desocupado (em dias)","Maior Diversidade de décadas","Maior Diversidade de países","Maior Diversidade de gêneros","Fã De Filme Velho","Cérebro de TIktok","Almas Gêmeas","Os Inseparáveis","Arqui-inimigos","Advogado do Diabo","Pior Gosto","Inimigo do Consenso","O Equilibrado","Mau Coração","Bom Coração","Maior taxa de revisualizações","Ator Mais Presente","Gosto mais cult","Gosto mais próximo","Fã","Cult Classic","Injustiçado pelo Público","Superestimado pelo Público","Atriz Mais Presente","Profissional mais frequente no repertório","Menor duração mediana","Maior duração mediana"]);});

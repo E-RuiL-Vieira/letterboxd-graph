@@ -1,3 +1,4 @@
+import {calculateAwards} from '../src/clube/awards.js';
 import {readMembers} from './read-clube-members.mjs';
 import {readSeasons,readJson,seasonFile,dataDir,writeJson} from '../src/clube/config.js';
 import {buildPeopleCatalog} from '../site/clube-people.mjs';
@@ -29,3 +30,7 @@ writeJson(new URL('people-catalog.json',dataDir),people);
 const audit={schemaVersion:1,sourceCacheGeneratedAt:cache.generatedAt,total:ids.size,matched:people.matched,creditsFetched:people.creditsFetched,posterAvailable:posters.available,fieldCoverage:people.coverage,uniquePeople:Object.keys(people.people).length,cacheBytes:Buffer.byteLength(JSON.stringify(cache)),catalogBytes:Buffer.byteLength(JSON.stringify(people)),genderUnknownOrConflicting:Object.values(people.people).filter(p=>!p.gender).length};
 writeJson(new URL('metadata-audit.json',dataDir),audit);
 console.log('Metadata audit: '+JSON.stringify(audit));
+
+const awards={schemaVersion:1,sourceCacheGeneratedAt:cache.generatedAt,diarySnapshots:Object.fromEntries(members.map(u=>[u,diaries[u].generatedAt])),seasons:seasons.map(s=>calculateAwards(s,members,diaries,cache.entries))};
+writeJson(new URL('awards.json',dataDir),awards);
+console.log('Awards generated: '+JSON.stringify(awards.seasons.map(s=>({year:s.year,categories:s.awards.length,eligible:s.awards.filter(a=>a.winners.length).length}))));

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T00:58:43.345Z",
+  "generatedAt": "2026-12-02T01:00:03.472Z",
   "missingUid": 0,
   "total": 2096,
   "counts": {
@@ -31,6 +31,8 @@
   "creditsMissing": 0,
   "migrated": 0,
   "migrationFailed": 0,
+  "refreshed": 0,
+  "requests": 0,
   "reused": 2096,
   "failed": 0
 }

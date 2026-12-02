@@ -231,9 +231,24 @@ for index,a in enumerate(order,1):
         if p.get('status')=='downloaded':poster=VIS/p['file']
     if poster:contain(s,poster,.85,1.72,1.6,2.22)
     wx=2.55 if poster else .8;ww=12.6 if poster else 14.4
-    text(s,winner.upper(),wx,1.68,ww,1.72,size_for(winner,ww,75,34,2),WHITE,True,PP_ALIGN.CENTER,DISPLAY)
-    val=award_value(a,ws[0]['value'])+'  •  '+a['unit'] if ws else 'Sem amostra suficiente conforme os critérios'
-    text(s,val,wx,3.40,ww,.48,size_for(val,ww,18,12,1),GOLD,True,PP_ALIGN.CENTER)
+    if a['id'] in ('30','31','32') and ws:
+        cols=min(4,len(ws)); rows=math.ceil(len(ws)/cols)
+        cw=14.4/cols; rh=2.30/rows
+        for j,w in enumerate(ws):
+            x=.8+(j%cols)*cw; y=1.70+(j//cols)*rh
+            person=names.get(w['username'],w['username']).upper()
+            genre=w['genre'].upper()
+            text(s,person,x+.10,y,cw-.20,rh*.38,size_for(person,cw-.20,62 if len(ws)==1 else min(36,int(rh*24)),10,1),WHITE,True,PP_ALIGN.CENTER,DISPLAY)
+            text(s,genre,x+.10,y+rh*.39,cw-.20,rh*.29,size_for(genre,cw-.20,40 if len(ws)==1 else min(25,int(rh*18)),9,1),GOLD,True,PP_ALIGN.CENTER,SERIF)
+            avg='Nota média no gênero: '+fnum(w['genreMean'],2)+' / 5'
+            text(s,avg,x+.10,y+rh*.69,cw-.20,rh*.16,size_for(avg,cw-.20,24 if len(ws)==1 else min(16,int(rh*13)),8,1),WHITE,True,PP_ALIGN.CENTER)
+            detail='Média pessoal: '+fnum(w['memberMean'],2)+' • '+str(w['n'])+' filmes'
+            if a['id']=='32':detail+=' • Frequência: '+fnum(w['frequency']*100,1)+'%'
+            text(s,detail,x+.10,y+rh*.85,cw-.20,rh*.15,size_for(detail,cw-.20,15 if len(ws)==1 else min(12,int(rh*10)),7,1),'DAB9E7',False,PP_ALIGN.CENTER)
+    else:
+        text(s,winner.upper(),wx,1.68,ww,1.72,size_for(winner,ww,75,34,2),WHITE,True,PP_ALIGN.CENTER,DISPLAY)
+        val=award_value(a,ws[0]['value'])+'  •  '+a['unit'] if ws else 'Sem amostra suficiente conforme os critérios'
+        text(s,val,wx,3.40,ww,.48,size_for(val,ww,18,12,1),GOLD,True,PP_ALIGN.CENTER)
     exact_ranking(s,a,.63,4.10,7.22,4.18)
     rel=related[a['id']];assert (CHART/rel).is_file()
     box(s,8.08,4.10,7.29,4.18,'241B32');text(s,'GRÁFICO DO WRAPPED  •  CONTEXTO',8.27,4.2,6.9,.38,14,GOLD,True)

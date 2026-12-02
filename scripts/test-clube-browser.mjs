@@ -90,7 +90,7 @@ try {
   const profile=await page.$eval('#member-links a',a=>a.href);
   await page.goto(profile,{waitUntil:'networkidle0'});
   await page.waitForFunction(()=>document.querySelector('#status')?.textContent==='Dados carregados.');
-  assert.equal(await page.$eval('#profile-kpis strong',e=>e.length),4);
+  assert.equal(await page.evaluate(()=>document.querySelectorAll('#profile-kpis strong').length),4);
   assert.ok(await page.$eval('#profile-title',e=>e.textContent.length>0));
   assert.ok(await page.$eval('#profile-favorites',e=>e.children.length>0));
   await page.select('#season','all');assert.equal(await page.$eval('#scope',e=>e.disabled),true);

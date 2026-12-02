@@ -58,7 +58,7 @@ Rede/grafo de conexões cinematográficas, Sankey, treemap e curva de acumulaç�
 
 - 8.6: auditoria automática conservadora: nova busca sem filtro de ano e paginação ampliada dos pendentes, mantendo exigência de título e ano exatos e candidato único; casos de diferença de ano ou múltiplas correspondências continuam para revisão. Relatório de identidade, duplicidades e créditos; execução concluída (run 46784517194): 287 tentativas, 2.068 requisições de enriquecimento, zero novas correspondências seguras, zero falhas; 151 ambíguos e 136 sem correspondência, 1.809 identificados (86,31%). Auditoria estrutural: zero inconsistências e zero identidades TMDB duplicadas. Manter pendentes para revisão humana opcional; não forçar cobertura.
 
-## Fases 9 e 11 — Wrapped + Awards
+## Fases 9 e 11 — Wrapped + Gabi de Ouro
 Escopo fechado de premiação (29 categorias). Somente as 29 categorias abaixo foram aprovadas: 23 prêmios de integrantes/duplas, 3 de filmes e 3 de elenco/equipe. As demais opções não selecionadas permanecem fora do escopo atual. Nenhuma premiação artística por votação foi acrescentada.
 
 | ID | Prêmio (nome aprovado) | Critério aprovado |
@@ -107,7 +107,7 @@ Motor determinístico das 29 categorias, com saída anual awards.json, fonte do 
 - Gosto mais cult, Menor duração mediana e Maior duração mediana: medianas de metadados válidos; explicitar amostra e cobertura.
 - Ator/Atriz Mais Presente: contar filmes distintos por ID TMDB; Profissional mais frequente no repertório: frequência de aparições/créditos, com regra de deduplicação a validar. Não inferir gênero por nome ou imagem; explicitar classificação e dados ausentes.
 
-## Wrapped e slides
+## Wrapped, Gabi de Ouro e slides
 Checkpoint editorial aprovado: 2026 na apresentação, todas as temporadas no site. A fase 10 passou nos testes gerais e de navegador (46785997034, job preview); publicação ainda bloqueada.
 
 Retrospectiva anual coletiva e individual: números do ano, participação, frequência mensal, distribuição de notas, décadas, países, gêneros, diretores, DNA, correlação, afinidades/dendrograma, comparação clube vs fora, descobertas, filmes consensuais/controversos como análises (não premiação), revelação das 29 categorias aprovadas. Exportação automatizada para slides e cartões em fase própria. Não usar dados inventados.

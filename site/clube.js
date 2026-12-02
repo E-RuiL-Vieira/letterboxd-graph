@@ -1,4 +1,4 @@
-import {selectRows,analyzeProfiles,cluster,mds,analyzeExternal} from './clube-analytics.mjs';
+import {selectRows,analyzeProfiles,cluster,mds,analyzeExternal,analyzeDiscoveries} from './clube-analytics.mjs';
 import {analyzeStatistics} from './clube-statistics.js';
 const $=id=>document.getElementById(id);
 const fmt=(x,d=2)=>Number.isFinite(x)?x.toLocaleString('pt-BR',{maximumFractionDigits:d}):'—';
@@ -78,7 +78,7 @@ function renderProfiles(scope,selected,field){
   ranking('collective-affinity','distance',fmt,true);ranking('exclusive','exclusiveShare',pct);ranking('rewatches','rewatchRate',pct);
   const changes=(selected==='all'?names:[selected]).flatMap(n=>p[n].changes),hist=new Map();for(const v of changes)hist.set(v,(hist.get(v)??0)+1);bars('rating-changes',[...hist].sort((a,b)=>a[0]-b[0]).map(([v,count])=>({label:(v>0?'+':'')+fmt(v)+' ★',value:count})));
   const dec=selected==='all'?a.decades:analyzeProfiles(rows.filter(r=>r.username===selected),[selected]).decades;bars('decade-count',dec.map(r=>({label:r.decade+'s',value:r.count})));
-  matrix('spearman',names,a.pairs.values,'spearman',[0,1]);treeChart(a.pairs);mapChart(a.pairs);renderExternal(selected==='all'?rows:rows.filter(r=>r.username===selected),selected);
+  matrix('spearman',names,a.pairs.values,'spearman',[0,1]);treeChart(a.pairs);mapChart(a.pairs);renderExternal(selected==='all'?rows:rows.filter(r=>r.username===selected),selected);renderDiscoveries(names,selected,field);
 }
 
 function externalScatter(id,data,axis,{identity=false,log=false}={}){
@@ -104,4 +104,23 @@ function renderExternal(rows,selected){
   }
   $('tmdb-ratings').append(note('Mínimo de '+a.minVotes+' votos no TMDB. Uma observação por filme; última nota disponível de cada integrante. Rankings coletivos exigem quatro avaliadores.'));
   if(selected!=='all')$('tmdb-ratings').append(note('Recorte individual: comparação da nota do integrante com o público.'));
+}
+
+function renderDiscoveries(names,selected,field){
+  const a=analyzeDiscoveries(input,$('season').value,$('scope').value,matchesAdvanced,selected);
+  const labels={directors:'Diretores',productionCountries:'Países',genres:'Gêneros'},fields=Object.keys(labels),months=a.monthly.map(m=>m.month);
+  lineChart('discovery-time',months,fields.map(f=>({name:labels[f],values:a.monthly.map(m=>m[f].discoveries)})));
+  lineChart('discovery-rate-time',months,fields.map(f=>({name:labels[f],values:a.monthly.map(m=>m[f].rate===null?null:100*m[f].rate)})));
+  $('discovery-rate-time').append(note('Percentual de visualizações com pelo menos uma categoria inédita no histórico observado, entre as visualizações com metadados. Datas sem registros não aparecem.'));
+  const ranking=names.map(n=>({name:n,...a.members[n][field]}));
+  bars('discovery-ranking',ranking.map(p=>({label:p.name,value:p.discoveries,detail:p.covered+'/'+p.viewings+' registros com metadados'})).sort((x,y)=>y.value-x.value));
+  bars('discovery-rate-ranking',ranking.map(p=>({label:p.name,value:p.rate,detail:p.novelViewings+'/'+p.covered+' visualizações com descoberta; cobertura '+pct(p.coverage)})).sort((x,y)=>(y.value??-1)-(x.value??-1)),pct,1);
+  $('discovery-ranking').append(note(labels[field]+' · rankings coletivos; cada categoria é contada uma vez por integrante no primeiro dia observado.'));
+  $('discovery-rate-ranking').append(note(labels[field]+' · cobertura individual disponível nos detalhes das barras.'));
+  const recent=[...a.overall[field].categories].sort((x,y)=>y.date.localeCompare(x.date)||x.username.localeCompare(y.username)||x.name.localeCompare(y.name)).slice(0,15);
+  if(!recent.length){replace('discovery-recent',note('Nenhuma descoberta registrada neste recorte.'));return;}
+  const wrap=el('div',undefined,'club-scroll'),t=el('table',undefined,'club-table'),thead=el('thead'),head=el('tr');
+  ['Data','Integrante',labels[field]].forEach(v=>head.append(el('th',v)));thead.append(head);t.append(thead);
+  const body=el('tbody');recent.forEach(r=>{const tr=el('tr');[r.date,r.username,r.name].forEach(v=>tr.append(el('td',v)));body.append(tr);});t.append(body);wrap.append(t);
+  replace('discovery-recent',wrap,note('Primeira ocorrência no diário disponível, não necessariamente a primeira da vida. O histórico anterior ao recorte é mantido na comparação. Registros do mesmo dia são simultâneos; o total coletivo soma descobertas individuais.'));
 }

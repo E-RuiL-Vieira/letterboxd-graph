@@ -89,10 +89,10 @@
         <tspan fill="#7d8590">@ruielv</tspan>
       </a>
       <tspan dx="5" fill="#7d8590">•</tspan>
-      <tspan dx="5" fill="#e6edf3">373</tspan>
+      <tspan dx="5" fill="#e6edf3">374</tspan>
       <tspan fill="#7d8590"> Films</tspan>
       <tspan dx="5" fill="#7d8590">•</tspan>
-      <tspan dx="5" fill="#e6edf3">69</tspan>
+      <tspan dx="5" fill="#e6edf3">70</tspan>
       <tspan fill="#7d8590"> Followers</tspan>
     </text>
 
@@ -111,31 +111,31 @@
       <g class="year-tooltip" transform="translate(-5, -102)">
       <rect x="0" y="0" width="264" height="94" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
       <text x="132" y="15" font-size="11" font-weight="600" fill="#f0f6fc" text-anchor="middle">Films by Release Decade</text>
-        <text x="23" y="64" font-size="8" fill="#f0f6fc" text-anchor="middle">1</text>
-        <rect x="15" y="67" width="16" height="3" rx="2" fill="#26a641"/>
+        <text x="23" y="65" font-size="8" fill="#f0f6fc" text-anchor="middle">1</text>
+        <rect x="15" y="68" width="16" height="2" rx="2" fill="#26a641"/>
         <text x="23" y="84" font-size="7" fill="#e6edf3" text-anchor="middle">1940s</text>
-        <text x="49" y="64" font-size="8" fill="#f0f6fc" text-anchor="middle">1</text>
-        <rect x="41" y="67" width="16" height="3" rx="2" fill="#26a641"/>
+        <text x="49" y="65" font-size="8" fill="#f0f6fc" text-anchor="middle">1</text>
+        <rect x="41" y="68" width="16" height="2" rx="2" fill="#26a641"/>
         <text x="49" y="84" font-size="7" fill="#e6edf3" text-anchor="middle">1950s</text>
-        <text x="75" y="57" font-size="8" fill="#f0f6fc" text-anchor="middle">4</text>
-        <rect x="67" y="60" width="16" height="10" rx="2" fill="#26a641"/>
+        <text x="75" y="58" font-size="8" fill="#f0f6fc" text-anchor="middle">4</text>
+        <rect x="67" y="61" width="16" height="9" rx="2" fill="#26a641"/>
         <text x="75" y="84" font-size="7" fill="#e6edf3" text-anchor="middle">1960s</text>
-        <text x="101" y="64" font-size="8" fill="#f0f6fc" text-anchor="middle">1</text>
-        <rect x="93" y="67" width="16" height="3" rx="2" fill="#26a641"/>
+        <text x="101" y="65" font-size="8" fill="#f0f6fc" text-anchor="middle">1</text>
+        <rect x="93" y="68" width="16" height="2" rx="2" fill="#26a641"/>
         <text x="101" y="84" font-size="7" fill="#e6edf3" text-anchor="middle">1970s</text>
-        <text x="127" y="59" font-size="8" fill="#f0f6fc" text-anchor="middle">3</text>
-        <rect x="119" y="62" width="16" height="8" rx="2" fill="#26a641"/>
+        <text x="127" y="60" font-size="8" fill="#f0f6fc" text-anchor="middle">3</text>
+        <rect x="119" y="63" width="16" height="7" rx="2" fill="#26a641"/>
         <text x="127" y="84" font-size="7" fill="#e6edf3" text-anchor="middle">1980s</text>
-        <text x="153" y="57" font-size="8" fill="#f0f6fc" text-anchor="middle">4</text>
-        <rect x="145" y="60" width="16" height="10" rx="2" fill="#26a641"/>
+        <text x="153" y="58" font-size="8" fill="#f0f6fc" text-anchor="middle">4</text>
+        <rect x="145" y="61" width="16" height="9" rx="2" fill="#26a641"/>
         <text x="153" y="84" font-size="7" fill="#e6edf3" text-anchor="middle">1990s</text>
-        <text x="179" y="54" font-size="8" fill="#f0f6fc" text-anchor="middle">5</text>
-        <rect x="171" y="57" width="16" height="13" rx="2" fill="#26a641"/>
+        <text x="179" y="55" font-size="8" fill="#f0f6fc" text-anchor="middle">5</text>
+        <rect x="171" y="58" width="16" height="12" rx="2" fill="#26a641"/>
         <text x="179" y="84" font-size="7" fill="#e6edf3" text-anchor="middle">2000s</text>
-        <text x="205" y="52" font-size="8" fill="#f0f6fc" text-anchor="middle">6</text>
-        <rect x="197" y="55" width="16" height="15" rx="2" fill="#26a641"/>
+        <text x="205" y="53" font-size="8" fill="#f0f6fc" text-anchor="middle">6</text>
+        <rect x="197" y="56" width="16" height="14" rx="2" fill="#26a641"/>
         <text x="205" y="84" font-size="7" fill="#e6edf3" text-anchor="middle">2010s</text>
-        <text x="231" y="27" font-size="8" fill="#f0f6fc" text-anchor="middle">16</text>
+        <text x="231" y="27" font-size="8" fill="#f0f6fc" text-anchor="middle">17</text>
         <rect x="223" y="30" width="16" height="40" rx="2" fill="#26a641"/>
         <text x="231" y="84" font-size="7" fill="#e6edf3" text-anchor="middle">2020s</text>
     </g>
@@ -143,7 +143,7 @@
 
     <!-- Movies with rating distribution tooltip -->
     <g class="movies-group" transform="translate(60, 5)">
-      <text x="0" y="15" font-size="14" font-weight="500" fill="#7d8590">41 Movies</text>
+      <text x="0" y="15" font-size="14" font-weight="500" fill="#7d8590">42 Movies</text>
       <g class="movies-tooltip" transform="translate(-30, -116)">
         <rect x="0" y="0" width="260" height="108" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
         <text x="130" y="15" font-size="11" font-weight="600" fill="#f0f6fc" text-anchor="middle">Rating Distribution (8 unrated)</text>
@@ -174,17 +174,17 @@
         <text x="214" y="27" font-size="8" fill="#f0f6fc" text-anchor="middle">9</text>
         <rect x="207" y="30" width="14" height="40" rx="2" fill="#39d353"/>
         <text x="214" y="84" font-size="7" fill="#e6edf3" text-anchor="middle">4.5</text>
-        <text x="238" y="49" font-size="8" fill="#f0f6fc" text-anchor="middle">4</text>
-        <rect x="231" y="52" width="14" height="18" rx="2" fill="#39d353"/>
+        <text x="238" y="45" font-size="8" fill="#f0f6fc" text-anchor="middle">5</text>
+        <rect x="231" y="48" width="14" height="22" rx="2" fill="#39d353"/>
         <text x="238" y="84" font-size="7" fill="#e6edf3" text-anchor="middle">5</text>
         <line x1="12" y1="90" x2="248" y2="90" stroke="#30363d" stroke-width="1"/>
-        <text x="130" y="102" font-size="10" font-weight="500" fill="#7d8590" text-anchor="middle">Ø 3.9★ · 33 rated · ↻ 6 · ♥ 19</text>
+        <text x="130" y="102" font-size="10" font-weight="500" fill="#7d8590" text-anchor="middle">Ø 3.9★ · 34 rated · ↻ 6 · ♥ 20</text>
       </g>
     </g>
 
     <!-- Days Active with hover tooltip -->
     <g class="days-active-group" transform="translate(170, 5)">
-      <text x="0" y="15" font-size="14" font-weight="500" fill="#7d8590">34 Days Active</text>
+      <text x="0" y="15" font-size="14" font-weight="500" fill="#7d8590">35 Days Active</text>
       <g class="days-active-tooltip" transform="translate(-20, -115)">
         <rect x="0" y="0" width="200" height="105" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
         <text x="100" y="18" font-size="11" font-weight="600" fill="#f0f6fc" text-anchor="middle">Weekly Distribution</text>
@@ -192,8 +192,8 @@
         <text x="27" y="71" font-size="9" fill="#f0f6fc" text-anchor="middle">3</text>
         <rect x="20" y="74" width="14" height="6" rx="2" fill="#26a641"/>
         <text x="27" y="100" font-size="9" fill="#e6edf3" text-anchor="middle">S</text>
-        <text x="51" y="71" font-size="9" fill="#f0f6fc" text-anchor="middle">3</text>
-        <rect x="44" y="74" width="14" height="6" rx="2" fill="#26a641"/>
+        <text x="51" y="69" font-size="9" fill="#f0f6fc" text-anchor="middle">4</text>
+        <rect x="44" y="72" width="14" height="8" rx="2" fill="#26a641"/>
         <text x="51" y="100" font-size="9" fill="#e6edf3" text-anchor="middle">M</text>
         <text x="75" y="75" font-size="9" fill="#f0f6fc" text-anchor="middle">1</text>
         <rect x="68" y="78" width="14" height="2" rx="2" fill="#26a641"/>
@@ -458,7 +458,25 @@
     <rect class="cell" x="765" y="17" width="14" height="14" rx="2" fill="#161b22" style="animation-delay:500ms"/>
     <rect class="cell" x="782" y="17" width="14" height="14" rx="2" fill="#161b22" style="animation-delay:511ms"/>
     <rect class="cell" x="799" y="17" width="14" height="14" rx="2" fill="#161b22" style="animation-delay:522ms"/>
-    <rect class="cell" x="816" y="17" width="14" height="14" rx="2" fill="#161b22" style="animation-delay:533ms"/>
+    <g class="cell-group">
+      <a href="https://letterboxd.com/ruielv/diary/films/for/2026/11/30/">
+        <rect class="cell"
+          x="816"
+          y="17"
+          width="14"
+          height="14"
+          rx="2"
+          fill="#006d32" style="animation-delay:533ms"
+        />
+        <g class="tooltip-group" transform="translate(673, -47)">
+          <rect x="0" y="0" width="266" height="56" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+          <text font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" fill="#f0f6fc">
+            <tspan x="10" dy="22" font-weight="600">Mon, 30. Nov 2026: 1 movie watched</tspan>
+            <tspan x="10" dy="18">• You Can See Everything (2026) - 5★ ♥</tspan>
+          </text>
+        </g>
+      </a>
+    </g>
     <rect class="cell" x="833" y="17" width="14" height="14" rx="2" fill="#161b22" style="animation-delay:544ms"/>
     <rect class="cell" x="850" y="17" width="14" height="14" rx="2" fill="#161b22" style="animation-delay:555ms"/>
     <rect class="cell" x="867" y="17" width="14" height="14" rx="2" fill="#161b22" style="animation-delay:566ms"/>

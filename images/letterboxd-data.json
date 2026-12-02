@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-01T12:56:44.961Z",
+  "generatedAt": "2026-12-02T19:06:07.881Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,12 +18,12 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 97,
-    "daysActive": 83,
+    "films": 98,
+    "daysActive": 84,
     "streak": 3,
     "streakFilms": 4,
     "rewatches": 10,
-    "liked": 47
+    "liked": 48
   },
   "monthLabels": [
     {
@@ -9183,10 +9183,24 @@
       "date": "2026-11-30",
       "week": 100,
       "weekday": 1,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 5,
+      "films": [
+        {
+          "title": "You Can See Everything",
+          "year": "2026",
+          "rating": 5,
+          "rewatch": false,
+          "liked": true,
+          "url": "https://letterboxd.com/ruielv/film/you-can-see-everything/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:1629443",
+          "lid": "16mVo",
+          "slug": "you-can-see-everything"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/ruielv/diary/films/for/2026/11/30/"
     },
@@ -11457,13 +11471,63 @@
         }
       ],
       "url": "https://letterboxd.com/ruielv/diary/films/for/2026/11/28/"
+    },
+    {
+      "date": "2026-11-30",
+      "count": 1,
+      "ratingAvg": 5,
+      "films": [
+        {
+          "title": "You Can See Everything",
+          "year": "2026",
+          "rating": 5,
+          "rewatch": false,
+          "liked": true,
+          "url": "https://letterboxd.com/ruielv/film/you-can-see-everything/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:1629443",
+          "lid": "16mVo",
+          "slug": "you-can-see-everything"
+        }
+      ],
+      "url": "https://letterboxd.com/ruielv/diary/films/for/2026/11/30/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-01",
-    "films": []
+    "date": "2026-12-02",
+    "films": [
+      {
+        "date": "2025-12-02",
+        "title": "JUJUTSU KAISEN: Execution",
+        "year": "2025",
+        "rating": null,
+        "rewatch": false,
+        "liked": true,
+        "url": "https://letterboxd.com/ruielv/film/jujutsu-kaisen-execution/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:1413771",
+        "lid": "XjRA",
+        "slug": "jujutsu-kaisen-execution"
+      }
+    ]
   },
   "recent": [
+    {
+      "date": "2026-11-30",
+      "title": "You Can See Everything",
+      "year": "2026",
+      "rating": 5,
+      "rewatch": false,
+      "liked": true,
+      "url": "https://letterboxd.com/ruielv/film/you-can-see-everything/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:1629443",
+      "lid": "16mVo",
+      "slug": "you-can-see-everything"
+    },
     {
       "date": "2026-11-28",
       "title": "The Inventor: Out for Blood in Silicon Valley",
@@ -11673,23 +11737,23 @@
       "filmUid": "film:35421",
       "lid": "1u94",
       "slug": "the-color-of-pomegranates"
-    },
-    {
-      "date": "2026-09-25",
-      "title": "Angel's Egg",
-      "year": "1985",
-      "rating": 4,
-      "rewatch": false,
-      "liked": true,
-      "url": "https://letterboxd.com/ruielv/film/angels-egg/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:41990",
-      "lid": "1LeA",
-      "slug": "angels-egg"
     }
   ],
   "diary": [
+    {
+      "date": "2026-11-30",
+      "title": "You Can See Everything",
+      "year": "2026",
+      "rating": 5,
+      "rewatch": false,
+      "liked": true,
+      "url": "https://letterboxd.com/ruielv/film/you-can-see-everything/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:1629443",
+      "lid": "16mVo",
+      "slug": "you-can-see-everything"
+    },
     {
       "date": "2026-11-28",
       "title": "The Inventor: Out for Blood in Silicon Valley",
@@ -19769,31 +19833,31 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 41,
-      "distinctFilms": 40,
+      "entries": 42,
+      "distinctFilms": 41,
       "firstEntry": "2026-03-06",
-      "lastEntry": "2026-11-28",
-      "spanDays": 268,
-      "daysActive": 34,
+      "lastEntry": "2026-11-30",
+      "spanDays": 270,
+      "daysActive": 35,
       "multiFilmDays": 7,
       "rewatches": 6,
-      "liked": 19,
-      "rated": 33,
+      "liked": 20,
+      "rated": 34,
       "releaseBreakdown": {
-        "sameYear": 8,
+        "sameYear": 9,
         "older": 33,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 35,
+        "firstWatches": 36,
         "rewatches": 6
       },
       "reviewBreakdown": {
         "reviewed": 12,
-        "notReviewed": 29
+        "notReviewed": 30
       },
       "averageRating": 3.9,
-      "perDay": 0.15,
+      "perDay": 0.16,
       "perWeek": 1.1,
       "perMonth": 4.7,
       "streak": {
@@ -19814,13 +19878,13 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 41,
-          "days": 34
+          "films": 42,
+          "days": 35
         }
       ],
       "perWeekday": [
         3,
-        3,
+        4,
         1,
         2,
         0,
@@ -19838,7 +19902,7 @@
         4,
         5,
         4,
-        10,
+        11,
         0
       ],
       "monthSeries": [
@@ -19876,7 +19940,7 @@
         },
         {
           "month": "2026-11",
-          "count": 10
+          "count": 11
         }
       ],
       "weekSeries": [
@@ -20172,7 +20236,7 @@
           "week": 49,
           "start": "2026-11-30",
           "end": "2026-12-06",
-          "count": 0
+          "count": 1
         },
         {
           "week": 50,
@@ -20226,7 +20290,7 @@
         },
         {
           "rating": 5,
-          "count": 4
+          "count": 5
         }
       ],
       "decades": [
@@ -20281,7 +20345,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 16,
+          "count": 17,
           "averageRating": 3.5
         }
       ],
@@ -20328,47 +20392,47 @@
           "slug": "speed-racer"
         },
         {
-          "n": 41,
+          "n": 42,
           "kind": "latest",
-          "date": "2026-11-28",
-          "title": "Primetime",
+          "date": "2026-11-30",
+          "title": "You Can See Everything",
           "year": "2026",
-          "rating": 3.5,
-          "url": "https://letterboxd.com/ruielv/film/primetime-2026/",
-          "reviewed": true,
-          "reviewUrl": "https://letterboxd.com/ruielv/film/primetime-2026/",
-          "filmUid": "film:1262019",
-          "lid": "QX5s",
-          "slug": "primetime-2026"
+          "rating": 5,
+          "url": "https://letterboxd.com/ruielv/film/you-can-see-everything/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:1629443",
+          "lid": "16mVo",
+          "slug": "you-can-see-everything"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 373,
-    "entries": 365,
-    "distinctFilms": 330,
+    "films": 374,
+    "entries": 366,
+    "distinctFilms": 331,
     "firstEntry": "2021-01-26",
-    "lastEntry": "2026-11-28",
-    "spanDays": 2133,
-    "daysActive": 311,
+    "lastEntry": "2026-11-30",
+    "spanDays": 2135,
+    "daysActive": 312,
     "multiFilmDays": 45,
     "rewatches": 57,
-    "liked": 145,
-    "rated": 342,
+    "liked": 146,
+    "rated": 343,
     "releaseBreakdown": {
-      "sameYear": 101,
+      "sameYear": 102,
       "older": 264,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 308,
+      "firstWatches": 309,
       "rewatches": 57
     },
     "reviewBreakdown": {
       "reviewed": 72,
-      "notReviewed": 293
+      "notReviewed": 294
     },
     "averageRating": 4.1,
     "perDay": 0.17,
@@ -20417,13 +20481,13 @@
       },
       {
         "year": 2026,
-        "films": 41,
-        "days": 34
+        "films": 42,
+        "days": 35
       }
     ],
     "perWeekday": [
       62,
-      42,
+      43,
       34,
       40,
       30,
@@ -20441,7 +20505,7 @@
       32,
       29,
       24,
-      27,
+      28,
       57
     ],
     "monthSeries": [
@@ -20727,7 +20791,7 @@
       },
       {
         "month": "2026-11",
-        "count": 10
+        "count": 11
       }
     ],
     "weekSeries": [],
@@ -20762,7 +20826,7 @@
       },
       {
         "rating": 5,
-        "count": 79
+        "count": 80
       }
     ],
     "decades": [
@@ -20817,7 +20881,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 150,
+        "count": 151,
         "averageRating": 4
       }
     ],
@@ -21132,18 +21196,18 @@
         "slug": "nosferato-in-brazil"
       },
       {
-        "n": 365,
+        "n": 366,
         "kind": "latest",
-        "date": "2026-11-28",
-        "title": "Primetime",
+        "date": "2026-11-30",
+        "title": "You Can See Everything",
         "year": "2026",
-        "rating": 3.5,
-        "url": "https://letterboxd.com/ruielv/film/primetime-2026/",
-        "reviewed": true,
-        "reviewUrl": "https://letterboxd.com/ruielv/film/primetime-2026/",
-        "filmUid": "film:1262019",
-        "lid": "QX5s",
-        "slug": "primetime-2026"
+        "rating": 5,
+        "url": "https://letterboxd.com/ruielv/film/you-can-see-everything/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:1629443",
+        "lid": "16mVo",
+        "slug": "you-can-see-everything"
       }
     ]
   }

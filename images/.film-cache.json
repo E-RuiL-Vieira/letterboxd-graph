@@ -804,6 +804,12 @@
       "runtime": 110,
       "averageRating": 3.62,
       "fetchedAt": "2026-11-29T04:30:43.865Z"
+    },
+    "https://letterboxd.com/film/you-can-see-everything/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74",
+      "runtime": 175,
+      "averageRating": 4.62,
+      "fetchedAt": "2026-12-02T19:06:08.051Z"
     }
   }
 }

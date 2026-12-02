@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {rank,spearman,effective,selectRows,analyzeProfiles,cluster,mds} from '../site/clube-analytics.mjs';
+import {rank,spearman,effective,selectRows,analyzeProfiles,cluster,mds,analyzeExternal} from '../site/clube-analytics.mjs';
 
 const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-9,String(a)+' != '+String(b));
 test('Spearman ranks ties, inverse orders and undefined correlations',()=>{
@@ -36,4 +36,21 @@ test('average linkage and MDS use Jaccard, omit empty members',()=>{
   const first=t.root.left.name?t.root.right:t.root.left;close(first.height,.5);
   const m=mds(p);assert.equal(m.points.length,3);assert.ok(m.stress<1e-8);
   const [a,b,c]=m.points;close(Math.hypot(a.x-b.x,a.y-b.y),.5);close(Math.hypot(a.x-c.x,a.y-c.y),1);
+});
+
+test('external comparisons use latest rated viewing per member, valid metadata and common scales',()=>{
+  const rows=[event('a',1,1),event('a',1,5,'2026-02-01'),event('b',1,3),event('a',2,2),event('b',3,4),event('a',4,3)];
+  const meta=(runtimeMinutes,popularity,voteAverage,voteCount)=>({status:'matched',metadata:{runtimeMinutes,popularity,voteAverage,voteCount}});
+  const entries={'film:1':meta(90,2,6,100),'film:2':meta(120,0,8,99),'film:3':meta(0,10,10,1000),'film:4':{status:'unmatched',metadata:{runtimeMinutes:150}}};
+  const a=analyzeExternal(rows,entries);
+  assert.equal(a.series.publicRating.total,4);
+  assert.equal(a.series.publicRating.n,2);
+  assert.equal(a.series.runtime.n,2);
+  assert.equal(a.series.popularity.n,3);
+  const p=a.series.publicRating.points.find(p=>p.filmUid==='film:1');
+  close(p.y,4);close(p.x,3);assert.equal(p.members,2);assert.equal(p.votes,100);
+  assert.equal(a.positive[0].filmUid,'film:1');
+  assert.equal(a.negative[0].filmUid,'film:3');
+  assert.equal(a.series.publicRating.pearson,null);
+  assert.equal(analyzeExternal([],entries).series.runtime.n,0);
 });

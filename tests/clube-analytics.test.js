@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {rank,spearman,effective,selectRows,analyzeProfiles,cluster,mds,analyzeExternal,analyzeDiscoveries,analyzeBeforeAfter} from '../site/clube-analytics.mjs';
+import {rank,spearman,effective,selectRows,analyzeProfiles,cluster,mds,analyzeExternal,analyzeDiscoveries,analyzeBeforeAfter,analyzeCategoryRatings,geographicProfile} from '../site/clube-analytics.mjs';
+
+import {worldCountries} from '../site/clube-world.mjs';
 
 const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-9,String(a)+' != '+String(b));
 test('Spearman ranks ties, inverse orders and undefined correlations',()=>{
@@ -107,4 +109,22 @@ test('before/after uses equal windows, deduplicates films and compares identical
   const filtered=analyzeBeforeAfter(input,{days:30,minFilms:2,match:r=>r.filmUid==='film:1'});
   assert.deepEqual(filtered.fields.directors.eligible,[]);assert.equal(filtered.fields.directors.shift,null);
   assert.equal(analyzeBeforeAfter(input,{cutoff:'2025-02-30'}).valid,false);
+});
+
+test('geographic boundaries and profiles preserve fractional counts and unmapped countries',()=>{
+  assert.ok(worldCountries.length>170);
+  assert.ok(['BR','US','JP','FR','GB'].every(code=>worldCountries.some(c=>c.code===code)));
+  assert.ok(worldCountries.every(c=>c.path.startsWith('M')&&!/NaN|Infinity/.test(c.path)));
+  const p={covered:4,total:5,coverage:.8,categories:[{id:'BR',name:'Brazil',weight:2.5,count:3},{id:'US',name:'United States',weight:1,count:1},{id:'SG',name:'Singapore',weight:.5,count:1}]};
+  const a=geographicProfile(p,worldCountries);close(a.coverage,.8);
+  close(a.categories.reduce((s,t)=>s+t.share,0),1);
+  assert.equal(a.mapped.find(t=>t.code==='BR').share,.625);
+  assert.ok(a.categories.some(t=>t.code==='SG'));assert.ok(a.mapped.length+a.unmapped.length===3);
+  const absent=geographicProfile({covered:0,total:2,coverage:0,categories:[]},worldCountries);assert.deepEqual(absent.mapped,[]);
+});
+test('category ratings deduplicate per member, average films equally and require minimum sample',()=>{
+  const rows=[event('a',1,1,'2026-01-01'),event('a',1,5,'2026-02-01'),event('b',1,3),event('a',2,2),event('b',3,3),event('a',4,5)];
+  const entries=Object.fromEntries([1,2,3,4].map(id=>['film:'+id,{status:'matched',metadata:{genres:[{id:id===4?2:1,name:id===4?'Other':'Drama'}]}}]));
+  const a=analyzeCategoryRatings(rows,entries,'genres');assert.equal(a.length,1);assert.equal(a[0].films,3);assert.equal(a[0].ratings,4);close(a[0].mean,3);
+  assert.equal(analyzeCategoryRatings([],entries,'genres').length,0);
 });

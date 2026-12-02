@@ -27,7 +27,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add data/clube/statistics.json
+          git add data/clube/statistics.json data/clube/filter-input.json
           if ! git diff --cached --quiet; then
             git commit -m "Generate Clube statistical datasets"
             git push origin "HEAD:${GITHUB_REF_NAME}"

@@ -2,7 +2,7 @@
 
 Decisão de 2026-12-01, atualizada com a seleção adicional de 10 prêmios e 5 conteúdos do Wrapped. Este documento é a referência versionada do planejamento. Fases 1–6 mantêm o escopo já definido; não confundir implementação com validação/publicação confirmada.
 
-## Fases 7–15
+## Fases 7–16
 
 | Fase | Escopo | Prioridade |
 |---|---|---|
@@ -15,6 +15,7 @@ Decisão de 2026-12-01, atualizada com a seleção adicional de 10 prêmios e 5 
 | 13 | Cartões individuais compartilháveis | Média |
 | 14 | Sistema de votação, separado dos prêmios estatísticos; não criar categorias adicionais sem aprovação | Média |
 | 15 | Recomendações personalizadas | Média |
+| 16 | Sistema de indicação de filmes e votação temática semanal, integrado ao TMDB | Aprovada; após a fase 15 |
 
 ## Fase 7 — análises aprovadas
 
@@ -111,3 +112,76 @@ Retrospectiva anual coletiva e individual: números do ano, participação, freq
 | Pôsteres dos filmes mais marcantes | Galeria visual da retrospectiva |
 
 As cinco adições integram também a apresentação anual quando aplicáveis. Pôsteres dependem de metadados e atribuição apropriada do TMDB. Nenhuma outra sugestão foi incluída; as análises sofisticadas continuam adiadas.
+
+## Fase 16 — Sistema de indicação de filmes e votação temática
+
+Escopo aprovado em 2026-12-01. Fase futura, independente da fase 14 (votação de premiações). Não altera as 29 categorias aprovadas nem antecipa implementação.
+
+### Participantes e permissões
+
+- Clube com centenas de pessoas: cadastro livre, sujeito à aprovação; autenticação por link individual enviado ao e-mail (magic link). Qualquer integrante aprovado pode indicar filmes e votar, inclusive na própria indicação.
+- Apenas administradores autorizados podem criar temas/enquetes. Esta regra final prevalece sobre a opção inicial de criação por qualquer integrante cadastrado. Não pressupor que o proprietário do projeto seja administrador das enquetes.
+- Administradores podem delegar ou compartilhar a administração da enquete com outros integrantes autorizados; definir regras, moderar candidatos, abrir/encerrar votação e resolver empates. Aprovação de cadastros e atribuição de permissões devem ser controladas por administradores autorizados.
+- Os administradores compartilham manualmente os links das enquetes no grupo do Telegram. Não implementar notificações automáticas de abertura ou encerramento nesta fase.
+- Não exigir acesso ao GitHub, código ou credenciais TMDB para administrar ou participar.
+
+### Fluxo semanal
+
+1. Administrador cria o tema, descreve critérios, define prazos de indicação/votação, limite de duração e limite de indicações, quando aplicável.
+2. Integrantes pesquisam filmes pelo TMDB, selecionam a obra correta e registram indicações, com justificativa opcional. Deduplicar por ID TMDB (filmes), independentemente do idioma do título.
+3. Administrador revisa os filmes, aprova os elegíveis, rejeita ou retira os que não se adequam ao tema, registra justificativa de rejeição e verifica o limite de duração. Alertar ou bloquear filmes já exibidos pelo clube conforme a configuração.
+4. Administrador seleciona os candidatos aprovados, define número de votos por integrante de acordo com a quantidade de filmes, modalidade e demais regras e abre a enquete.
+5. Integrantes votam em uma interface responsiva. Permitir alteração do voto até o encerramento e voto na própria indicação.
+6. Encerrar manualmente ou no prazo definido; apurar votos. Se houver empate, o administrador escolhe naquele momento o método de desempate (não exigir escolha antecipada): segundo turno, sorteio automático, decisão administrativa, menor duração ou maior avaliação TMDB. Registrar método, decisão e resultado no histórico, sem alterar os votos originais.
+7. Exibir resultado final, permitir exportação como imagem e preservar histórico de temas, candidatos e vencedores. Incluir vencedor na lista oficial do clube somente após confirmação administrativa; vitória não equivale a exibição efetiva.
+
+### Configuração por enquete
+
+| Configuração | Decisão |
+|---|---|
+| Modalidade | Voto único ou múltiplo, escolhas de peso igual; voto preferencial fora do escopo inicial |
+| Quantidade de votos | Administrador escolhe N após conhecer os candidatos, podendo definir até N ou exatamente N; validar N contra a quantidade de candidatos |
+| Duração máxima | Configurável; ausência de duração exige revisão, não presumir elegibilidade |
+| Número de indicações e vencedores | Configurável pelo administrador |
+| Prazos | Indicação e votação, com encerramento automático |
+| Resultados | Administrador escolhe visibilidade em tempo real ou após encerramento |
+| Identidade dos votantes | Administrador escolhe votos individuais secretos ou públicos |
+| Identidade de quem indicou | Administrador escolhe visível ou oculta |
+| Filme já exibido | Administrador escolhe alerta ou bloqueio |
+| Desempate | Escolhido pelo administrador somente quando houver empate; registrar resolução |
+| Alteração de voto | Permitida até o encerramento |
+| Voto na própria indicação | Permitido |
+| Justificativa de indicação | Opcional |
+
+Proposta de integridade a validar na implementação: publicar regras e congelar candidatos/regras ao abrir a votação; se alteração essencial for necessária, reiniciar a votação com registro e aviso na interface. Não revelar identidade em votação secreta nem permitir inferência por resultados intermediários.
+
+### Interface de indicação e votação
+
+- Pesquisa TMDB com títulos traduzidos, originais e alternativos; cards com pôster, ano, título em português brasileiro, título em inglês e título original. Não inventar traduções; sinalizar campos ausentes e utilizar fallback identificado.
+- Detalhes expansíveis: diretor, sinopse, nota do público TMDB, número de votos no TMDB, duração, gêneros, países, justificativa de indicação e responsável pela indicação quando autorizado.
+- Disponibilidade em serviços de streaming: incluir, considerando região (Brasil como padrão sugerido), atualização, atribuição e ausência de dados; não prometer disponibilidade em tempo real.
+- Mostrar quais integrantes já assistiram a cada filme, quando houver histórico vinculado e autorizado, distinguindo ausência de registro de confirmação de que não assistiu. Reutilizar histórico do dashboard sem limitar participação aos membros originalmente monitorados.
+- Interface mobile-first, seleção visível e contador de votos, revisão e confirmação da escolha, resultados e histórico. Exportar resultado em imagem respeitando configurações de privacidade.
+
+### Arquitetura e segurança
+
+Frontend integrado ao site; backend e banco persistente necessários para autenticação, autorização, indicações, votos e apuração. Avaliar Supabase/PostgreSQL e funções de backend, sem decisão definitiva de fornecedor nesta etapa. TMDB acessado por servidor com credencial protegida, cache, limites de requisição e atribuição de dados, imagens e disponibilidade de streaming conforme termos aplicáveis.
+
+Permissões validadas no servidor, um voto lógico por conta/enquete (atualizável até o prazo), restrições contra duplicatas, validação transacional das escolhas e dos prazos, proteção contra abuso, trilha de auditoria administrativa, privacidade de e-mails e votos secretos, testes de concorrência e capacidade para centenas de participantes. O link compartilhado no Telegram não substitui autenticação nem autorização.
+
+### Subfases aprovadas
+
+| Subfase | Implementação |
+|---|---|
+| 16.1 | Arquitetura, banco de dados e autenticação por magic link; cadastro e aprovação |
+| 16.2 | Permissões, administração descentralizada e delegação |
+| 16.3 | Criação dos temas semanais por administradores e configuração das regras |
+| 16.4 | Pesquisa TMDB e indicação de filmes, deduplicação, justificativas e metadados |
+| 16.5 | Curadoria, aprovação e rejeição de candidatos, limites de duração e regras temáticas |
+| 16.6 | Interface visual de votação responsiva, detalhes, streaming e compartilhamento por link no Telegram |
+| 16.7 | Motor de voto único/múltiplo, edição até encerramento, integridade e desempate escolhido após empate |
+| 16.8 | Apuração, visibilidade configurável, histórico, confirmação do vencedor e exportação de resultados em imagem |
+| 16.9 | Integração com estatísticas e histórico de filmes assistidos, lista oficial após confirmação |
+| 16.10 | Testes de segurança, concorrência, usabilidade, escala e publicação |
+
+Status: somente planejamento aprovado. Nenhuma implementação de fase 16 iniciada. Notificações automáticas e votação preferencial não fazem parte desta fase.

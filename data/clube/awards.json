@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCacheGeneratedAt": "2026-12-02T01:00:03.472Z",
+  "sourceCacheGeneratedAt": "2026-12-02T01:11:50.864Z",
   "diarySnapshots": {
     "pzv": "2026-11-28T03:38:16.830Z",
     "foxdie_": "2026-11-28T03:38:26.752Z",
@@ -35,7 +35,7 @@
       "awards": [
         {
           "id": "01",
-          "name": "MVP do Clube",
+          "name": "Membro de Ouro",
           "direction": "max",
           "unit": "filmes da lista oficial",
           "status": "eligible",
@@ -119,7 +119,7 @@
         },
         {
           "id": "02",
-          "name": "Mestre do Tempo",
+          "name": "Maior Desocupado",
           "direction": "max",
           "unit": "minutos conhecidos",
           "status": "eligible",
@@ -203,7 +203,7 @@
         },
         {
           "id": "03",
-          "name": "Cinéfilo de Carteirinha",
+          "name": "Maior Desocupado (em dias)",
           "direction": "max",
           "unit": "dias ativos",
           "status": "eligible",
@@ -287,7 +287,7 @@
         },
         {
           "id": "04",
-          "name": "Historiador do Cinema",
+          "name": "Maior Diversidade de décadas",
           "direction": "max",
           "unit": "diversidade efetiva de décadas",
           "status": "eligible",
@@ -371,7 +371,7 @@
         },
         {
           "id": "05",
-          "name": "Cidadão do Mundo",
+          "name": "Maior Diversidade de países",
           "direction": "max",
           "unit": "diversidade efetiva de países",
           "status": "eligible",
@@ -455,7 +455,7 @@
         },
         {
           "id": "06",
-          "name": "Camaleão Cinematográfico",
+          "name": "Maior Diversidade de gêneros",
           "direction": "max",
           "unit": "diversidade efetiva de gêneros",
           "status": "eligible",
@@ -539,7 +539,7 @@
         },
         {
           "id": "07",
-          "name": "Arqueólogo do Cinema",
+          "name": "Fã De Filme Velho",
           "direction": "min",
           "unit": "ano mediano",
           "status": "eligible",
@@ -623,7 +623,7 @@
         },
         {
           "id": "08",
-          "name": "Viajante do Futuro",
+          "name": "Cérebro de TIktok",
           "direction": "max",
           "unit": "ano mediano",
           "status": "eligible",
@@ -707,7 +707,7 @@
         },
         {
           "id": "09",
-          "name": "Almas Gêmeas Cinematográficas",
+          "name": "Almas Gêmeas",
           "direction": "max",
           "unit": "Pearson",
           "status": "eligible",
@@ -995,7 +995,7 @@
         },
         {
           "id": "11",
-          "name": "Opostos Cinematográficos",
+          "name": "Arqui-inimigos",
           "direction": "min",
           "unit": "Pearson",
           "status": "eligible",
@@ -1191,7 +1191,7 @@
         },
         {
           "id": "13",
-          "name": "Destruidor de Hypes",
+          "name": "Pior Gosto",
           "direction": "min",
           "unit": "diferença média negativa em filmes bem avaliados pelos pares",
           "status": "eligible",
@@ -1403,7 +1403,7 @@
         },
         {
           "id": "16",
-          "name": "Crítico Implacável",
+          "name": "Mau Coração",
           "direction": "min",
           "unit": "diferença média negativa",
           "status": "eligible",
@@ -1439,7 +1439,7 @@
         },
         {
           "id": "17",
-          "name": "Coração Generoso",
+          "name": "Bom Coração",
           "direction": "max",
           "unit": "diferença média positiva",
           "status": "eligible",
@@ -1499,7 +1499,7 @@
         },
         {
           "id": "18",
-          "name": "O Nostálgico",
+          "name": "Maior taxa de revisualizações",
           "direction": "max",
           "unit": "proporção de revisualizações",
           "status": "eligible",
@@ -1716,7 +1716,7 @@
         },
         {
           "id": "20",
-          "name": "Garimpeiro de Filmes",
+          "name": "Gosto mais cult",
           "direction": "min",
           "unit": "popularidade mediana TMDB",
           "status": "eligible",
@@ -1800,7 +1800,7 @@
         },
         {
           "id": "21",
-          "name": "A Voz do Povo",
+          "name": "Gosto mais próximo",
           "direction": "min",
           "unit": "diferença absoluta média",
           "status": "eligible",
@@ -1876,7 +1876,7 @@
         },
         {
           "id": "22",
-          "name": "O Obcecado",
+          "name": "Fã",
           "direction": "max",
           "unit": "maior proporção ponderada por diretor",
           "status": "eligible",
@@ -1960,7 +1960,7 @@
         },
         {
           "id": "23",
-          "name": "Joia Escondida",
+          "name": "Cult Classic",
           "direction": "max",
           "unit": "nota média do clube em filmes pouco populares",
           "status": "eligible",
@@ -2165,7 +2165,7 @@
         },
         {
           "id": "25",
-          "name": "Hype Destruído",
+          "name": "Superestimado pelo Público",
           "direction": "min",
           "unit": "diferença negativa clube menos TMDB",
           "status": "eligible",
@@ -2442,7 +2442,7 @@
         },
         {
           "id": "27",
-          "name": "Figurinha Carimbada",
+          "name": "Profissional mais frequente no repertório",
           "direction": "max",
           "unit": "filmes distintos por profissional",
           "status": "eligible",
@@ -2575,7 +2575,7 @@
         },
         {
           "id": "28",
-          "name": "O Minimalista",
+          "name": "Menor duração mediana",
           "direction": "min",
           "unit": "duração mediana em minutos",
           "status": "eligible",
@@ -2659,7 +2659,7 @@
         },
         {
           "id": "29",
-          "name": "O Épico",
+          "name": "Maior duração mediana",
           "direction": "max",
           "unit": "duração mediana em minutos",
           "status": "eligible",
@@ -2766,7 +2766,7 @@
       "awards": [
         {
           "id": "01",
-          "name": "MVP do Clube",
+          "name": "Membro de Ouro",
           "direction": "max",
           "unit": "filmes da lista oficial",
           "status": "eligible",
@@ -2850,7 +2850,7 @@
         },
         {
           "id": "02",
-          "name": "Mestre do Tempo",
+          "name": "Maior Desocupado",
           "direction": "max",
           "unit": "minutos conhecidos",
           "status": "eligible",
@@ -2934,7 +2934,7 @@
         },
         {
           "id": "03",
-          "name": "Cinéfilo de Carteirinha",
+          "name": "Maior Desocupado (em dias)",
           "direction": "max",
           "unit": "dias ativos",
           "status": "eligible",
@@ -3018,7 +3018,7 @@
         },
         {
           "id": "04",
-          "name": "Historiador do Cinema",
+          "name": "Maior Diversidade de décadas",
           "direction": "max",
           "unit": "diversidade efetiva de décadas",
           "status": "eligible",
@@ -3102,7 +3102,7 @@
         },
         {
           "id": "05",
-          "name": "Cidadão do Mundo",
+          "name": "Maior Diversidade de países",
           "direction": "max",
           "unit": "diversidade efetiva de países",
           "status": "eligible",
@@ -3186,7 +3186,7 @@
         },
         {
           "id": "06",
-          "name": "Camaleão Cinematográfico",
+          "name": "Maior Diversidade de gêneros",
           "direction": "max",
           "unit": "diversidade efetiva de gêneros",
           "status": "eligible",
@@ -3270,7 +3270,7 @@
         },
         {
           "id": "07",
-          "name": "Arqueólogo do Cinema",
+          "name": "Fã De Filme Velho",
           "direction": "min",
           "unit": "ano mediano",
           "status": "eligible",
@@ -3354,7 +3354,7 @@
         },
         {
           "id": "08",
-          "name": "Viajante do Futuro",
+          "name": "Cérebro de TIktok",
           "direction": "max",
           "unit": "ano mediano",
           "status": "eligible",
@@ -3438,7 +3438,7 @@
         },
         {
           "id": "09",
-          "name": "Almas Gêmeas Cinematográficas",
+          "name": "Almas Gêmeas",
           "direction": "max",
           "unit": "Pearson",
           "status": "eligible",
@@ -3726,7 +3726,7 @@
         },
         {
           "id": "11",
-          "name": "Opostos Cinematográficos",
+          "name": "Arqui-inimigos",
           "direction": "min",
           "unit": "Pearson",
           "status": "eligible",
@@ -3922,7 +3922,7 @@
         },
         {
           "id": "13",
-          "name": "Destruidor de Hypes",
+          "name": "Pior Gosto",
           "direction": "min",
           "unit": "diferença média negativa em filmes bem avaliados pelos pares",
           "status": "eligible",
@@ -4134,7 +4134,7 @@
         },
         {
           "id": "16",
-          "name": "Crítico Implacável",
+          "name": "Mau Coração",
           "direction": "min",
           "unit": "diferença média negativa",
           "status": "eligible",
@@ -4178,7 +4178,7 @@
         },
         {
           "id": "17",
-          "name": "Coração Generoso",
+          "name": "Bom Coração",
           "direction": "max",
           "unit": "diferença média positiva",
           "status": "eligible",
@@ -4230,7 +4230,7 @@
         },
         {
           "id": "18",
-          "name": "O Nostálgico",
+          "name": "Maior taxa de revisualizações",
           "direction": "max",
           "unit": "proporção de revisualizações",
           "status": "eligible",
@@ -4447,7 +4447,7 @@
         },
         {
           "id": "20",
-          "name": "Garimpeiro de Filmes",
+          "name": "Gosto mais cult",
           "direction": "min",
           "unit": "popularidade mediana TMDB",
           "status": "eligible",
@@ -4531,7 +4531,7 @@
         },
         {
           "id": "21",
-          "name": "A Voz do Povo",
+          "name": "Gosto mais próximo",
           "direction": "min",
           "unit": "diferença absoluta média",
           "status": "eligible",
@@ -4607,7 +4607,7 @@
         },
         {
           "id": "22",
-          "name": "O Obcecado",
+          "name": "Fã",
           "direction": "max",
           "unit": "maior proporção ponderada por diretor",
           "status": "eligible",
@@ -4691,7 +4691,7 @@
         },
         {
           "id": "23",
-          "name": "Joia Escondida",
+          "name": "Cult Classic",
           "direction": "max",
           "unit": "nota média do clube em filmes pouco populares",
           "status": "eligible",
@@ -4876,7 +4876,7 @@
         },
         {
           "id": "25",
-          "name": "Hype Destruído",
+          "name": "Superestimado pelo Público",
           "direction": "min",
           "unit": "diferença negativa clube menos TMDB",
           "status": "eligible",
@@ -5153,7 +5153,7 @@
         },
         {
           "id": "27",
-          "name": "Figurinha Carimbada",
+          "name": "Profissional mais frequente no repertório",
           "direction": "max",
           "unit": "filmes distintos por profissional",
           "status": "eligible",
@@ -5297,7 +5297,7 @@
         },
         {
           "id": "28",
-          "name": "O Minimalista",
+          "name": "Menor duração mediana",
           "direction": "min",
           "unit": "duração mediana em minutos",
           "status": "eligible",
@@ -5381,7 +5381,7 @@
         },
         {
           "id": "29",
-          "name": "O Épico",
+          "name": "Maior duração mediana",
           "direction": "max",
           "unit": "duração mediana em minutos",
           "status": "eligible",

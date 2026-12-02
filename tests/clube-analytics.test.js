@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {rank,spearman,effective,selectRows,analyzeProfiles,cluster,mds,analyzeExternal,analyzeDiscoveries} from '../site/clube-analytics.mjs';
+import {rank,spearman,effective,selectRows,analyzeProfiles,cluster,mds,analyzeExternal,analyzeDiscoveries,analyzeBeforeAfter} from '../site/clube-analytics.mjs';
 
 const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-9,String(a)+' != '+String(b));
 test('Spearman ranks ties, inverse orders and undefined correlations',()=>{
@@ -87,4 +87,24 @@ test('discovery excludes categories seen outside the selected official film scop
   const input={members:['a'],diaries:{a:{diary:[event('a',1,4,'2026-01-01'),event('a',2,4,'2026-02-01')]}},seasons:[{year:2026,films:[{filmUid:'film:2'}]}],entries:{'film:1':{status:'matched',metadata:{directors:[{id:1}]}},'film:2':{status:'matched',metadata:{directors:[{id:1}]}}}};
   assert.equal(analyzeDiscoveries(input,'2026','club').overall.directors.discoveries,0);
   assert.equal(analyzeDiscoveries(input,'2026','outside').overall.directors.discoveries,1);
+});
+
+test('before/after uses equal windows, deduplicates films and compares identical eligible members',()=>{
+  const meta=ids=>({status:'matched',metadata:{directors:ids.map(id=>({id,name:'D'+id})),genres:ids.map(id=>({id,name:'G'+id}))}});
+  const input={members:['a','b','c'],seasons:[{year:2025,films:[]}],diaries:{
+    a:{diary:[event('a',1,1,'2024-12-01'),event('a',1,4,'2024-12-20'),event('a',2,4,'2024-12-21'),event('a',3,5,'2025-01-01'),event('a',4,3,'2025-01-30'),event('a',5,4,'2025-01-31')]},
+    b:{diary:[event('b',1,2,'2024-12-20'),event('b',3,4,'2025-01-02'),event('b',4,4,'2025-01-03')]},
+    c:{diary:[event('c',1,2,'2024-12-20'),event('c',2,2,'2024-12-22'),event('c',3,2,'2025-01-03'),event('c',4,2,'2025-01-04'),event('c',6,2,'2025-01-05')]}},
+    entries:{'film:1':meta([1]),'film:2':meta([1]),'film:3':meta([2,3]),'film:4':meta([2]),'film:5':meta([4]),'film:6':meta([3])}};
+  const a=analyzeBeforeAfter(input,{days:30,minFilms:2});
+  assert.equal(a.reference,'2025-01-01');assert.equal(a.start,'2024-12-02');assert.equal(a.end,'2025-01-31');assert.equal(a.lastAfter,'2025-01-30');
+  assert.equal(a.members[0].before.viewings,2);assert.equal(a.members[0].before.films,2);assert.equal(a.members[0].after.films,2);
+  assert.deepEqual(a.fields.directors.eligible,['a','c']);assert.equal(a.fields.productionCountries.eligible.length,0);
+  close(a.fields.directors.before.diversity,1);close(a.fields.directors.shift,1);
+  const d2=a.fields.directors.categories.find(t=>t.id==='2');close(d2.after,(.75+.5)/2);
+  close(a.ratings.before,3);close(a.ratings.after,3);
+  const one=analyzeBeforeAfter(input,{days:30,minFilms:2,selected:'a'});assert.deepEqual(one.fields.directors.eligible,['a']);
+  const filtered=analyzeBeforeAfter(input,{days:30,minFilms:2,match:r=>r.filmUid==='film:1'});
+  assert.deepEqual(filtered.fields.directors.eligible,[]);assert.equal(filtered.fields.directors.shift,null);
+  assert.equal(analyzeBeforeAfter(input,{cutoff:'2025-02-30'}).valid,false);
 });

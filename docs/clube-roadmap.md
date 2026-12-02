@@ -128,6 +128,10 @@ As cinco adições integram também a apresentação anual quando aplicáveis. P
 
 Implementar página compartilhável por integrante do roster, com seleção de temporada e escopo (clube, fora do clube, ambos ou histórico completo), indicadores, participação oficial, distribuição de notas, atividade mensal, décadas, diversidade de gêneros/países/diretores, filmes favoritos e pôsteres, comparação com demais integrantes e navegação entre perfis e dashboard. Usar dados reais, cobertura explícita e estados vazios; não divulgar vencedores das premiações nesta fase.
 
+## Fase 11 — implementação
+
+Retrospectiva e página anual de premiações implementadas no site (commit 70106941); nomes aprovados e dados recalculados com o snapshot TMDB final de 2026-12-02T01:11:50.864Z, 29 categorias elegíveis em cada temporada. Página coletiva e individual com escopo, calendário, extremos, duração, popularidade, pôsteres, DNA, correlações, dendrograma e revelação por cartão. Ocultação visual de vencedores não equivale a sigilo do JSON estático. Verificação de navegador e publicação final ainda pendentes.
+
 ## Fase 12 — slides e exportação independente dos gráficos
 
 **Checkpoint aprovado antes da fase 11:** apresentação de 2026 somente; site com todas as temporadas disponíveis, separadas por ano. Os 29 nomes aprovados constam na tabela acima. Preservar IDs, critérios e parâmetros; não gerar slides de outros anos nem criar categorias adicionais sem aprovação.

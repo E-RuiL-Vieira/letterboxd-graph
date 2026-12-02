@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createTmdbClient} from '../src/clube/tmdb-client.js';
-import {collectFilms,selectMatch,resolveFilm,extractMetadata,enrichCatalog,fingerprint,isFresh,validateOverrides,enrichFilm,extractCredits,hasCredits} from '../src/clube/tmdb.js';
+import {collectFilms,selectMatch,resolveFilm,extractMetadata,enrichCatalog,fingerprint,isFresh,validateOverrides,enrichFilm,extractCredits,hasCredits,cacheAction,planCache} from '../src/clube/tmdb.js';
 
 const film={filmUid:'film:1',aliases:[{title:'Amélie',year:2001}]};
 const hit={id:7,title:'Amelie',original_title:'Le Fabuleux Destin d’Amélie Poulain',release_date:'2001-04-25',type:'movie'};
@@ -99,4 +99,19 @@ test('expired matched cache refreshes direct identity without search and preserv
  const paths=[];const a=await enrichCatalog([film],{'film:1':old},{},async p=>{paths.push(p);return details;},{now});
  assert.deepEqual(paths,['/movie/7']);assert.equal(a.report.refreshed,1);assert.equal(a.report.requests,1);assert.equal(a.entries['film:1'].metadata.extra,'keep');
  const b=await enrichCatalog([film],{'film:1':old},{},async()=>{throw Error('offline');},{now});assert.equal(b.entries['film:1'].stale,true);assert.equal(b.entries['film:1'].metadata.extra,'keep');
+});
+
+test('offline plan distinguishes refresh, resolution and deferred retries',async()=>{
+ const sig=fingerprint(film),old={status:'matched',method:'exact_title_year',metadata:extractMetadata(details,'movie',7),fingerprint:sig,checkedAt:'2026-01-01T00:00:00Z'};
+ assert.deepEqual(planCache([film],{'film:1':old},{},now()),{reuse:0,defer:0,refresh:1,migrate:0,resolve:0});
+ const failed=await enrichCatalog([film],{'film:1':old},{},async()=>({...details,title:'Other',original_title:'Other'}),{now});
+ assert.equal(failed.entries['film:1'].refreshError,'identity_mismatch');
+ assert.deepEqual(failed.entries['film:1'].metadata,old.metadata);
+ const deferred=await enrichCatalog([film],failed.entries,{},async()=>{throw Error('unexpected call');},{now});
+ assert.equal(deferred.report.deferred,1);assert.equal(deferred.report.requests,0);
+ assert.equal(cacheAction(failed.entries['film:1'],sig,'2026-12-02T00:00:00Z'),'refresh');
+ assert.equal(cacheAction({status:'skipped',fingerprint:sig,checkedAt:'2026-01-01'},sig,now()),'reuse');
+ assert.equal(cacheAction({status:'error',fingerprint:sig,checkedAt:now()},sig,now()),'defer');
+ assert.equal(cacheAction(old,fingerprint(film,{skip:true}),now()),'resolve');
+ assert.equal(cacheAction(old,sig,now(),{force:true}),'resolve');
 });

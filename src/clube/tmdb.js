@@ -164,26 +164,46 @@ async function refreshMatched(film,entry,request){
   const details=await request('/'+type+'/'+id,{language:'en-US',append_to_response:'credits,external_ids'});
   const metadata=extractMetadata(details,type,id);
   if(!metadata.title)throw new Error('Missing TMDB title');
-  if(entry.method==='exact_title_year'&&selectMatch(film,[{...details,type}]).status!=='matched')throw new Error('Existing identity requires review');
+  if(entry.method==='exact_title_year'&&selectMatch(film,[{...details,type}]).status!=='matched')throw Object.assign(new Error('Existing identity requires review'),{code:'identity_mismatch'});
   return {status:'matched',method:entry.method,match:entry.match??{type,id},candidates:entry.candidates??[],metadata:{...entry.metadata,...metadata}};
 }
 export function isFresh(entry,signature,now,{matchedDays=90,unresolvedDays=7}={}){
   if(!entry||entry.fingerprint!==signature||!['matched','unmatched','ambiguous','skipped'].includes(entry.status)||entry.stale)return false;
   if(entry.status==='matched'&&!hasCredits(entry.metadata))return false;
+  if(entry.status==='skipped')return true;
   const age=Date.parse(now)-Date.parse(entry.checkedAt);
   return Number.isFinite(age)&&age>=0&&age<(entry.status==='matched'?matchedDays:unresolvedDays)*86400000;
+}
+export function cacheAction(entry,signature,now,{force=false,retryHours=24}={}){
+  if(force)return 'resolve';
+  if(isFresh(entry,signature,now))return 'reuse';
+  if(entry?.fingerprint===signature){
+    const stamp=entry.lastCreditsAttemptAt??entry.lastAttemptAt??(entry.status==='error'?entry.checkedAt:null);
+    const age=Date.parse(now)-Date.parse(stamp);
+    if(stamp&&Number.isFinite(age)&&age>=0&&age<retryHours*3600000)return 'defer';
+  }
+  if(canMigrate(entry,signature))return 'migrate';
+  if(entry?.status==='matched'&&entry.fingerprint===signature&&validId(entry.metadata?.tmdbId)&&['movie','tv'].includes(entry.metadata?.mediaType)&&(!entry.match||(entry.match.id===entry.metadata.tmdbId&&entry.match.type===entry.metadata.mediaType)))return 'refresh';
+  return 'resolve';
+}
+export function planCache(films,previous,overrides,now,options={}){
+  validateOverrides(overrides);
+  const actions={reuse:0,defer:0,refresh:0,migrate:0,resolve:0};
+  for(const film of films)actions[cacheAction(previous[film.filmUid],fingerprint(film,overrides[film.filmUid]),now,options)]++;
+  return actions;
 }
 export async function enrichCatalog(films,previous,overrides,request,{now=()=>new Date().toISOString(),concurrency=4,force=false,onProgress=()=>{}}={}){
   validateOverrides(overrides);
   if(!Number.isInteger(concurrency)||concurrency<1||concurrency>8)throw new Error('Invalid concurrency');
-  const entries={...previous};let cursor=0,done=0,reused=0,failed=0,migrated=0,migrationFailed=0,refreshed=0,requests=0,fatal=null;
+  const entries={...previous};let cursor=0,done=0,reused=0,failed=0,migrated=0,migrationFailed=0,refreshed=0,requests=0,deferred=0,resolved=0,fatal=null;
   const trackedRequest=(...args)=>{requests++;return request(...args);};
   async function worker(){
     while(!fatal&&cursor<films.length){
       const film=films[cursor++], uid=film.filmUid, override=overrides[uid], signature=fingerprint(film,override), checkedAt=now();
-      if(!force&&isFresh(previous[uid],signature,checkedAt)){reused++;done++;onProgress(done,films.length);continue;}
-      const oldEntry=previous[uid],migration=!force&&canMigrate(oldEntry,signature);
-      const refresh=!force&&!migration&&oldEntry?.status==='matched'&&oldEntry.fingerprint===signature&&validId(oldEntry.metadata?.tmdbId)&&['movie','tv'].includes(oldEntry.metadata?.mediaType)&&(!oldEntry.match||(oldEntry.match.id===oldEntry.metadata.tmdbId&&oldEntry.match.type===oldEntry.metadata.mediaType));
+      const oldEntry=previous[uid],action=cacheAction(oldEntry,signature,checkedAt,{force});
+      if(action==='reuse'||action==='defer'){if(action==='reuse')reused++;else deferred++;done++;onProgress(done,films.length);continue;}
+      const migration=action==='migrate',refresh=action==='refresh';
+      if(action==='resolve')resolved++;
       try{
         if(migration){entries[uid]=await migrateCredits(previous[uid],trackedRequest,checkedAt);migrated++;}
         else {const result=refresh?await refreshMatched(film,oldEntry,trackedRequest):await enrichFilm(film,trackedRequest,override);if(refresh)refreshed++;entries[uid]={filmUid:uid,fingerprint:signature,checkedAt,...result,...(result.status==='matched'?{creditsCheckedAt:checkedAt}:{})};}
@@ -193,7 +213,7 @@ export async function enrichCatalog(films,previous,overrides,request,{now=()=>ne
         const old=previous[uid];
         if(migration){migrationFailed++;entries[uid]={...old,lastCreditsAttemptAt:checkedAt,creditsRefreshError:'request_failed'};}
         else if(old?.status==='matched'&&old.fingerprint===signature&&old.metadata){
-          entries[uid]={...old,stale:true,lastAttemptAt:checkedAt,refreshError:'request_failed'};
+          entries[uid]={...old,stale:true,lastAttemptAt:checkedAt,refreshError:error.code==='identity_mismatch'?'identity_mismatch':error.status===404?'not_found':'request_failed'};
         }else{
           entries[uid]={filmUid:uid,fingerprint:signature,checkedAt,status:'error',reason:'request_failed',candidates:[]};
         }
@@ -219,5 +239,5 @@ export async function enrichCatalog(films,previous,overrides,request,{now=()=>ne
     }
     if(e.status!=='matched'||e.stale||!hasCredits(e.metadata))review.push({filmUid:f.filmUid,aliases:f.aliases,status:e.status,stale:!!e.stale,reason:e.reason??e.refreshError??e.creditsRefreshError??(e.status==='matched'&&!hasCredits(e.metadata)?'credits_missing':null),candidates:e.candidates??[]});
   }
-  return {entries:Object.fromEntries(Object.entries(entries).sort(([a],[b])=>a.localeCompare(b))),report:{total:films.length,counts,coverage:films.length?counts.matched/films.length:null,fieldCoverage:fields,creditsFetched,creditsMissing,migrated,migrationFailed,refreshed,requests,reused,failed,review}};
+  return {entries:Object.fromEntries(Object.entries(entries).sort(([a],[b])=>a.localeCompare(b))),report:{total:films.length,counts,coverage:films.length?counts.matched/films.length:null,fieldCoverage:fields,creditsFetched,creditsMissing,migrated,migrationFailed,refreshed,requests,reused,deferred,resolved,failed,review}};
 }

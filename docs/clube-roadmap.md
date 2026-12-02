@@ -1,14 +1,14 @@
 # Roadmap aprovado — Clube do Filme
 
-Decisão de 2026-12-01. Este documento é a referência versionada do planejamento. Fases 1–6 mantêm o escopo já definido; não confundir implementação com validação/publicação confirmada.
+Decisão de 2026-12-01, atualizada com a seleção adicional de 10 prêmios e 5 conteúdos do Wrapped. Este documento é a referência versionada do planejamento. Fases 1–6 mantêm o escopo já definido; não confundir implementação com validação/publicação confirmada.
 
 ## Fases 7–15
 
 | Fase | Escopo | Prioridade |
 |---|---|---|
 | 7 | Novas análises e gráficos no dashboard, incluindo dendrograma | Alta |
-| 8 | Enriquecimento TMDB: elenco, créditos técnicos e cobertura; preservar cache e revisões | Alta |
-| 9 | Motor de premiação com exclusivamente as 19 categorias aprovadas abaixo | Alta |
+| 8 | Enriquecimento TMDB: elenco, créditos técnicos, pôsteres e cobertura; preservar cache e revisões | Alta |
+| 9 | Motor de premiação com exclusivamente as 29 categorias aprovadas abaixo | Alta |
 | 10 | Páginas individuais dos membros | Alta |
 | 11 | Clube do Filme Wrapped + Awards: retrospectiva coletiva e página de premiação | Alta |
 | 12 | Geração automatizada da apresentação anual de slides | Alta |
@@ -40,7 +40,7 @@ Preservar os gráficos atuais e os filtros de temporada, escopo, integrante, dé
 Rede/grafo de conexões cinematográficas, Sankey, treemap e curva de acumulação de diversidade. Retomar apenas em fase posterior; o dendrograma e o mapa de afinidades não estão adiados.
 
 ## Fases 9 e 11 — Wrapped + Awards
-Escopo fechado de premiação (19 categorias). Não acrescentar prêmios de filmes ou de equipe técnica; somente o prêmio de elenco abaixo foi aprovado.
+Escopo fechado de premiação (29 categorias). Somente as 29 categorias abaixo foram aprovadas: 23 prêmios de integrantes/duplas, 3 de filmes e 3 de elenco/equipe. As demais opções não selecionadas permanecem fora do escopo atual. Nenhuma premiação artística por votação foi acrescentada.
 
 | ID | Prêmio (nome editorial sugerido) | Critério aprovado |
 |---|---|---|
@@ -63,8 +63,38 @@ Escopo fechado de premiação (19 categorias). Não acrescentar prêmios de film
 | 17 | Coração Generoso | Maior tendência de avaliar acima dos demais |
 | 18 | O Nostálgico | Maior taxa de filmes reassistidos |
 | 19 | Ator Mais Presente | Maior quantidade de filmes distintos no repertório |
+| 20 | Garimpeiro de Filmes | Menor popularidade mediana dos filmes assistidos |
+| 21 | A Voz do Povo | Maior proximidade com as notas médias dos demais |
+| 22 | O Obcecado | Maior concentração do repertório em um diretor |
+| 23 | Joia Escondida | Filme pouco popular mais bem avaliado |
+| 24 | Injustiçado pelo Público | Maior diferença positiva em relação ao TMDB |
+| 25 | Hype Destruído | Maior diferença negativa em relação ao TMDB |
+| 26 | Atriz Mais Presente | Maior quantidade de filmes distintos no repertório |
+| 27 | Figurinha Carimbada | Profissional com maior frequência de aparições |
+| 28 | O Minimalista | Menor duração mediana dos filmes assistidos |
+| 29 | O Épico | Maior duração mediana dos filmes assistidos |
 
 Metodologia proposta (parâmetros a validar): temporada como janela de observação; MVP sobre lista oficial, demais sobre diário da temporada, oferecer recortes claros; dias únicos, duração conhecida somada por visualização com cobertura; décadas por diversidade efetiva Shannon; pares com ao menos 10 notas comuns para Pearson, Jaccard sobre filmes distintos; viés usando última nota por filme/membro e média leave-one-out; diferença positiva/negativa em filmes com média dos outros abaixo/acima de limiares definidos antes de calcular; taxa de revisualização com denominador explícito; elenco identificado por ID TMDB e contagem de filmes distintos, não de visualizações; preservar empates e ausência de elegíveis, não forçar vencedores. Nomes editoriais e limites são sugestões, critérios acima são a decisão do usuário.
 
+### Complemento metodológico para os novos prêmios (propostas a validar)
+- Popularidade TMDB: registrar data do snapshot e cobertura; definir limiar de baixa popularidade para Joia Escondida e amostra mínima de avaliações.
+- Injustiçado pelo Público e Hype Destruído: comparar notas na mesma escala (TMDB dividido por dois), exigir amostra mínima de avaliações/votos; não forçar vencedor se não houver diferença no sentido requerido.
+- A Voz do Povo: menor diferença absoluta média em relação à média dos outros membros sobre os mesmos filmes, excluindo a própria nota.
+- O Obcecado: concentração por diretor no repertório, com denominador, cobertura e regra de codireção explícitos.
+- Garimpeiro, Minimalista e Épico: medianas de metadados válidos; explicitar amostra e cobertura.
+- Ator/Atriz Mais Presente: contar filmes distintos por ID TMDB; Figurinha Carimbada: frequência de aparições/créditos, com regra de deduplicação a validar. Não inferir gênero por nome ou imagem; explicitar classificação e dados ausentes.
+
 ## Wrapped e slides
-Retrospectiva anual coletiva e individual: números do ano, participação, frequência mensal, distribuição de notas, décadas, países, gêneros, diretores, DNA, correlação, afinidades/dendrograma, comparação clube vs fora, descobertas, filmes consensuais/controversos como análises (não premiação), revelação das 19 categorias aprovadas. Exportação automatizada para slides e cartões em fase própria. Não usar dados inventados.
+Retrospectiva anual coletiva e individual: números do ano, participação, frequência mensal, distribuição de notas, décadas, países, gêneros, diretores, DNA, correlação, afinidades/dendrograma, comparação clube vs fora, descobertas, filmes consensuais/controversos como análises (não premiação), revelação das 29 categorias aprovadas. Exportação automatizada para slides e cartões em fase própria. Não usar dados inventados.
+
+### Conteúdos adicionais aprovados (sem premiação)
+
+| Conteúdo | Descrição |
+|---|---|
+| Calendário de atividade coletiva | Heatmap diário das visualizações durante o ano |
+| O filme mais antigo e o mais recente | Extremos cronológicos do repertório |
+| Tempo médio de duração dos filmes | Perfil de duração do repertório |
+| Nossa relação com o cinema popular | Distribuição da popularidade dos filmes |
+| Pôsteres dos filmes mais marcantes | Galeria visual da retrospectiva |
+
+As cinco adições integram também a apresentação anual quando aplicáveis. Pôsteres dependem de metadados e atribuição apropriada do TMDB. Nenhuma outra sugestão foi incluída; as análises sofisticadas continuam adiadas.

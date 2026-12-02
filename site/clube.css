@@ -2,3 +2,5 @@
 .club-advanced{margin:0 0 20px;padding:12px;border:1px solid var(--border-subtle);border-radius:5px;min-width:0}.club-advanced summary{cursor:pointer;font-weight:600}.club-advanced .club-filters{margin:12px 0}.club-filters select{width:100%;min-width:0;text-overflow:ellipsis}.club-filters label{min-width:0}
 
 #comparison-date{width:100%;min-width:0;box-sizing:border-box}
+
+.club-world{display:block;width:100%;height:auto;background:var(--surface);border-radius:5px}.club-map-legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.75rem;margin:10px 0}.club-map-legend>span{display:inline-flex;align-items:center;gap:5px}.club-map-legend>span>span:first-child{width:15px;height:15px;display:inline-block;border:1px solid var(--border-medium);border-radius:2px}.club-world path:hover{stroke-opacity:1;stroke-width:1.3}

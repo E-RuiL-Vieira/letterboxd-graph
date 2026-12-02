@@ -36,6 +36,14 @@ Preservar os gráficos atuais e os filtros de temporada, escopo, integrante, dé
 - Afinidade com o gosto coletivo (média dos outros membros, excluindo o próprio).
 - Gráficos auxiliares para slides: filmes por década, distribuição geográfica por país, rankings de frequência e avaliação.
 
+### Progresso da implementação da fase 7
+
+- 7.1–7.5: implementadas; testes unitários e de navegador aprovados nas execuções anteriores (incluindo 46779275299 para 7.5).
+- 7.6: implementada na branch de desenvolvimento: mapa coroplético Natural Earth 1:110m, ranking de países e ranking de avaliações por categoria; validação final da nova versão ainda pendente.
+- Mapa: frequência ponderada de visualizações, dividida entre coproduções; intensidade relativa ao maior percentual, transformação por raiz quadrada; países sem polígono permanecem na distribuição tabular. Geometrias Natural Earth incorporadas localmente (domínio público).
+- Ranking de categorias: média por filme, última avaliação válida por integrante, mínimo de três filmes distintos avaliados por categoria.
+- A publicação online continua bloqueada pela configuração do GitHub Pages; os artefatos de demonstração continuam independentes. Não promover para main antes da validação.
+
 ### Adiados explicitamente
 Rede/grafo de conexões cinematográficas, Sankey, treemap e curva de acumulação de diversidade. Retomar apenas em fase posterior; o dendrograma e o mapa de afinidades não estão adiados.
 

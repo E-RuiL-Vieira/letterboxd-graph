@@ -138,7 +138,11 @@ Retrospectiva e página anual de premiações implementadas no site (commit 7010
 
 Manter a geração automática da apresentação anual, conforme o planejamento anterior. Além dos slides, gerar uma pasta independente com os gráficos da retrospectiva anual, coletivos e individuais quando aplicável, para reutilização manual em outras plataformas (Canva, Google Slides, PowerPoint etc.). A pasta deve ser gerada mesmo sem montar a apresentação automática.
 
-Proposta de organização técnica a validar na implementação:
+### 12.2 — exportação independente (implementação inicial)
+
+Workflow Clube chart exports, padrão 2026, tema claro ou escuro. Captura os gráficos reais do dashboard, Wrapped e páginas individuais em PNG 2x, SVG autônomo para gráficos vetoriais existentes, pasta coletiva e por integrante, manifesto com fontes, títulos, recortes e textos de cobertura, e pasta separada de premiações SPOILERS. Geração do ZIP pelo artefato de Actions, sem criar slides. Galerias de pôsteres e recursos visuais remotos permanecem para 12.3. Testes de exportação e disponibilidade do artefato ainda a confirmar.
+
+Organização técnica:
 - Pasta por temporada, por exemplo `exports/wrapped/2026/graficos/`, com subpastas de gráficos coletivos, individuais (por integrante) e de premiações quando aplicável.
 - Exportar cada gráfico separadamente em PNG de alta resolução e SVG quando o gráfico for vetorial e o formato for compatível; preservar títulos, legendas, unidades e legibilidade.
 - Usar nomes descritivos e consistentes, registrar recorte, fonte, parâmetros e cobertura em um índice/manifesto; considerar disponibilizar a pasta também em ZIP como artefato do workflow.

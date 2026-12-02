@@ -102,7 +102,7 @@ try {
   assert.equal(await page.evaluate(()=>document.querySelectorAll('.club-award-winner').length),0);
   await page.click('.club-award-card button');
   assert.ok(await page.$('.club-award-winner'));
-  const years=await page.$eval('#season option',els=>els.map(e=>e.value));
+  const years=await page.$$eval('#season option',els=>els.map(e=>e.value));
   for(const y of years){await page.select('#season',y);assert.equal(await page.evaluate(()=>document.querySelectorAll('.club-award-card').length),29);assert.equal(await page.evaluate(()=>document.querySelectorAll('.club-award-winner').length),0);}
   await page.select('#member',await page.$eval('#member option:nth-child(2)',e=>e.value));await page.select('#scope','outside');
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false);

@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-02T19:06:07.881Z",
+  "generatedAt": "2026-12-03T22:46:07.726Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -11495,23 +11495,8 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-02",
-    "films": [
-      {
-        "date": "2025-12-02",
-        "title": "JUJUTSU KAISEN: Execution",
-        "year": "2025",
-        "rating": null,
-        "rewatch": false,
-        "liked": true,
-        "url": "https://letterboxd.com/ruielv/film/jujutsu-kaisen-execution/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:1413771",
-        "lid": "XjRA",
-        "slug": "jujutsu-kaisen-execution"
-      }
-    ]
+    "date": "2026-12-03",
+    "films": []
   },
   "recent": [
     {

@@ -1,0 +1,2825 @@
+{
+  "sourceCommit": "83daa36eb782a8a7a3e08f6c4b5f48f652f295e6",
+  "members": [
+    "pzv",
+    "foxdie_",
+    "ruielv",
+    "unterk",
+    "gabimac_",
+    "Arjuna196",
+    "PrinceOfUnivers",
+    "zade"
+  ],
+  "expected": {
+    "2025": {
+      "pzv": 34,
+      "foxdie_": 24,
+      "ruielv": 28,
+      "unterk": 32,
+      "gabimac_": 36,
+      "Arjuna196": 26,
+      "PrinceOfUnivers": 22,
+      "zade": 28
+    },
+    "2026": {
+      "pzv": 37,
+      "foxdie_": 24,
+      "ruielv": 23,
+      "unterk": 24,
+      "gabimac_": 29,
+      "Arjuna196": 4,
+      "PrinceOfUnivers": 41,
+      "zade": 18
+    }
+  },
+  "diaries": {
+    "pzv": {
+      "generatedAt": "2026-11-28T03:38:16.830Z",
+      "diary": [
+        {
+          "date": "2026-11-20",
+          "filmUid": "film:110671",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-20",
+          "filmUid": "film:31194",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-07",
+          "filmUid": "film:28195",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-07",
+          "filmUid": "film:45273",
+          "rating": 0.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-07",
+          "filmUid": "film:1308587",
+          "rating": 2,
+          "rewatch": false
+        },
+        {
+          "date": "2026-10-23",
+          "filmUid": "film:8922",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-10-16",
+          "filmUid": "film:8718",
+          "rating": 2,
+          "rewatch": false
+        },
+        {
+          "date": "2026-10-09",
+          "filmUid": "film:23383",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-10-02",
+          "filmUid": "film:309555",
+          "rating": 1,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-26",
+          "filmUid": "film:41990",
+          "rating": 5,
+          "rewatch": true
+        },
+        {
+          "date": "2026-09-25",
+          "filmUid": "film:35421",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-25",
+          "filmUid": "film:41990",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-19",
+          "filmUid": "film:48018",
+          "rating": 3,
+          "rewatch": true
+        },
+        {
+          "date": "2026-09-18",
+          "filmUid": "film:49299",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-11",
+          "filmUid": "film:112956",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-08-29",
+          "filmUid": "film:134880",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-08-28",
+          "filmUid": "film:51595",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-08-21",
+          "filmUid": "film:51389",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-08-14",
+          "filmUid": "film:30720",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-08-07",
+          "filmUid": "film:18627",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-07-31",
+          "filmUid": "film:42942",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-07-24",
+          "filmUid": "film:73717",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-07-17",
+          "filmUid": "film:51698",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-06-28",
+          "filmUid": "film:51068",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-06-12",
+          "filmUid": "film:45214",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-29",
+          "filmUid": "film:59711",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-22",
+          "filmUid": "film:404266",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-15",
+          "filmUid": "film:45907",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-09",
+          "filmUid": "film:51981",
+          "rating": 4,
+          "rewatch": true
+        },
+        {
+          "date": "2026-05-09",
+          "filmUid": "film:51155",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-02",
+          "filmUid": "film:51981",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-04-24",
+          "filmUid": "film:85147",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-04-19",
+          "filmUid": "film:51867",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-04-10",
+          "filmUid": "film:11676",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-04-04",
+          "filmUid": "film:51522",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-03-13",
+          "filmUid": "film:49810",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-02-27",
+          "filmUid": "film:330810",
+          "rating": 2,
+          "rewatch": false
+        },
+        {
+          "date": "2026-02-20",
+          "filmUid": "film:47012",
+          "rating": 1,
+          "rewatch": false
+        },
+        {
+          "date": "2026-02-13",
+          "filmUid": "film:51664",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-02-06",
+          "filmUid": "film:43015",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-01-30",
+          "filmUid": "film:51570",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-12-16",
+          "filmUid": "film:363460",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-12-05",
+          "filmUid": "film:22802",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-11-21",
+          "filmUid": "film:51228",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-11-15",
+          "filmUid": "film:1104348",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-11-14",
+          "filmUid": "film:46280",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-23",
+          "filmUid": "film:1102673",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-17",
+          "filmUid": "film:152108",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-10",
+          "filmUid": "film:172537",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-06",
+          "filmUid": "film:951277",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-28",
+          "filmUid": "film:15076",
+          "rating": 1,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-28",
+          "filmUid": "film:15077",
+          "rating": 1.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-26",
+          "filmUid": "film:51782",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-21",
+          "filmUid": "film:37088",
+          "rating": 1.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-21",
+          "filmUid": "film:40480",
+          "rating": 1.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-19",
+          "filmUid": "film:47469",
+          "rating": 2,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-12",
+          "filmUid": "film:49836",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-12",
+          "filmUid": "film:253683",
+          "rating": 1,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-12",
+          "filmUid": "film:73864",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-29",
+          "filmUid": "film:51620",
+          "rating": 2,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-22",
+          "filmUid": "film:51947",
+          "rating": 4,
+          "rewatch": true
+        },
+        {
+          "date": "2025-08-15",
+          "filmUid": "film:868558",
+          "rating": 4.5,
+          "rewatch": true
+        },
+        {
+          "date": "2025-07-18",
+          "filmUid": "film:51552",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-07-11",
+          "filmUid": "film:241430",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-06-29",
+          "filmUid": "film:51656",
+          "rating": 1.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-06-27",
+          "filmUid": "film:51618",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-06-13",
+          "filmUid": "film:38374",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-06-06",
+          "filmUid": "film:48234",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-30",
+          "filmUid": "film:44594",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-23",
+          "filmUid": "film:4549",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-16",
+          "filmUid": "film:51171",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-16",
+          "filmUid": "film:46344",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-16",
+          "filmUid": "film:51837",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-09",
+          "filmUid": "film:145451",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-04-04",
+          "filmUid": "film:51914",
+          "rating": 3,
+          "rewatch": false
+        }
+      ]
+    },
+    "foxdie_": {
+      "generatedAt": "2026-11-28T03:38:26.752Z",
+      "diary": [
+        {
+          "date": "2026-11-27",
+          "filmUid": "film:51833",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-20",
+          "filmUid": "film:31194",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-07",
+          "filmUid": "film:28195",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-06",
+          "filmUid": "film:1308587",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-10-30",
+          "filmUid": "film:310401",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-10-23",
+          "filmUid": "film:8922",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-10-17",
+          "filmUid": "film:8718",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-10-09",
+          "filmUid": "film:23383",
+          "rating": 4.5,
+          "rewatch": true
+        },
+        {
+          "date": "2026-09-26",
+          "filmUid": "film:41990",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-26",
+          "filmUid": "film:35421",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-19",
+          "filmUid": "film:48018",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-18",
+          "filmUid": "film:49299",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-12",
+          "filmUid": "film:112956",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-08-29",
+          "filmUid": "film:134880",
+          "rating": 3.5,
+          "rewatch": true
+        },
+        {
+          "date": "2026-08-29",
+          "filmUid": "film:51595",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-08-21",
+          "filmUid": "film:51389",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-08-14",
+          "filmUid": "film:30720",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-06-26",
+          "filmUid": "film:51068",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-06-12",
+          "filmUid": "film:45214",
+          "rating": 4,
+          "rewatch": true
+        },
+        {
+          "date": "2026-05-23",
+          "filmUid": "film:404266",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-02",
+          "filmUid": "film:51981",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-04-25",
+          "filmUid": "film:85147",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-04-17",
+          "filmUid": "film:72964",
+          "rating": 4.5,
+          "rewatch": true
+        },
+        {
+          "date": "2026-04-10",
+          "filmUid": "film:11676",
+          "rating": 4.5,
+          "rewatch": true
+        },
+        {
+          "date": "2026-03-13",
+          "filmUid": "film:49810",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-12-05",
+          "filmUid": "film:22802",
+          "rating": 4.5,
+          "rewatch": true
+        },
+        {
+          "date": "2025-11-14",
+          "filmUid": "film:46280",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-31",
+          "filmUid": "film:51347",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-24",
+          "filmUid": "film:134880",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-18",
+          "filmUid": "film:152108",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-27",
+          "filmUid": "film:51782",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-13",
+          "filmUid": "film:253683",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-13",
+          "filmUid": "film:73864",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-30",
+          "filmUid": "film:51620",
+          "rating": 4,
+          "rewatch": true
+        },
+        {
+          "date": "2025-07-25",
+          "filmUid": "film:42459",
+          "rating": 5,
+          "rewatch": true
+        },
+        {
+          "date": "2025-07-05",
+          "filmUid": "film:51717",
+          "rating": 4,
+          "rewatch": true
+        },
+        {
+          "date": "2025-06-29",
+          "filmUid": "film:51656",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-06-13",
+          "filmUid": "film:38374",
+          "rating": 3.5,
+          "rewatch": true
+        },
+        {
+          "date": "2025-05-30",
+          "filmUid": "film:44594",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-23",
+          "filmUid": "film:4549",
+          "rating": 1.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-09",
+          "filmUid": "film:145451",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-04-25",
+          "filmUid": "film:47798",
+          "rating": 1.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-04-11",
+          "filmUid": "film:54348",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-04-04",
+          "filmUid": "film:51914",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-03-21",
+          "filmUid": "film:50653",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-03-15",
+          "filmUid": "film:363460",
+          "rating": 4.5,
+          "rewatch": true
+        },
+        {
+          "date": "2025-03-07",
+          "filmUid": "film:24163",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-03-01",
+          "filmUid": "film:51867",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-02-15",
+          "filmUid": "film:23383",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-02-11",
+          "filmUid": "film:363460",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-02-05",
+          "filmUid": "film:51947",
+          "rating": 5,
+          "rewatch": true
+        },
+        {
+          "date": "2025-01-16",
+          "filmUid": "film:22802",
+          "rating": 4.5,
+          "rewatch": false
+        }
+      ]
+    },
+    "ruielv": {
+      "generatedAt": "2026-11-28T03:38:42.989Z",
+      "diary": [
+        {
+          "date": "2026-11-27",
+          "filmUid": "film:51833",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-20",
+          "filmUid": "film:110671",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-20",
+          "filmUid": "film:31194",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-07",
+          "filmUid": "film:45273",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-07",
+          "filmUid": "film:28195",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-06",
+          "filmUid": "film:1308587",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-10-23",
+          "filmUid": "film:8922",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-25",
+          "filmUid": "film:35421",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-25",
+          "filmUid": "film:41990",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-19",
+          "filmUid": "film:48018",
+          "rating": 5,
+          "rewatch": true
+        },
+        {
+          "date": "2026-09-18",
+          "filmUid": "film:49299",
+          "rating": 2,
+          "rewatch": true
+        },
+        {
+          "date": "2026-09-11",
+          "filmUid": "film:112956",
+          "rating": 5,
+          "rewatch": true
+        },
+        {
+          "date": "2026-08-28",
+          "filmUid": "film:51595",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-08-08",
+          "filmUid": "film:112956",
+          "rating": 5,
+          "rewatch": true
+        },
+        {
+          "date": "2026-07-24",
+          "filmUid": "film:73717",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-07-17",
+          "filmUid": "film:51698",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-07-03",
+          "filmUid": "film:51951",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-06-26",
+          "filmUid": "film:51068",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-22",
+          "filmUid": "film:404266",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-01",
+          "filmUid": "film:51981",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-04-10",
+          "filmUid": "film:11676",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-03-27",
+          "filmUid": "film:449442",
+          "rating": 3.5,
+          "rewatch": true
+        },
+        {
+          "date": "2026-03-13",
+          "filmUid": "film:49810",
+          "rating": 3.5,
+          "rewatch": true
+        },
+        {
+          "date": "2026-03-06",
+          "filmUid": "film:307298",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-12-05",
+          "filmUid": "film:22802",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-11-21",
+          "filmUid": "film:51228",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-11-15",
+          "filmUid": "film:1104348",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-11-07",
+          "filmUid": "film:51347",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-24",
+          "filmUid": "film:134880",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-23",
+          "filmUid": "film:1102673",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-17",
+          "filmUid": "film:152108",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-10",
+          "filmUid": "film:172537",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-05",
+          "filmUid": "film:951277",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-26",
+          "filmUid": "film:51782",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-21",
+          "filmUid": "film:40480",
+          "rating": 2,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-21",
+          "filmUid": "film:37088",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-19",
+          "filmUid": "film:47469",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-12",
+          "filmUid": "film:253683",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-12",
+          "filmUid": "film:73864",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-12",
+          "filmUid": "film:49836",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-29",
+          "filmUid": "film:51620",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-15",
+          "filmUid": "film:868558",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-01",
+          "filmUid": "film:358271",
+          "rating": 4.5,
+          "rewatch": true
+        },
+        {
+          "date": "2025-07-18",
+          "filmUid": "film:51552",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-07-04",
+          "filmUid": "film:51717",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-06-13",
+          "filmUid": "film:38374",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-06-06",
+          "filmUid": "film:48234",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-23",
+          "filmUid": "film:4549",
+          "rating": 2,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-02",
+          "filmUid": "film:46344",
+          "rating": 4.5,
+          "rewatch": true
+        },
+        {
+          "date": "2025-04-25",
+          "filmUid": "film:47798",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-04-11",
+          "filmUid": "film:54348",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-04-04",
+          "filmUid": "film:51914",
+          "rating": 4,
+          "rewatch": false
+        }
+      ]
+    },
+    "unterk": {
+      "generatedAt": "2026-11-28T03:38:54.186Z",
+      "diary": [
+        {
+          "date": "2026-11-20",
+          "filmUid": "film:110671",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-20",
+          "filmUid": "film:31194",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-07",
+          "filmUid": "film:45273",
+          "rating": 1,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-07",
+          "filmUid": "film:28195",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-06",
+          "filmUid": "film:1308587",
+          "rating": 2,
+          "rewatch": false
+        },
+        {
+          "date": "2026-10-23",
+          "filmUid": "film:8922",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-10-02",
+          "filmUid": "film:309555",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-18",
+          "filmUid": "film:49299",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-08-07",
+          "filmUid": "film:18627",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-07-31",
+          "filmUid": "film:42942",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-07-24",
+          "filmUid": "film:73717",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-07-03",
+          "filmUid": "film:51951",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-06-26",
+          "filmUid": "film:51068",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-06-12",
+          "filmUid": "film:45214",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-06-05",
+          "filmUid": "film:460830",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-29",
+          "filmUid": "film:59711",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-22",
+          "filmUid": "film:404266",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-15",
+          "filmUid": "film:45907",
+          "rating": 4.5,
+          "rewatch": true
+        },
+        {
+          "date": "2026-05-08",
+          "filmUid": "film:51155",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-01",
+          "filmUid": "film:51981",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-03-27",
+          "filmUid": "film:449442",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-03-20",
+          "filmUid": "film:213878",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-03-13",
+          "filmUid": "film:49810",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-03-06",
+          "filmUid": "film:307298",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-01-17",
+          "filmUid": "film:1104348",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-12-05",
+          "filmUid": "film:22802",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-11-28",
+          "filmUid": "film:44900",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-31",
+          "filmUid": "film:51347",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-17",
+          "filmUid": "film:152108",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-28",
+          "filmUid": "film:15076",
+          "rating": 1.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-28",
+          "filmUid": "film:15077",
+          "rating": 2,
+          "rewatch": true
+        },
+        {
+          "date": "2025-09-26",
+          "filmUid": "film:51782",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-21",
+          "filmUid": "film:37088",
+          "rating": 2,
+          "rewatch": true
+        },
+        {
+          "date": "2025-09-21",
+          "filmUid": "film:40480",
+          "rating": 1.5,
+          "rewatch": true
+        },
+        {
+          "date": "2025-09-19",
+          "filmUid": "film:47469",
+          "rating": 2.5,
+          "rewatch": true
+        },
+        {
+          "date": "2025-09-12",
+          "filmUid": "film:253683",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-12",
+          "filmUid": "film:73864",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-12",
+          "filmUid": "film:49836",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-22",
+          "filmUid": "film:51947",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-15",
+          "filmUid": "film:868558",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-01",
+          "filmUid": "film:358271",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-07-25",
+          "filmUid": "film:42459",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-07-18",
+          "filmUid": "film:51552",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-07-11",
+          "filmUid": "film:241430",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-06-13",
+          "filmUid": "film:38374",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-06-06",
+          "filmUid": "film:48234",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-30",
+          "filmUid": "film:44594",
+          "rating": 4,
+          "rewatch": true
+        },
+        {
+          "date": "2025-05-23",
+          "filmUid": "film:4549",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-16",
+          "filmUid": "film:51837",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-09",
+          "filmUid": "film:145451",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-02",
+          "filmUid": "film:46344",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-02",
+          "filmUid": "film:327909",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-04-25",
+          "filmUid": "film:47798",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-04-04",
+          "filmUid": "film:51914",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-03-28",
+          "filmUid": "film:51483",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-03-21",
+          "filmUid": "film:50653",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-03-14",
+          "filmUid": "film:363460",
+          "rating": 4,
+          "rewatch": false
+        }
+      ]
+    },
+    "gabimac_": {
+      "generatedAt": "2026-11-28T03:39:10.413Z",
+      "diary": [
+        {
+          "date": "2026-11-27",
+          "filmUid": "film:51833",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-15",
+          "filmUid": "film:28195",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-07",
+          "filmUid": "film:1308587",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-06",
+          "filmUid": "film:45273",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-10-03",
+          "filmUid": "film:309555",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-27",
+          "filmUid": "film:35421",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-27",
+          "filmUid": "film:41990",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-18",
+          "filmUid": "film:49299",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-08-15",
+          "filmUid": "film:18627",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-08-02",
+          "filmUid": "film:42942",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-07-24",
+          "filmUid": "film:73717",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-07-03",
+          "filmUid": "film:51951",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-07-03",
+          "filmUid": "film:51068",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-06-20",
+          "filmUid": "film:460830",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-06-12",
+          "filmUid": "film:45214",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-30",
+          "filmUid": "film:51620",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-15",
+          "filmUid": "film:45907",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-03",
+          "filmUid": "film:59711",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-03",
+          "filmUid": "film:51981",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-03",
+          "filmUid": "film:85147",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-04-24",
+          "filmUid": "film:72964",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-04-05",
+          "filmUid": "film:51522",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-03-22",
+          "filmUid": "film:951277",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-03-22",
+          "filmUid": "film:213878",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-03-14",
+          "filmUid": "film:49810",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-03-09",
+          "filmUid": "film:307298",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-02-23",
+          "filmUid": "film:47012",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-02-14",
+          "filmUid": "film:51664",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-01-31",
+          "filmUid": "film:51570",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-01-23",
+          "filmUid": "film:19619",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2026-01-17",
+          "filmUid": "film:53574",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-12-06",
+          "filmUid": "film:22802",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-11-22",
+          "filmUid": "film:51228",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-11-18",
+          "filmUid": "film:1104348",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-11-15",
+          "filmUid": "film:46280",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-31",
+          "filmUid": "film:51347",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-25",
+          "filmUid": "film:134880",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-28",
+          "filmUid": "film:15076",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-28",
+          "filmUid": "film:15077",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-28",
+          "filmUid": "film:51782",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-13",
+          "filmUid": "film:49836",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-13",
+          "filmUid": "film:73864",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-13",
+          "filmUid": "film:253683",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-22",
+          "filmUid": "film:51947",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-16",
+          "filmUid": "film:11676",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-15",
+          "filmUid": "film:868558",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-08",
+          "filmUid": "film:48030",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-07-28",
+          "filmUid": "film:42459",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-07-18",
+          "filmUid": "film:51552",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-07-11",
+          "filmUid": "film:241430",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-06-29",
+          "filmUid": "film:51656",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-06-13",
+          "filmUid": "film:38374",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-06-06",
+          "filmUid": "film:48234",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-31",
+          "filmUid": "film:44594",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-18",
+          "filmUid": "film:444600",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-16",
+          "filmUid": "film:51837",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-09",
+          "filmUid": "film:145451",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-02",
+          "filmUid": "film:46344",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-02",
+          "filmUid": "film:327909",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-04-27",
+          "filmUid": "film:51171",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-04-25",
+          "filmUid": "film:47798",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-04-04",
+          "filmUid": "film:51914",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-04-03",
+          "filmUid": "film:43015",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-03-28",
+          "filmUid": "film:51483",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-03-21",
+          "filmUid": "film:50653",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-03-14",
+          "filmUid": "film:363460",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-02-28",
+          "filmUid": "film:51867",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-01-17",
+          "filmUid": "film:51184",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-01-02",
+          "filmUid": "film:24163",
+          "rating": null,
+          "rewatch": false
+        }
+      ]
+    },
+    "Arjuna196": {
+      "generatedAt": "2026-11-28T03:39:33.171Z",
+      "diary": [
+        {
+          "date": "2026-11-12",
+          "filmUid": "film:46280",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-06",
+          "filmUid": "film:45273",
+          "rating": 1,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-06",
+          "filmUid": "film:28195",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-06",
+          "filmUid": "film:1308587",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-03-27",
+          "filmUid": "film:449442",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-03-18",
+          "filmUid": "film:951277",
+          "rating": 4.5,
+          "rewatch": true
+        },
+        {
+          "date": "2026-03-12",
+          "filmUid": "film:1104348",
+          "rating": 4,
+          "rewatch": true
+        },
+        {
+          "date": "2025-11-15",
+          "filmUid": "film:1104348",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-23",
+          "filmUid": "film:1102673",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-10",
+          "filmUid": "film:172537",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-06",
+          "filmUid": "film:951277",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-28",
+          "filmUid": "film:15076",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-28",
+          "filmUid": "film:15077",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-26",
+          "filmUid": "film:51782",
+          "rating": 3.5,
+          "rewatch": true
+        },
+        {
+          "date": "2025-09-21",
+          "filmUid": "film:37088",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-21",
+          "filmUid": "film:40480",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-19",
+          "filmUid": "film:47469",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-12",
+          "filmUid": "film:49836",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-08",
+          "filmUid": "film:48030",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-07-25",
+          "filmUid": "film:42459",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-07-18",
+          "filmUid": "film:51552",
+          "rating": 4,
+          "rewatch": true
+        },
+        {
+          "date": "2025-07-11",
+          "filmUid": "film:241430",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-07-04",
+          "filmUid": "film:51717",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-06-29",
+          "filmUid": "film:51656",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-06-15",
+          "filmUid": "film:38374",
+          "rating": null,
+          "rewatch": false
+        },
+        {
+          "date": "2025-06-06",
+          "filmUid": "film:48234",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-23",
+          "filmUid": "film:4549",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-02",
+          "filmUid": "film:46344",
+          "rating": 4.5,
+          "rewatch": true
+        },
+        {
+          "date": "2025-05-02",
+          "filmUid": "film:327909",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-04-27",
+          "filmUid": "film:51171",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-04-25",
+          "filmUid": "film:47798",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-03-21",
+          "filmUid": "film:50653",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-03-14",
+          "filmUid": "film:363460",
+          "rating": 4.5,
+          "rewatch": false
+        }
+      ]
+    },
+    "PrinceOfUnivers": {
+      "generatedAt": "2026-11-28T03:39:48.976Z",
+      "diary": [
+        {
+          "date": "2026-11-27",
+          "filmUid": "film:51833",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-20",
+          "filmUid": "film:110671",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-20",
+          "filmUid": "film:31194",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-06",
+          "filmUid": "film:1308587",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-10-30",
+          "filmUid": "film:310401",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-10-23",
+          "filmUid": "film:8922",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-10-16",
+          "filmUid": "film:8718",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-10-09",
+          "filmUid": "film:23383",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-10-02",
+          "filmUid": "film:309555",
+          "rating": 1.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-27",
+          "filmUid": "film:35421",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-25",
+          "filmUid": "film:41990",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-19",
+          "filmUid": "film:48018",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-11",
+          "filmUid": "film:112956",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-08-29",
+          "filmUid": "film:51595",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-08-21",
+          "filmUid": "film:51389",
+          "rating": 5,
+          "rewatch": true
+        },
+        {
+          "date": "2026-08-14",
+          "filmUid": "film:30720",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-08-07",
+          "filmUid": "film:18627",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-08-01",
+          "filmUid": "film:42942",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-07-24",
+          "filmUid": "film:73717",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-07-23",
+          "filmUid": "film:51389",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-07-18",
+          "filmUid": "film:51698",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-07-03",
+          "filmUid": "film:51951",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-06-26",
+          "filmUid": "film:51068",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-06-12",
+          "filmUid": "film:45214",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-06-05",
+          "filmUid": "film:460830",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-29",
+          "filmUid": "film:59711",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-22",
+          "filmUid": "film:404266",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-19",
+          "filmUid": "film:51171",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-16",
+          "filmUid": "film:45907",
+          "rating": null,
+          "rewatch": true
+        },
+        {
+          "date": "2026-05-10",
+          "filmUid": "film:49299",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-05-01",
+          "filmUid": "film:51981",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-04-24",
+          "filmUid": "film:85147",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-04-18",
+          "filmUid": "film:11676",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-04-05",
+          "filmUid": "film:51522",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-03-20",
+          "filmUid": "film:213878",
+          "rating": 4,
+          "rewatch": true
+        },
+        {
+          "date": "2026-03-17",
+          "filmUid": "film:51782",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-03-14",
+          "filmUid": "film:49810",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-03-11",
+          "filmUid": "film:307298",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-03-01",
+          "filmUid": "film:330810",
+          "rating": 4,
+          "rewatch": true
+        },
+        {
+          "date": "2026-02-20",
+          "filmUid": "film:47012",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-02-13",
+          "filmUid": "film:51664",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-02-08",
+          "filmUid": "film:43015",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-01-31",
+          "filmUid": "film:51570",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-01-25",
+          "filmUid": "film:951277",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-01-23",
+          "filmUid": "film:19619",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-12-14",
+          "filmUid": "film:363460",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-12-05",
+          "filmUid": "film:22802",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-11-28",
+          "filmUid": "film:44900",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-11-21",
+          "filmUid": "film:51228",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-11-15",
+          "filmUid": "film:1104348",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-31",
+          "filmUid": "film:51347",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-24",
+          "filmUid": "film:134880",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-23",
+          "filmUid": "film:1102673",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-17",
+          "filmUid": "film:152108",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-10",
+          "filmUid": "film:172537",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-20",
+          "filmUid": "film:47469",
+          "rating": 2,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-12",
+          "filmUid": "film:49836",
+          "rating": 2,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-12",
+          "filmUid": "film:253683",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-12",
+          "filmUid": "film:73864",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-29",
+          "filmUid": "film:51620",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-22",
+          "filmUid": "film:51947",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-15",
+          "filmUid": "film:868558",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-01",
+          "filmUid": "film:358271",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-07-25",
+          "filmUid": "film:42459",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-07-18",
+          "filmUid": "film:51552",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-07-11",
+          "filmUid": "film:241430",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-03-29",
+          "filmUid": "film:330810",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-02-04",
+          "filmUid": "film:145451",
+          "rating": 4,
+          "rewatch": false
+        }
+      ]
+    },
+    "zade": {
+      "generatedAt": "2026-11-28T03:40:11.388Z",
+      "diary": [
+        {
+          "date": "2026-11-27",
+          "filmUid": "film:51833",
+          "rating": 0.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-20",
+          "filmUid": "film:110671",
+          "rating": 1,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-20",
+          "filmUid": "film:31194",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-07",
+          "filmUid": "film:45273",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-11-06",
+          "filmUid": "film:1308587",
+          "rating": 2,
+          "rewatch": false
+        },
+        {
+          "date": "2026-10-30",
+          "filmUid": "film:310401",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-10-10",
+          "filmUid": "film:23383",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-10-02",
+          "filmUid": "film:309555",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-25",
+          "filmUid": "film:35421",
+          "rating": 1,
+          "rewatch": true
+        },
+        {
+          "date": "2026-09-25",
+          "filmUid": "film:41990",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-18",
+          "filmUid": "film:49299",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-09-11",
+          "filmUid": "film:112956",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-08-21",
+          "filmUid": "film:51389",
+          "rating": 2,
+          "rewatch": false
+        },
+        {
+          "date": "2026-08-16",
+          "filmUid": "film:35421",
+          "rating": 0.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-08-14",
+          "filmUid": "film:30720",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-08-10",
+          "filmUid": "film:51155",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2026-07-24",
+          "filmUid": "film:73717",
+          "rating": 2,
+          "rewatch": false
+        },
+        {
+          "date": "2026-04-22",
+          "filmUid": "film:15076",
+          "rating": 2,
+          "rewatch": false
+        },
+        {
+          "date": "2026-03-07",
+          "filmUid": "film:330810",
+          "rating": 2.5,
+          "rewatch": false
+        },
+        {
+          "date": "2026-02-20",
+          "filmUid": "film:47012",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2026-01-17",
+          "filmUid": "film:51947",
+          "rating": 3,
+          "rewatch": true
+        },
+        {
+          "date": "2025-12-05",
+          "filmUid": "film:22802",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-12-02",
+          "filmUid": "film:51552",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-11-21",
+          "filmUid": "film:51228",
+          "rating": 1,
+          "rewatch": false
+        },
+        {
+          "date": "2025-11-16",
+          "filmUid": "film:1104348",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-31",
+          "filmUid": "film:51347",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-17",
+          "filmUid": "film:152108",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-10-02",
+          "filmUid": "film:951277",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-29",
+          "filmUid": "film:15077",
+          "rating": 1.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-21",
+          "filmUid": "film:37088",
+          "rating": 2,
+          "rewatch": false
+        },
+        {
+          "date": "2025-09-21",
+          "filmUid": "film:40480",
+          "rating": 3,
+          "rewatch": true
+        },
+        {
+          "date": "2025-09-14",
+          "filmUid": "film:40480",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-15",
+          "filmUid": "film:868558",
+          "rating": 4,
+          "rewatch": true
+        },
+        {
+          "date": "2025-08-15",
+          "filmUid": "film:51483",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-10",
+          "filmUid": "film:48234",
+          "rating": 4.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-10",
+          "filmUid": "film:51951",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-08-01",
+          "filmUid": "film:358271",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-07-25",
+          "filmUid": "film:42459",
+          "rating": 1.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-07-12",
+          "filmUid": "film:327909",
+          "rating": 5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-07-11",
+          "filmUid": "film:241430",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-07-04",
+          "filmUid": "film:51717",
+          "rating": 2,
+          "rewatch": false
+        },
+        {
+          "date": "2025-06-13",
+          "filmUid": "film:38374",
+          "rating": 0.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-30",
+          "filmUid": "film:44594",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-30",
+          "filmUid": "film:172537",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-23",
+          "filmUid": "film:4549",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-05-01",
+          "filmUid": "film:444600",
+          "rating": 4,
+          "rewatch": false
+        },
+        {
+          "date": "2025-04-25",
+          "filmUid": "film:47798",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-04-04",
+          "filmUid": "film:51914",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-03-14",
+          "filmUid": "film:363460",
+          "rating": 3.5,
+          "rewatch": false
+        },
+        {
+          "date": "2025-02-28",
+          "filmUid": "film:51867",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-01-20",
+          "filmUid": "film:49810",
+          "rating": 3,
+          "rewatch": false
+        },
+        {
+          "date": "2025-01-17",
+          "filmUid": "film:51184",
+          "rating": 2.5,
+          "rewatch": false
+        }
+      ]
+    }
+  }
+}

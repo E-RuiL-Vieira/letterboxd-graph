@@ -1,0 +1,89 @@
+name: Clube preview
+on:
+  push:
+    branches: [feat/clube-dashboard]
+    paths:
+      - 'site/**'
+      - 'scripts/**'
+      - 'src/clube/**'
+      - 'data/clube/**'
+      - '.github/workflows/clube-preview.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: clube-preview-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.12'
+      - run: npm ci --ignore-scripts
+      - run: npx puppeteer browsers install chrome
+      - run: npm run test:clube
+      - run: node scripts/analyze-clube.mjs
+      - run: node scripts/statistics-clube.mjs
+      - run: npm run build:site
+      - name: Package isolated dashboard
+        run: |
+          mkdir -p clube-preview
+          cp _site/clube.html clube-preview/index.html
+          sed -i 's|href="index.html"|href="../"|' clube-preview/index.html
+          cp _site/clube-wrapped.html _site/clube-wrapped.js _site/clube-wrapped.mjs _site/clube-member.html _site/clube-member.js _site/clube-member.mjs _site/clube.html _site/clube.js _site/clube-analytics.mjs _site/clube-world.mjs _site/clube-posters.mjs _site/clube-people.mjs _site/clube-statistics.js _site/clube.css _site/styles.css _site/favicon.svg clube-preview/
+          cp -r _site/fonts _site/clube-data clube-preview/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clube-preview
+          path: clube-preview/
+          retention-days: 14
+          if-no-files-found: error
+      - name: Browser validation
+        run: node scripts/test-clube-browser.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: clube-preview-screenshots
+          path: preview-screenshots/
+          retention-days: 14
+          if-no-files-found: warn
+
+  publish:
+    needs: preview
+    if: github.ref == 'refs/heads/feat/clube-dashboard'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}clube-preview/
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22.12'
+      - run: npm ci --ignore-scripts
+      - uses: actions/configure-pages@v5
+        id: pages
+      - name: Build unchanged production site
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+        run: node scripts/build-site.mjs
+      - uses: actions/download-artifact@v4
+        with:
+          name: clube-preview
+          path: _site/clube-preview
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
+        id: deployment

@@ -31,6 +31,9 @@ jobs:
           python3 -m pip install --upgrade pip
           python3 -m pip install curl_cffi==0.14.0
 
+      - name: Run tests
+        run: npm test
+
       - name: Collect members
         id: collect
         shell: bash
@@ -38,16 +41,10 @@ jobs:
           set -uo pipefail
           mkdir -p images/members
 
-          users=(
-            pzv
-            foxdie_
-            ruielv
-            unterk
-            gabimac_
-            Arjuna196
-            PrinceOfUnivers
-            zade
-          )
+          if ! member_list=$(node scripts/read-clube-members.mjs); then
+            exit 1
+          fi
+          mapfile -t users <<< "$member_list"
 
           failed=()
 
@@ -66,21 +63,33 @@ jobs:
 
           echo "failed_users=${failed[*]}" >> "$GITHUB_OUTPUT"
 
-      - name: Commit datasets
-        if: always()
-        shell: bash
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add images/members/
-          if ! git diff --staged --quiet; then
-            git commit -m "Collect Clube do Filme datasets"
-            git push
-          fi
-
       - name: Check collection results
         if: steps.collect.outputs.failed_users != ''
         run: |
           echo "Failed profiles: ${{ steps.collect.outputs.failed_users }}"
           exit 1
-          
+
+      - name: Collect season lists
+        run: npm run clube:collect-lists
+
+      - name: Analyze participation
+        run: npm run clube:analyze
+
+      - name: Enrich film metadata
+        env:
+          TMDB_API_READ_ACCESS_TOKEN: ${{ secrets.TMDB_API_READ_ACCESS_TOKEN }}
+        run: npm run clube:enrich
+
+      - name: Analyze club statistics
+        run: node scripts/statistics-clube.mjs
+
+      - name: Commit datasets
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add images/members/ data/clube/
+          if ! git diff --staged --quiet; then
+            git commit -m "Collect Clube do Filme datasets"
+            git push
+          fi

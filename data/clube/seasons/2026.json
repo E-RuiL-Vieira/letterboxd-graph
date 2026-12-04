@@ -1,0 +1,435 @@
+{
+  "schemaVersion": 1,
+  "year": 2026,
+  "sourceUrl": "https://letterboxd.com/foxdie_/list/clube-do-filme-wrapped-2026/detail/",
+  "sourceType": "saved-html",
+  "collectedAt": null,
+  "importedOn": "2026-12-01",
+  "reportedCount": 47,
+  "duplicateCount": 0,
+  "films": [
+    {
+      "position": 1,
+      "title": "Black God, White Devil",
+      "year": 1964,
+      "filmUid": "film:53574",
+      "lid": "2fmY",
+      "slug": "black-god-white-devil",
+      "url": "https://letterboxd.com/film/black-god-white-devil/"
+    },
+    {
+      "position": 2,
+      "title": "Rubber",
+      "year": 2010,
+      "filmUid": "film:19619",
+      "lid": "P2m",
+      "slug": "rubber",
+      "url": "https://letterboxd.com/film/rubber/"
+    },
+    {
+      "position": 3,
+      "title": "Rashomon",
+      "year": 1950,
+      "filmUid": "film:51570",
+      "lid": "2a9K",
+      "slug": "rashomon",
+      "url": "https://letterboxd.com/film/rashomon/"
+    },
+    {
+      "position": 4,
+      "title": "Harakiri",
+      "year": 1962,
+      "filmUid": "film:43015",
+      "lid": "1NTU",
+      "slug": "harakiri",
+      "url": "https://letterboxd.com/film/harakiri/"
+    },
+    {
+      "position": 5,
+      "title": "Cube",
+      "year": 1997,
+      "filmUid": "film:51664",
+      "lid": "2aoU",
+      "slug": "cube",
+      "url": "https://letterboxd.com/film/cube/"
+    },
+    {
+      "position": 6,
+      "title": "Christiane F.",
+      "year": 1981,
+      "filmUid": "film:47012",
+      "lid": "1YiA",
+      "slug": "christiane-f",
+      "url": "https://letterboxd.com/film/christiane-f/"
+    },
+    {
+      "position": 7,
+      "title": "Under the Silver Lake",
+      "year": 2018,
+      "filmUid": "film:330810",
+      "lid": "dSAs",
+      "slug": "under-the-silver-lake",
+      "url": "https://letterboxd.com/film/under-the-silver-lake/"
+    },
+    {
+      "position": 8,
+      "title": "The Disaster Artist",
+      "year": 2017,
+      "filmUid": "film:307298",
+      "lid": "cTqc",
+      "slug": "the-disaster-artist",
+      "url": "https://letterboxd.com/film/the-disaster-artist/"
+    },
+    {
+      "position": 9,
+      "title": "Battle Royale",
+      "year": 2000,
+      "filmUid": "film:49810",
+      "lid": "25zS",
+      "slug": "battle-royale",
+      "url": "https://letterboxd.com/film/battle-royale/"
+    },
+    {
+      "position": 10,
+      "title": "Necropolis Symphony",
+      "year": 2014,
+      "filmUid": "film:213878",
+      "lid": "8Yos",
+      "slug": "necropolis-symphony",
+      "url": "https://letterboxd.com/film/necropolis-symphony/"
+    },
+    {
+      "position": 11,
+      "title": "Bodies Bodies Bodies",
+      "year": 2022,
+      "filmUid": "film:449442",
+      "lid": "iRcE",
+      "slug": "bodies-bodies-bodies",
+      "url": "https://letterboxd.com/film/bodies-bodies-bodies/"
+    },
+    {
+      "position": 12,
+      "title": "Sunset Boulevard",
+      "year": 1950,
+      "filmUid": "film:51522",
+      "lid": "2a20",
+      "slug": "sunset-boulevard",
+      "url": "https://letterboxd.com/film/sunset-boulevard/"
+    },
+    {
+      "position": 13,
+      "title": "Wax, or The Discovery of Television Among the Bees",
+      "year": 1991,
+      "filmUid": "film:11676",
+      "lid": "une",
+      "slug": "wax-or-the-discovery-of-television-among-the-bees",
+      "url": "https://letterboxd.com/film/wax-or-the-discovery-of-television-among-the-bees/"
+    },
+    {
+      "position": 14,
+      "title": "Twenty Years Later",
+      "year": 1984,
+      "filmUid": "film:72964",
+      "lid": "33Oo",
+      "slug": "twenty-years-later",
+      "url": "https://letterboxd.com/film/twenty-years-later/"
+    },
+    {
+      "position": 15,
+      "title": "How Tasty Was My Little Frenchman",
+      "year": 1971,
+      "filmUid": "film:85147",
+      "lid": "3zvo",
+      "slug": "how-tasty-was-my-little-frenchman",
+      "url": "https://letterboxd.com/film/how-tasty-was-my-little-frenchman/"
+    },
+    {
+      "position": 16,
+      "title": "Brazil",
+      "year": 1985,
+      "filmUid": "film:51981",
+      "lid": "2be2",
+      "slug": "brazil",
+      "url": "https://letterboxd.com/film/brazil/"
+    },
+    {
+      "position": 17,
+      "title": "The Thing",
+      "year": 1982,
+      "filmUid": "film:51155",
+      "lid": "294O",
+      "slug": "the-thing",
+      "url": "https://letterboxd.com/film/the-thing/"
+    },
+    {
+      "position": 18,
+      "title": "Little Shop of Horrors",
+      "year": 1986,
+      "filmUid": "film:45907",
+      "lid": "1Vqm",
+      "slug": "little-shop-of-horrors",
+      "url": "https://letterboxd.com/film/little-shop-of-horrors/"
+    },
+    {
+      "position": 19,
+      "title": "Uncut Gems",
+      "year": 2019,
+      "filmUid": "film:404266",
+      "lid": "gXGc",
+      "slug": "uncut-gems",
+      "url": "https://letterboxd.com/film/uncut-gems/"
+    },
+    {
+      "position": 20,
+      "title": "The Man from the Future",
+      "year": 2011,
+      "filmUid": "film:59711",
+      "lid": "2vkO",
+      "slug": "the-man-from-the-future",
+      "url": "https://letterboxd.com/film/the-man-from-the-future/"
+    },
+    {
+      "position": 21,
+      "title": "Portrait of a Lady on Fire",
+      "year": 2019,
+      "filmUid": "film:460830",
+      "lid": "jkPq",
+      "slug": "portrait-of-a-lady-on-fire",
+      "url": "https://letterboxd.com/film/portrait-of-a-lady-on-fire/"
+    },
+    {
+      "position": 22,
+      "title": "Tropical Malady",
+      "year": 2004,
+      "filmUid": "film:45214",
+      "lid": "1TCA",
+      "slug": "tropical-malady",
+      "url": "https://letterboxd.com/film/tropical-malady/"
+    },
+    {
+      "position": 23,
+      "title": "Y Tu Mamá También",
+      "year": 2001,
+      "filmUid": "film:51068",
+      "lid": "28QM",
+      "slug": "y-tu-mama-tambien",
+      "url": "https://letterboxd.com/film/y-tu-mama-tambien/"
+    },
+    {
+      "position": 24,
+      "title": "All About My Mother",
+      "year": 1999,
+      "filmUid": "film:51951",
+      "lid": "2b9c",
+      "slug": "all-about-my-mother",
+      "url": "https://letterboxd.com/film/all-about-my-mother/"
+    },
+    {
+      "position": 25,
+      "title": "A Fistful of Dollars",
+      "year": 1964,
+      "filmUid": "film:51698",
+      "lid": "2auo",
+      "slug": "a-fistful-of-dollars",
+      "url": "https://letterboxd.com/film/a-fistful-of-dollars/"
+    },
+    {
+      "position": 26,
+      "title": "Sambizanga",
+      "year": 1972,
+      "filmUid": "film:73717",
+      "lid": "35LQ",
+      "slug": "sambizanga",
+      "url": "https://letterboxd.com/film/sambizanga/"
+    },
+    {
+      "position": 27,
+      "title": "Beau Travail",
+      "year": 1999,
+      "filmUid": "film:42942",
+      "lid": "1NI8",
+      "slug": "beau-travail",
+      "url": "https://letterboxd.com/film/beau-travail/"
+    },
+    {
+      "position": 28,
+      "title": "Incendies",
+      "year": 2010,
+      "filmUid": "film:18627",
+      "lid": "Msm",
+      "slug": "incendies",
+      "url": "https://letterboxd.com/film/incendies/"
+    },
+    {
+      "position": 29,
+      "title": "I Am Cuba",
+      "year": 1964,
+      "filmUid": "film:30720",
+      "lid": "1hUQ",
+      "slug": "i-am-cuba",
+      "url": "https://letterboxd.com/film/i-am-cuba/"
+    },
+    {
+      "position": 30,
+      "title": "Braindead",
+      "year": 1992,
+      "filmUid": "film:51389",
+      "lid": "29Gy",
+      "slug": "braindead-1992",
+      "url": "https://letterboxd.com/film/braindead-1992/"
+    },
+    {
+      "position": 31,
+      "title": "Ed Wood",
+      "year": 1994,
+      "filmUid": "film:51595",
+      "lid": "2adM",
+      "slug": "ed-wood",
+      "url": "https://letterboxd.com/film/ed-wood/"
+    },
+    {
+      "position": 32,
+      "title": "The Tale of The Princess Kaguya",
+      "year": 2013,
+      "filmUid": "film:112956",
+      "lid": "4JQI",
+      "slug": "the-tale-of-the-princess-kaguya",
+      "url": "https://letterboxd.com/film/the-tale-of-the-princess-kaguya/"
+    },
+    {
+      "position": 33,
+      "title": "Friday the 13th",
+      "year": 1980,
+      "filmUid": "film:49299",
+      "lid": "24fs",
+      "slug": "friday-the-13th",
+      "url": "https://letterboxd.com/film/friday-the-13th/"
+    },
+    {
+      "position": 34,
+      "title": "Speed Racer",
+      "year": 2008,
+      "filmUid": "film:48018",
+      "lid": "20UQ",
+      "slug": "speed-racer",
+      "url": "https://letterboxd.com/film/speed-racer/"
+    },
+    {
+      "position": 35,
+      "title": "The Color of Pomegranates",
+      "year": 1969,
+      "filmUid": "film:35421",
+      "lid": "1u94",
+      "slug": "the-color-of-pomegranates",
+      "url": "https://letterboxd.com/film/the-color-of-pomegranates/"
+    },
+    {
+      "position": 36,
+      "title": "Angel's Egg",
+      "year": 1985,
+      "filmUid": "film:41990",
+      "lid": "1LeA",
+      "slug": "angels-egg",
+      "url": "https://letterboxd.com/film/angels-egg/"
+    },
+    {
+      "position": 37,
+      "title": "The Love Witch",
+      "year": 2016,
+      "filmUid": "film:309555",
+      "lid": "cZie",
+      "slug": "the-love-witch",
+      "url": "https://letterboxd.com/film/the-love-witch/"
+    },
+    {
+      "position": 38,
+      "title": "3 Women",
+      "year": 1977,
+      "filmUid": "film:23383",
+      "lid": "YPs",
+      "slug": "3-women",
+      "url": "https://letterboxd.com/film/3-women/"
+    },
+    {
+      "position": 39,
+      "title": "The House with Laughing Windows",
+      "year": 1976,
+      "filmUid": "film:8718",
+      "lid": "mG8",
+      "slug": "the-house-with-laughing-windows",
+      "url": "https://letterboxd.com/film/the-house-with-laughing-windows/"
+    },
+    {
+      "position": 40,
+      "title": "Viy",
+      "year": 1967,
+      "filmUid": "film:8922",
+      "lid": "nd2",
+      "slug": "viy",
+      "url": "https://letterboxd.com/film/viy/"
+    },
+    {
+      "position": 41,
+      "title": "Under the Shadow",
+      "year": 2016,
+      "filmUid": "film:310401",
+      "lid": "d1uG",
+      "slug": "under-the-shadow",
+      "url": "https://letterboxd.com/film/under-the-shadow/"
+    },
+    {
+      "position": 42,
+      "title": "Hokum",
+      "year": 2026,
+      "filmUid": "film:1308587",
+      "lid": "SUeq",
+      "slug": "hokum",
+      "url": "https://letterboxd.com/film/hokum/"
+    },
+    {
+      "position": 43,
+      "title": "Cure",
+      "year": 1997,
+      "filmUid": "film:28195",
+      "lid": "1blA",
+      "slug": "cure",
+      "url": "https://letterboxd.com/film/cure/"
+    },
+    {
+      "position": 44,
+      "title": "Jason X",
+      "year": 2001,
+      "filmUid": "film:45273",
+      "lid": "1TM6",
+      "slug": "jason-x",
+      "url": "https://letterboxd.com/film/jason-x/"
+    },
+    {
+      "position": 45,
+      "title": "Eyes Without a Face",
+      "year": 1960,
+      "filmUid": "film:31194",
+      "lid": "1j9i",
+      "slug": "eyes-without-a-face",
+      "url": "https://letterboxd.com/film/eyes-without-a-face/"
+    },
+    {
+      "position": 46,
+      "title": "Rio, 100 Degrees F°",
+      "year": 1955,
+      "filmUid": "film:110671",
+      "lid": "4DUa",
+      "slug": "rio-100-degrees-f",
+      "url": "https://letterboxd.com/film/rio-100-degrees-f/"
+    },
+    {
+      "position": 47,
+      "title": "Rebecca",
+      "year": 1940,
+      "filmUid": "film:51833",
+      "lid": "2aQa",
+      "slug": "rebecca",
+      "url": "https://letterboxd.com/film/rebecca/"
+    }
+  ]
+}

@@ -174,6 +174,10 @@ function hasExpectedPageContent(html, url) {
     return hasExpectedDiaryPageContent(html);
   }
 
+  if (/^https:\/\/letterboxd\.com\/[^/]+\/list\//i.test(url)) {
+    return /letterboxd:list/i.test(html) && /data-list-index\s*=/i.test(html);
+  }
+
   const isProfileRoute = /^https:\/\/letterboxd\.com\/[^/]+\/?$/.test(url);
   if (isProfileRoute) {
     return /person-display-name|profile-avatar|profile-header/i.test(html);
@@ -1059,4 +1063,10 @@ export async function imageToBase64(url) {
     console.warn(`Error converting ${url} to Base64: ${error}`);
     return null;
   }
+}
+
+// Lists reuse the same transport and page validation as the existing scraper.
+export async function fetchListPage(url) {
+  if (!/^https:\/\/letterboxd\.com\/[^/]+\/list\//i.test(url)) throw new Error('Invalid list URL');
+  return fetchPage(url);
 }

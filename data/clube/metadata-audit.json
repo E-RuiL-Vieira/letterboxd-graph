@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "sourceCacheGeneratedAt": "2026-12-02T01:11:50.864Z",
+  "total": 2096,
+  "matched": 1809,
+  "creditsFetched": 1809,
+  "posterAvailable": 1803,
+  "fieldCoverage": {
+    "cast": 1780,
+    "actors": 1753,
+    "actresses": 1727,
+    "crew": 1804,
+    "directors": 1777,
+    "writers": 1757,
+    "cinematographers": 1648,
+    "editors": 1709,
+    "producers": 1741,
+    "composers": 1524,
+    "all": 1807
+  },
+  "uniquePeople": 151056,
+  "cacheBytes": 30366506,
+  "catalogBytes": 11493103,
+  "genderUnknownOrConflicting": 71272
+}

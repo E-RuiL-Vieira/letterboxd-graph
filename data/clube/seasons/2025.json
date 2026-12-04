@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 1,
+  "year": 2025,
+  "sourceUrl": "https://letterboxd.com/gabimac_/list/filmes-clube-do-filme-2025/detail/",
+  "sourceType": "saved-html",
+  "collectedAt": null,
+  "importedOn": "2026-12-01",
+  "reportedCount": 51,
+  "duplicateCount": 0,
+  "films": [
+    {
+      "position": 1,
+      "title": "Eraserhead",
+      "year": 1977,
+      "filmUid": "film:51184",
+      "lid": "299u",
+      "slug": "eraserhead",
+      "url": "https://letterboxd.com/film/eraserhead/"
+    },
+    {
+      "position": 2,
+      "title": "Jojo Rabbit",
+      "year": 2019,
+      "filmUid": "film:444600",
+      "lid": "iEBG",
+      "slug": "jojo-rabbit",
+      "url": "https://letterboxd.com/film/jojo-rabbit/"
+    },
+    {
+      "position": 3,
+      "title": "A Clockwork Orange",
+      "year": 1971,
+      "filmUid": "film:51867",
+      "lid": "2aVE",
+      "slug": "a-clockwork-orange",
+      "url": "https://letterboxd.com/film/a-clockwork-orange/"
+    },
+    {
+      "position": 4,
+      "title": "The Man Who Copied",
+      "year": 2003,
+      "filmUid": "film:24163",
+      "lid": "10Rg",
+      "slug": "the-man-who-copied",
+      "url": "https://letterboxd.com/film/the-man-who-copied/"
+    },
+    {
+      "position": 5,
+      "title": "Night Is Short, Walk On Girl",
+      "year": 2017,
+      "filmUid": "film:363460",
+      "lid": "ffwA",
+      "slug": "night-is-short-walk-on-girl",
+      "url": "https://letterboxd.com/film/night-is-short-walk-on-girl/"
+    },
+    {
+      "position": 6,
+      "title": "The Elephant Man",
+      "year": 1980,
+      "filmUid": "film:50653",
+      "lid": "27LQ",
+      "slug": "the-elephant-man",
+      "url": "https://letterboxd.com/film/the-elephant-man/"
+    },
+    {
+      "position": 7,
+      "title": "Requiem for a Dream",
+      "year": 2000,
+      "filmUid": "film:51483",
+      "lid": "29VI",
+      "slug": "requiem-for-a-dream",
+      "url": "https://letterboxd.com/film/requiem-for-a-dream/"
+    },
+    {
+      "position": 8,
+      "title": "Groundhog Day",
+      "year": 1993,
+      "filmUid": "film:51914",
+      "lid": "2b3e",
+      "slug": "groundhog-day",
+      "url": "https://letterboxd.com/film/groundhog-day/"
+    },
+    {
+      "position": 9,
+      "title": "Estômago: A Gastronomic Story",
+      "year": 2007,
+      "filmUid": "film:54348",
+      "lid": "2hnO",
+      "slug": "estomago-a-gastronomic-story",
+      "url": "https://letterboxd.com/film/estomago-a-gastronomic-story/"
+    },
+    {
+      "position": 10,
+      "title": "They Live",
+      "year": 1988,
+      "filmUid": "film:47798",
+      "lid": "20lm",
+      "slug": "they-live",
+      "url": "https://letterboxd.com/film/they-live/"
+    },
+    {
+      "position": 11,
+      "title": "Mulholland Drive",
+      "year": 2001,
+      "filmUid": "film:51171",
+      "lid": "297o",
+      "slug": "mulholland-drive",
+      "url": "https://letterboxd.com/film/mulholland-drive/"
+    },
+    {
+      "position": 12,
+      "title": "Fantastic Mr. Fox",
+      "year": 2009,
+      "filmUid": "film:46344",
+      "lid": "1WyQ",
+      "slug": "fantastic-mr-fox",
+      "url": "https://letterboxd.com/film/fantastic-mr-fox/"
+    },
+    {
+      "position": 13,
+      "title": "My Life as a Zucchini",
+      "year": 2016,
+      "filmUid": "film:327909",
+      "lid": "dL2y",
+      "slug": "my-life-as-a-zucchini",
+      "url": "https://letterboxd.com/film/my-life-as-a-zucchini/"
+    },
+    {
+      "position": 14,
+      "title": "They Don't Wear Black Tie",
+      "year": 1981,
+      "filmUid": "film:145451",
+      "lid": "66nQ",
+      "slug": "they-dont-wear-black-tie",
+      "url": "https://letterboxd.com/film/they-dont-wear-black-tie/"
+    },
+    {
+      "position": 15,
+      "title": "Volver",
+      "year": 2006,
+      "filmUid": "film:51837",
+      "lid": "2aQO",
+      "slug": "volver",
+      "url": "https://letterboxd.com/film/volver/"
+    },
+    {
+      "position": 16,
+      "title": "Melancholia",
+      "year": 2011,
+      "filmUid": "film:4549",
+      "lid": "bPI",
+      "slug": "melancholia",
+      "url": "https://letterboxd.com/film/melancholia/"
+    },
+    {
+      "position": 17,
+      "title": "Ponyo",
+      "year": 2008,
+      "filmUid": "film:44594",
+      "lid": "1S0A",
+      "slug": "ponyo",
+      "url": "https://letterboxd.com/film/ponyo/"
+    },
+    {
+      "position": 18,
+      "title": "Lars and the Real Girl",
+      "year": 2007,
+      "filmUid": "film:48234",
+      "lid": "21tG",
+      "slug": "lars-and-the-real-girl",
+      "url": "https://letterboxd.com/film/lars-and-the-real-girl/"
+    },
+    {
+      "position": 19,
+      "title": "Possession",
+      "year": 1981,
+      "filmUid": "film:38374",
+      "lid": "1BPm",
+      "slug": "possession",
+      "url": "https://letterboxd.com/film/possession/"
+    },
+    {
+      "position": 20,
+      "title": "The Rocky Horror Picture Show",
+      "year": 1975,
+      "filmUid": "film:27698",
+      "lid": "1a3q",
+      "slug": "the-rocky-horror-picture-show",
+      "url": "https://letterboxd.com/film/the-rocky-horror-picture-show/"
+    },
+    {
+      "position": 21,
+      "title": "Being John Malkovich",
+      "year": 1999,
+      "filmUid": "film:51618",
+      "lid": "2ahu",
+      "slug": "being-john-malkovich",
+      "url": "https://letterboxd.com/film/being-john-malkovich/"
+    },
+    {
+      "position": 22,
+      "title": "La Dolce Vita",
+      "year": 1960,
+      "filmUid": "film:51656",
+      "lid": "2anC",
+      "slug": "la-dolce-vita",
+      "url": "https://letterboxd.com/film/la-dolce-vita/"
+    },
+    {
+      "position": 23,
+      "title": "Eyes Wide Shut",
+      "year": 1999,
+      "filmUid": "film:51717",
+      "lid": "2axs",
+      "slug": "eyes-wide-shut",
+      "url": "https://letterboxd.com/film/eyes-wide-shut/"
+    },
+    {
+      "position": 24,
+      "title": "Spotlight",
+      "year": 2015,
+      "filmUid": "film:241430",
+      "lid": "a84k",
+      "slug": "spotlight",
+      "url": "https://letterboxd.com/film/spotlight/"
+    },
+    {
+      "position": 25,
+      "title": "Rear Window",
+      "year": 1954,
+      "filmUid": "film:51552",
+      "lid": "2a6Q",
+      "slug": "rear-window",
+      "url": "https://letterboxd.com/film/rear-window/"
+    },
+    {
+      "position": 26,
+      "title": "The Taste of Tea",
+      "year": 2004,
+      "filmUid": "film:42459",
+      "lid": "1Mse",
+      "slug": "the-taste-of-tea",
+      "url": "https://letterboxd.com/film/the-taste-of-tea/"
+    },
+    {
+      "position": 27,
+      "title": "Sorry to Bother You",
+      "year": 2018,
+      "filmUid": "film:358271",
+      "lid": "f21E",
+      "slug": "sorry-to-bother-you",
+      "url": "https://letterboxd.com/film/sorry-to-bother-you/"
+    },
+    {
+      "position": 28,
+      "title": "Tropic Thunder",
+      "year": 2008,
+      "filmUid": "film:48030",
+      "lid": "20WM",
+      "slug": "tropic-thunder",
+      "url": "https://letterboxd.com/film/tropic-thunder/"
+    },
+    {
+      "position": 29,
+      "title": "Aftersun",
+      "year": 2022,
+      "filmUid": "film:868558",
+      "lid": "Arw0",
+      "slug": "aftersun",
+      "url": "https://letterboxd.com/film/aftersun/"
+    },
+    {
+      "position": 30,
+      "title": "Taxi Driver",
+      "year": 1976,
+      "filmUid": "film:51947",
+      "lid": "2b8y",
+      "slug": "taxi-driver",
+      "url": "https://letterboxd.com/film/taxi-driver/"
+    },
+    {
+      "position": 31,
+      "title": "The Seventh Seal",
+      "year": 1957,
+      "filmUid": "film:51620",
+      "lid": "2ahO",
+      "slug": "the-seventh-seal",
+      "url": "https://letterboxd.com/film/the-seventh-seal/"
+    },
+    {
+      "position": 32,
+      "title": "I Travel Because I Have to, I Come Back Because I Love You",
+      "year": 2009,
+      "filmUid": "film:73864",
+      "lid": "369y",
+      "slug": "i-travel-because-i-have-to-i-come-back-because-i-love-you",
+      "url": "https://letterboxd.com/film/i-travel-because-i-have-to-i-come-back-because-i-love-you/"
+    },
+    {
+      "position": 33,
+      "title": "Nosferato in Brazil",
+      "year": 1970,
+      "filmUid": "film:253683",
+      "lid": "aDWC",
+      "slug": "nosferato-in-brazil",
+      "url": "https://letterboxd.com/film/nosferato-in-brazil/"
+    },
+    {
+      "position": 34,
+      "title": "Frankenstein Punk",
+      "year": 1986,
+      "filmUid": "film:49836",
+      "lid": "25E4",
+      "slug": "frankenstein-punk",
+      "url": "https://letterboxd.com/film/frankenstein-punk/"
+    },
+    {
+      "position": 35,
+      "title": "Twilight",
+      "year": 2008,
+      "filmUid": "film:47469",
+      "lid": "1Zui",
+      "slug": "twilight-2008",
+      "url": "https://letterboxd.com/film/twilight-2008/"
+    },
+    {
+      "position": 36,
+      "title": "The Twilight Saga: Eclipse",
+      "year": 2010,
+      "filmUid": "film:37088",
+      "lid": "1ytW",
+      "slug": "the-twilight-saga-eclipse",
+      "url": "https://letterboxd.com/film/the-twilight-saga-eclipse/"
+    },
+    {
+      "position": 37,
+      "title": "The Twilight Saga: New Moon",
+      "year": 2009,
+      "filmUid": "film:40480",
+      "lid": "1Hj2",
+      "slug": "the-twilight-saga-new-moon",
+      "url": "https://letterboxd.com/film/the-twilight-saga-new-moon/"
+    },
+    {
+      "position": 38,
+      "title": "The Twilight Saga: Breaking Dawn – Part 1",
+      "year": 2011,
+      "filmUid": "film:15077",
+      "lid": "DdM",
+      "slug": "the-twilight-saga-breaking-dawn-part-1",
+      "url": "https://letterboxd.com/film/the-twilight-saga-breaking-dawn-part-1/"
+    },
+    {
+      "position": 39,
+      "title": "The Twilight Saga: Breaking Dawn – Part 2",
+      "year": 2012,
+      "filmUid": "film:15076",
+      "lid": "DdC",
+      "slug": "the-twilight-saga-breaking-dawn-part-2",
+      "url": "https://letterboxd.com/film/the-twilight-saga-breaking-dawn-part-2/"
+    },
+    {
+      "position": 40,
+      "title": "One Battle After Another",
+      "year": 2025,
+      "filmUid": "film:951277",
+      "lid": "DUHM",
+      "slug": "one-battle-after-another",
+      "url": "https://letterboxd.com/film/one-battle-after-another/"
+    },
+    {
+      "position": 41,
+      "title": "The Silence of the Lambs",
+      "year": 1991,
+      "filmUid": "film:51782",
+      "lid": "2aHW",
+      "slug": "the-silence-of-the-lambs",
+      "url": "https://letterboxd.com/film/the-silence-of-the-lambs/"
+    },
+    {
+      "position": 42,
+      "title": "What We Do in the Shadows",
+      "year": 2014,
+      "filmUid": "film:172537",
+      "lid": "7eQy",
+      "slug": "what-we-do-in-the-shadows",
+      "url": "https://letterboxd.com/film/what-we-do-in-the-shadows/"
+    },
+    {
+      "position": 43,
+      "title": "A Wolf at the Door",
+      "year": 2013,
+      "filmUid": "film:152108",
+      "lid": "6nHy",
+      "slug": "a-wolf-at-the-door",
+      "url": "https://letterboxd.com/film/a-wolf-at-the-door/"
+    },
+    {
+      "position": 44,
+      "title": "Chainsaw Man – The Movie: Reze Arc",
+      "year": 2025,
+      "filmUid": "film:1102673",
+      "lid": "Kgyu",
+      "slug": "chainsaw-man-the-movie-reze-arc",
+      "url": "https://letterboxd.com/film/chainsaw-man-the-movie-reze-arc/"
+    },
+    {
+      "position": 45,
+      "title": "The Red Light Bandit",
+      "year": 1968,
+      "filmUid": "film:134880",
+      "lid": "5ESQ",
+      "slug": "the-red-light-bandit",
+      "url": "https://letterboxd.com/film/the-red-light-bandit/"
+    },
+    {
+      "position": 46,
+      "title": "Rosemary's Baby",
+      "year": 1968,
+      "filmUid": "film:51347",
+      "lid": "29zM",
+      "slug": "rosemarys-baby",
+      "url": "https://letterboxd.com/film/rosemarys-baby/"
+    },
+    {
+      "position": 47,
+      "title": "The Iron Giant",
+      "year": 1999,
+      "filmUid": "film:46280",
+      "lid": "1Wow",
+      "slug": "the-iron-giant",
+      "url": "https://letterboxd.com/film/the-iron-giant/"
+    },
+    {
+      "position": 48,
+      "title": "The Secret Agent",
+      "year": 2025,
+      "filmUid": "film:1104348",
+      "lid": "KkUE",
+      "slug": "the-secret-agent-2025",
+      "url": "https://letterboxd.com/film/the-secret-agent-2025/"
+    },
+    {
+      "position": 49,
+      "title": "Do the Right Thing",
+      "year": 1989,
+      "filmUid": "film:51228",
+      "lid": "29gA",
+      "slug": "do-the-right-thing",
+      "url": "https://letterboxd.com/film/do-the-right-thing/"
+    },
+    {
+      "position": 50,
+      "title": "Suspiria",
+      "year": 1977,
+      "filmUid": "film:44900",
+      "lid": "1SNW",
+      "slug": "suspiria",
+      "url": "https://letterboxd.com/film/suspiria/"
+    },
+    {
+      "position": 51,
+      "title": "We All Loved Each Other So Much",
+      "year": 1974,
+      "filmUid": "film:22802",
+      "lid": "XjK",
+      "slug": "we-all-loved-each-other-so-much",
+      "url": "https://letterboxd.com/film/we-all-loved-each-other-so-much/"
+    }
+  ]
+}

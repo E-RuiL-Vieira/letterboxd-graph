@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark light"><title>Clube do Filme — Letterboxd Graph</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="clube.css"><script type="module" src="clube.js"></script></head>
+<body><main class="club-page"><header class="club-header"><a href="index.html">← Letterboxd Graph</a><button id="theme" type="button">Alternar tema</button></header>
+<p class="club-eyebrow">LETTERBOXD GRAPH / CLUBE DO FILME</p><h1>Clube do Filme</h1><p>Participação, repertório, avaliações e diversidade cinematográfica.</p>
+<div id="status" role="status" aria-live="polite">Carregando dados…</div>
+<section id="dashboard" hidden>
+<div class="club-filters"><label>Temporada<select id="season"></select></label><label>Escopo<select id="scope"></select></label><label>Integrante<select id="member"></select></label><label>Categoria<select id="category"><option value="directors">Diretores</option><option value="productionCountries">Países</option><option value="genres">Gêneros</option></select></label></div>
+<details class="club-advanced" open><summary>Filtros avançados</summary><div class="club-filters"><label>Década de lançamento<select id="decade"></select></label><label>Diretor<select id="director"></select></label><label>País<select id="country"></select></label><label>Gênero<select id="genre"></select></label></div><button id="reset-advanced" type="button">Limpar filtros</button></details><nav class="club-nav" aria-label="Análises"><a href="clube-wrapped.html">Wrapped + Gabi de Ouro</a><a href="#participacao">Participação</a><a href="#notas">Notas</a><a href="#similaridade">Similaridade</a><a href="#diversidade">Diversidade</a><a href="#tempo">Evolução</a><a href="#perfil">Perfis</a><a href="#afinidades">Afinidades</a><a href="#tmdb">TMDB</a><a href="#descobertas">Descobertas</a><a href="#mudancas">Antes × depois</a><a href="#geografia">Geografia</a><a href="#posteres">Pôsteres</a><a href="#profissionais">Profissionais</a></nav>
+<div id="kpis" class="club-kpis"></div><section id="integrantes"><h2>Integrantes</h2><div id="member-links" class="club-nav"></div></section>
+<section id="participacao"><h2>01 / Participação oficial</h2><div class="club-grid"><article><h3>Ranking de participação</h3><div id="ranking"></div></article><article><h3>Evolução acumulada</h3><div id="participation-time"></div></article></div></section>
+<section id="notas"><h2>02 / Notas e preferências</h2><div class="club-grid"><article><h3>Distribuição de notas</h3><div id="histogram"></div></article><article><h3>Notas por década de lançamento</h3><div id="boxplot"></div></article><article class="club-wide"><h3>Ano de lançamento × nota</h3><div id="scatter"></div></article></div></section>
+<section id="similaridade"><h2>03 / Similaridade e consenso</h2><div class="club-grid"><article><h3>Similaridade de repertório (Jaccard)</h3><div id="jaccard"></div></article><article><h3>Correlação das notas (Pearson)</h3><div id="pearson"></div></article><article><h3>Divergência média das notas</h3><div id="difference"></div></article><article><h3>Filmes consensuais e controversos</h3><div id="consensus"></div></article></div></section>
+<section id="diversidade"><h2>04 / Diversidade cinematográfica</h2><div class="club-grid"><article><h3>Categorias mais frequentes</h3><div id="categories"></div></article><article><h3>Diversidade efetiva por integrante</h3><div id="diversity-members"></div></article><article><h3>Dentro × fora do clube</h3><div id="diversity-scopes"></div></article><article><h3>Similaridade das distribuições entre integrantes</h3><div id="category-similarity"></div></article></div></section>
+<section id="tempo"><h2>05 / Evolução temporal</h2><div class="club-grid"><article><h3>Visualizações por mês</h3><div id="frequency"></div></article><article><h3>Diversidade efetiva por mês</h3><div id="diversity-time"></div></article><article class="club-wide"><h3>Evolução das categorias mais frequentes</h3><div id="category-time"></div></article></div></section>
+<section id="perfil"><h2>06 / Perfil cinematográfico</h2><div class="club-grid">
+<article class="club-wide"><h3>DNA cinematográfico</h3><div id="radar"></div></article>
+<article class="club-wide"><h3>Distribuição das notas por integrante</h3><div id="violins"></div></article>
+<article><h3>Viés individual de avaliação</h3><div id="bias"></div></article>
+<article><h3>Afinidade com o gosto coletivo</h3><div id="collective-affinity"></div></article>
+<article class="club-wide"><h3>Preferências por categoria e integrante</h3><div id="preference-matrix"></div></article>
+<article><h3>Exclusividade de repertório</h3><div id="exclusive"></div></article>
+<article><h3>Taxa de revisualização</h3><div id="rewatches"></div></article>
+<article><h3>Mudanças de nota ao reassistir</h3><div id="rating-changes"></div></article>
+<article><h3>Visualizações por década</h3><div id="decade-count"></div></article>
+</div></section>
+<section id="afinidades"><h2>07 / Afinidades cinematográficas</h2><div class="club-grid">
+<article class="club-wide"><h3>Correlação de Spearman</h3><div id="spearman"></div></article>
+<article><h3>Dendrograma do grupo</h3><div id="dendrogram"></div></article>
+<article><h3>Mapa de afinidades (MDS)</h3><div id="mds"></div></article>
+</div></section>
+<section id="tmdb"><h2>08 / O clube e o público</h2><div class="club-grid">
+<article class="club-wide"><h3>Nota do clube × nota do público TMDB</h3><div id="tmdb-ratings"></div></article>
+<article><h3>Nota × popularidade TMDB</h3><div id="tmdb-popularity"></div></article>
+<article><h3>Nota × duração dos filmes</h3><div id="tmdb-runtime"></div></article>
+<article><h3>Mais valorizados pelo clube</h3><div id="tmdb-positive"></div></article>
+<article><h3>Menos valorizados pelo clube</h3><div id="tmdb-negative"></div></article>
+</div></section>
+<section id="descobertas"><h2>09 / Descobertas cinematográficas</h2><div class="club-grid">
+<article class="club-wide"><h3>Novas descobertas por mês</h3><div id="discovery-time"></div></article>
+<article class="club-wide"><h3>Taxa de descoberta por mês</h3><div id="discovery-rate-time"></div></article>
+<article><h3>Descobertas por integrante</h3><div id="discovery-ranking"></div></article>
+<article><h3>Taxa de descoberta por integrante</h3><div id="discovery-rate-ranking"></div></article>
+<article class="club-wide"><h3>Descobertas recentes no recorte</h3><div id="discovery-recent"></div></article>
+</div></section>
+<section id="mudancas"><h2>10 / Mudanças no repertório</h2>
+<div class="club-filters"><label>Data de referência<input id="comparison-date" type="date"></label><label>Janela de cada período<select id="comparison-days"><option value="90">90 dias</option><option value="180">180 dias</option><option value="365" selected>365 dias</option><option value="730">730 dias</option></select></label></div>
+<div id="comparison-periods" aria-live="polite"></div>
+<div class="club-grid">
+<article class="club-wide"><h3>Amostras antes e depois</h3><div id="comparison-coverage"></div></article>
+<article><h3>Diversidade efetiva antes × depois</h3><div id="comparison-diversity"></div></article>
+<article><h3>Distribuição por década de lançamento</h3><div id="comparison-decades"></div></article>
+<article class="club-wide"><h3>Mudanças nas preferências por categoria</h3><div id="comparison-preferences"></div></article>
+<article><h3>Notas médias e anos de lançamento</h3><div id="comparison-ratings"></div></article>
+<article><h3>Mudança de diversidade por integrante</h3><div id="comparison-members"></div></article>
+</div></section>
+<section id="geografia"><h2>11 / Geografia e preferências</h2><div class="club-grid">
+<article class="club-wide"><h3>O mundo através do cinema</h3><div id="world-map"></div></article>
+<article><h3>Países de produção</h3><div id="country-ranking"></div></article>
+<article><h3>Categorias mais bem avaliadas</h3><div id="category-ratings"></div></article>
+</div></section><section id="posteres"><h2>12 / Filmes em destaque</h2><div id="poster-gallery" aria-live="polite"></div></section><section id="profissionais"><h2>13 / Profissionais do cinema</h2><div class="club-filters"><label>Função<select id="people-role"><option value="all">Todos os profissionais</option><option value="cast">Elenco</option><option value="actors">Atores</option><option value="actresses">Atrizes</option><option value="crew">Equipe técnica</option><option value="directors">Direção</option><option value="writers">Roteiro</option><option value="cinematographers">Fotografia</option><option value="editors">Montagem</option><option value="producers">Produção</option><option value="composers">Composição musical</option></select></label></div><div class="club-grid"><article><h3>Profissionais mais presentes</h3><div id="people-ranking"></div></article><article><h3>Cobertura de créditos por função</h3><div id="people-coverage"></div></article><article class="club-wide"><h3>Repertório por profissional</h3><div id="people-table"></div></article></div></section><footer><div class="club-tmdb-credit"><a href="https://www.themoviedb.org" target="_blank" rel="noopener noreferrer"><img width="72" height="52" alt="TMDB" src="https://www.themoviedb.org/assets/2/v4/logos/v2/blue_square_2-d537fb228cf3ded904ef09b136fe3fec72548ebc1fea3fbbd1ad9e36364db38b.svg"></a><p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p></div><p>Fonte: diários Letterboxd e metadados TMDB. Dados descritivos, sujeitos à cobertura dos diários e à identificação dos filmes.</p><p id="provenance"></p></footer>
+</section></main></body></html>

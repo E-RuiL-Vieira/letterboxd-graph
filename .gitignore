@@ -42,3 +42,6 @@ __pycache__/
 
 # Local Python venv for the curl_cffi fetcher
 .venv/
+
+# Private trophy input; do not commit personal artwork
+/assets/clube/trofeu.png

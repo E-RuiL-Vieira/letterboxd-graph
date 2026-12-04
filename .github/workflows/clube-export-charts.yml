@@ -1,0 +1,55 @@
+name: Clube chart exports
+on:
+  push:
+    branches: [feat/clube-dashboard]
+    paths:
+      - 'scripts/export-clube-charts.mjs'
+      - '.github/workflows/clube-export-charts.yml'
+  workflow_dispatch:
+    inputs:
+      year:
+        description: 'Temporada dos gráficos'
+        required: true
+        default: '2026'
+      theme:
+        description: 'Tema visual'
+        required: true
+        type: choice
+        options: [light, dark]
+        default: light
+permissions:
+  contents: read
+concurrency:
+  group: clube-chart-export-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.12'
+      - run: npm ci --ignore-scripts
+      - run: npx puppeteer browsers install chrome
+      - run: node scripts/analyze-clube.mjs
+      - run: node scripts/statistics-clube.mjs
+      - run: npm run build:site
+      - name: Export charts independently of slides
+        env:
+          YEAR: ${{ inputs.year || '2026' }}
+          THEME: ${{ inputs.theme || 'light' }}
+        run: |
+          if [[ "$THEME" == dark ]]; then
+            node scripts/export-clube-charts.mjs "$YEAR" --dark
+          else
+            node scripts/export-clube-charts.mjs "$YEAR"
+          fi
+          test -s "exports/wrapped/$YEAR/graficos/manifesto.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clube-graficos-${{ inputs.year || '2026' }}-${{ inputs.theme || 'light' }}
+          path: exports/wrapped/
+          if-no-files-found: error
+          retention-days: 90

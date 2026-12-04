@@ -842,3 +842,30 @@ Not affiliated with, endorsed by, or connected to Letterboxd. It reads public
 profile pages, so it depends on their markup and can break when that changes. Be
 considerate with `scope: all` on a large diary — it is one request per 50 entries
 against someone else's servers.
+
+## Clube do Filme — integrantes
+
+Edite [`clube-members.txt`](clube-members.txt) na raiz do repositório, com um username do Letterboxd por linha (sem `@` ou URL). Linhas vazias e comentários iniciados por `#` são ignorados. Nomes duplicados ou inválidos, arquivo ausente ou lista vazia interrompem a coleta. Preserve a capitalização dos nomes já cadastrados para manter seus diretórios.
+
+Depois de salvar o arquivo na branch desejada, abra **Actions → Collect Clube do Filme → Run workflow**, selecione essa mesma branch e execute. A coleta lê a lista a cada execução. Remover um integrante da lista impede novas coletas dele, mas não apaga os dados históricos em `images/members/`.
+
+Para verificar a configuração localmente: `node scripts/read-clube-members.mjs`. Para executar os testes específicos: `node --test tests/clube-members.test.js`.
+
+### Temporadas e participação (Fase 2)
+
+- Edite `data/clube/seasons.json` para cadastrar listas anuais (URL canônica do Letterboxd, preferencialmente no modo detail). Os integrantes vêm exclusivamente de `clube-members.txt`.
+- `npm run clube:collect-lists` atualiza os snapshots em `data/clube/seasons/`. A coleta valida a identidade da lista, paginação, identificadores e contagem total. Em caso de falha, preserva o último snapshot válido e registra `stale` em `collection-status.json`; sem snapshot válido, falha. Os snapshots iniciais foram importados de HTMLs fornecidos em 01/12/2026; o horário de coleta original é desconhecido. As fixtures contêm apenas metadados públicos dos filmes, sem scripts ou dados de sessão.
+- `npm run clube:analyze` gera `data/clube/participation.json` com rankings, empates, vencedores, filmes pendentes, matriz, participação por filme, série mensal acumulada e evolução entre temporadas. A série utiliza a primeira data de registro no ano e não representa o calendário real das sessões. O último mês é parcial quando aplicável. A lista de membros atual é aplicada a todas as temporadas; dados de ex-membros permanecem no histórico, mas não entram na análise atual.
+- Cada filme conta uma vez por membro e ano de visualização (`date`), pelo identificador `filmUid`, mesmo sem nota. Não equivale à presença física. Dados sem identificador ou data válida são reportados; as porcentagens são observadas, não imputadas. Lista vazia ou diário ausente interrompem a análise. O denominador é a quantidade de filmes únicos da lista inteira, não uma lista datada de sessões.
+- `npm run test:clube` executa os testes do clube; `npm test` executa a suíte geral. O workflow manual testa antes da coleta e só publica quando todos os diários são coletados e a análise é válida; listas em fallback são marcadas como desatualizadas. O agendamento semanal e a interface permanecem em fases posteriores.
+
+### Enriquecimento cinematográfico (Fase 3)
+
+Configure o secret de repositório `TMDB_API_READ_ACCESS_TOKEN` (API Read Access Token do TMDB); nunca coloque a credencial no Git ou no navegador. `npm run clube:tmdb-check` verifica a autenticação em /configuration sem imprimir o token. `npm run clube:enrich` enriquece os filmes únicos dos membros atuais e das listas anuais. `node scripts/enrich-clube.mjs --inventory` conta filmes sem acessar a API. Para forçar atualização use `npm run clube:enrich -- --force`.
+
+- `data/clube/tmdb-cache.json`: cache por filmUid, com metadados, tipo movie/tv, método de associação e data. Cache de acertos: 90 dias; não resolvidos: 7 dias; alterações em título/ano/override invalidam o cache. Falhas temporárias preservam acertos anteriores compatíveis, marcados stale. O cache pode conservar filmes históricos fora do inventário atual.
+- `data/clube/tmdb-coverage.json`: total atual, cobertura de associações e disponibilidade de cada campo. `data/clube/tmdb-review.json`: casos não resolvidos, ambíguos, pulados, erros e entradas stale, com candidatos.
+- `data/clube/tmdb-overrides.json`: objeto editável de associações manuais. Exemplo: `{"film:123":{"type":"movie","id":456},"film:789":{"skip":true}}` (IDs meramente ilustrativos). Não use a popularidade para resolver homônimos automaticamente. O método automático exige título normalizado (ou original) e ano exato, candidato único entre filme/TV; discrepâncias, traduções não encontradas ou busca truncada ficam para revisão. Séries não têm duração de longa-metragem nem criador convertido em diretor. País de origem e produção são campos separados. Notas e popularidade TMDB não substituem notas Letterboxd. A popularidade e vote_count têm data de atualização; não medem obscuridade de forma absoluta.
+- A coleta do clube inclui enriquecimento; o workflow Clube TMDB enrichment verifica a credencial e os testes e permite atualizar apenas metadados. A execução inicial na branch de desenvolvimento ocorre por push de código; não altera main. O workflow é limitado a requisições de leitura TMDB com controle de frequência, timeout e retry. Não há integração do token ao site público.
+
+Fonte dos metadados: [TMDB](https://www.themoviedb.org/). This product uses the TMDB API but is not endorsed or certified by TMDB. A futura interface deverá exibir também o logotipo oficial aprovado na seção Metodologia/Créditos, conforme [regras de atribuição](https://developer.themoviedb.org/docs/faq).

@@ -1,0 +1,41 @@
+name: Clube tests
+on:
+  push:
+    branches: [feat/clube-dashboard]
+    paths:
+      - 'site/**'
+      - 'scripts/**'
+      - 'src/**'
+      - 'tests/**'
+      - '.github/workflows/clube-tests.yml'
+  pull_request:
+    paths:
+      - 'site/**'
+      - 'src/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'data/clube/**'
+      - 'clube-members.txt'
+      - 'package*.json'
+      - '.github/workflows/clube-tests.yml'
+      - '.github/workflows/collect-clube.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.12'
+      - run: npm ci --ignore-scripts
+      - run: python3 -m pip install curl_cffi==0.14.0
+      - run: npm test
+      - run: npm run clube:analyze
+      - run: node scripts/statistics-clube.mjs
+      - run: node --check site/clube.js
+      - run: node --check site/clube-wrapped.js
+      - run: npm run build:site
+      - run: test -s _site/clube-data/statistics.json && test -s _site/clube-data/participation.json && test -s _site/clube-data/poster-catalog.json && test -s _site/clube.html
